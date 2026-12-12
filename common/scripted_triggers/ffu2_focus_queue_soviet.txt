@@ -80,9 +80,6 @@ ffu2_fq_can_524 = {
     OR = {
         has_completed_focus = SOV_modernization__developement_of_rail
     }
-
-    AND = {
-    }
 }
 
 ffu2_fq_can_525 = {

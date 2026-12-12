@@ -21872,26 +21872,6 @@ guiTypes = {
         buttonType = {
             name = b1291
             position = {
-                x = 1824
-                y = 780
-            }
-            spriteType = GFX_ffu2_fq_button
-            pdx_tooltip = ffu2_fq_toggle_tt
-        }
-
-        buttonType = {
-            name = b1292
-            position = {
-                x = 1728
-                y = 910
-            }
-            spriteType = GFX_ffu2_fq_button
-            pdx_tooltip = ffu2_fq_toggle_tt
-        }
-
-        buttonType = {
-            name = b1293
-            position = {
                 x = 1920
                 y = 910
             }
@@ -21900,10 +21880,30 @@ guiTypes = {
         }
 
         buttonType = {
-            name = b1294
+            name = b1292
             position = {
                 x = 1824
                 y = 1040
+            }
+            spriteType = GFX_ffu2_fq_button
+            pdx_tooltip = ffu2_fq_toggle_tt
+        }
+
+        buttonType = {
+            name = b1293
+            position = {
+                x = 2016
+                y = 1040
+            }
+            spriteType = GFX_ffu2_fq_button
+            pdx_tooltip = ffu2_fq_toggle_tt
+        }
+
+        buttonType = {
+            name = b1294
+            position = {
+                x = 1920
+                y = 1170
             }
             spriteType = GFX_ffu2_fq_button
             pdx_tooltip = ffu2_fq_toggle_tt
@@ -21927,8 +21927,8 @@ guiTypes = {
         instantTextboxType = {
             name = t1291
             position = {
-                x = 1824
-                y = 786
+                x = 1920
+                y = 916
             }
             text = "[?ffu2_fq_order_1291|0]"
             font = hoi_16mbs
@@ -21941,8 +21941,8 @@ guiTypes = {
         instantTextboxType = {
             name = t1292
             position = {
-                x = 1728
-                y = 916
+                x = 1824
+                y = 1046
             }
             text = "[?ffu2_fq_order_1292|0]"
             font = hoi_16mbs
@@ -21955,8 +21955,8 @@ guiTypes = {
         instantTextboxType = {
             name = t1293
             position = {
-                x = 1920
-                y = 916
+                x = 2016
+                y = 1046
             }
             text = "[?ffu2_fq_order_1293|0]"
             font = hoi_16mbs
@@ -21969,8 +21969,8 @@ guiTypes = {
         instantTextboxType = {
             name = t1294
             position = {
-                x = 1824
-                y = 1046
+                x = 1920
+                y = 1176
             }
             text = "[?ffu2_fq_order_1294|0]"
             font = hoi_16mbs

@@ -1103,7 +1103,6 @@
 		available = { has_tech = ww1_heavy_tank2 }
 		ai_will_do = { factor = 1 }
 		completion_reward = {
-			if = { limit = { has_idea = ENG_mark_i_order } remove_ideas = ENG_mark_i_order }
 			add_timed_idea = { idea = ENG_heavy_tank_series days = 730 }
 		}
 	}
