@@ -141,6 +141,73 @@ ideas = {
         }
     }
 
+    hidden_ideas = {
+        FRA_thousand_renaults = {
+            allowed = { original_tag = FRA }
+            equipment_bonus = {
+                light_tank_chassis = {
+                    build_cost_ic = -0.15
+                    instant = yes
+                }
+                light_tank_equipment = {
+                    build_cost_ic = -0.15
+                    instant = yes
+                }
+            }
+        }
+        FRA_rotating_turret = {
+            allowed = { original_tag = FRA }
+            equipment_bonus = {
+                light_tank_chassis = {
+                    soft_attack = 0.10
+                    breakthrough = 0.05
+                    instant = yes
+                }
+                light_tank_equipment = {
+                    soft_attack = 0.10
+                    breakthrough = 0.05
+                    instant = yes
+                }
+            }
+        }
+        FRA_infantry_escort_tanks = {
+            allowed = { original_tag = FRA }
+            equipment_bonus = {
+                light_tank_chassis = {
+                    reliability = 0.10
+                    defense = 0.05
+                    instant = yes
+                }
+                light_tank_equipment = {
+                    reliability = 0.10
+                    defense = 0.05
+                    instant = yes
+                }
+            }
+        }
+        FRA_steel_hornets = {
+            allowed = { original_tag = FRA }
+            equipment_bonus = {
+                light_tank_chassis = {
+                    build_cost_ic = -0.20
+                    soft_attack = 0.15
+                    breakthrough = 0.10
+                    reliability = 0.10
+                    defense = 0.05
+                    instant = yes
+                }
+                light_tank_equipment = {
+                    build_cost_ic = -0.20
+                    soft_attack = 0.15
+                    breakthrough = 0.10
+                    reliability = 0.10
+                    defense = 0.05
+                    instant = yes
+                }
+            }
+        }
+    }
+
     country = {
 	
         FRA_will_to_fight_5 = {
@@ -185,7 +252,7 @@ ideas = {
 				custom_modifier_tooltip = FRA_will_to_fight_0_tt
             }
 		}
-		
+
 		FRA_last_gasp = {
 			#picture = spr_international_brigades
 			#picture = spr_masters_of_our_own_fate

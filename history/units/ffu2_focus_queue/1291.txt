@@ -1,0 +1,3 @@
+focus = {
+    current = ENG_lincoln_tank_works
+}

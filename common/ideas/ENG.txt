@@ -63,17 +63,36 @@ ideas={
 			}
 	country={
 
-			stiff_upper_lip={
-				allowed={ always=no }
-				removal_cost=-1
-				allowed_civil_war={ always=yes }
-				modifier={ 
-					drift_defence_factor=0.5
-					surrender_limit = 1.0 
-					army_core_attack_factor = 0.3
-					army_core_defence_factor = 0.3
-				}
+		ENG_mark_i_order = {
+			picture = generic_tank_manufacturer_1
+			allowed = { original_tag = ENG }
+			removal_cost = -1
+			equipment_bonus = {
+				heavy_tank_chassis = { build_cost_ic = -0.075 instant = yes }
+				heavy_tank_equipment = { build_cost_ic = -0.075 instant = yes }
 			}
+		}
+		ENG_heavy_tank_series = {
+			picture = generic_tank_manufacturer_1
+			allowed = { original_tag = ENG }
+			removal_cost = -1
+			equipment_bonus = {
+				heavy_tank_chassis = { build_cost_ic = -0.1 instant = yes }
+				heavy_tank_equipment = { build_cost_ic = -0.1 instant = yes }
+			}
+		}
+
+		stiff_upper_lip={
+			allowed={ always=no }
+			removal_cost=-1
+			allowed_civil_war={ always=yes }
+			modifier={ 
+				drift_defence_factor=0.5
+				surrender_limit = 1.0 
+				army_core_attack_factor = 0.3
+				army_core_defence_factor = 0.3
+			}
+		}
 
 		ENG_grand_fleet = {
 			ledger = army

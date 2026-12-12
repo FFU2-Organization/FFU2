@@ -1,0 +1,11 @@
+﻿l_russian:
+ tank_small_cannon_3:0 "Усовершенствованная малая пушка"
+ tank_small_cannon_3_desc:0 "Последняя модель малой пушки для лёгких танков. Рост огневой мощи увеличивает стоимость производства."
+ modifier_module_tank_small_cannon_3_design_cost_factor:0 "£tank_design_cost_texticon  Стоимость проекта «Усовершенствованная малая пушка»"
+ tank_heavy_howitzer:0 "Базовая тяжёлая гаубица"
+ tank_heavy_howitzer_2:0 "Улучшенная тяжёлая гаубица"
+ tank_heavy_howitzer_2_desc:0 "Гаубица второго поколения повышает эффективность тяжёлых танков против пехоты."
+ modifier_module_tank_heavy_howitzer_2_design_cost_factor:0 "£tank_design_cost_texticon  Стоимость проекта «Улучшенная тяжёлая гаубица»"
+ tank_heavy_howitzer_3:0 "Усовершенствованная тяжёлая гаубица"
+ tank_heavy_howitzer_3_desc:0 "Самая мощная и дорогая в производстве тяжёлая гаубица этой серии."
+ modifier_module_tank_heavy_howitzer_3_design_cost_factor:0 "£tank_design_cost_texticon  Стоимость проекта «Усовершенствованная тяжёлая гаубица»"

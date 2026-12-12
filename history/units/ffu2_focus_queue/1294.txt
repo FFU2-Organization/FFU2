@@ -1,0 +1,3 @@
+focus = {
+    current = ENG_heavy_tank_series
+}

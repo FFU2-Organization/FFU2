@@ -3386,6 +3386,14 @@ spriteTypes = {
 		name = "GFX_ww1_super_heavy_tank_medium"
 		texturefile = "gfx/interface/technologies/SOV/SOV_ww1_super_heavy_tank.dds" #We use SOVsian Tank as Generic One
 	}
+	SpriteType = {
+		name = "GFX_ww1_heavy_tank3_medium"
+		texturefile = "gfx/interface/technologies/SOV/SOV_ww1_super_heavy_tank.dds" #We use SOVsian Tank as Generic One
+	}
+	SpriteType = {
+		name = "GFX_heavy_tank_chassis_3_medium"
+		texturefile = "gfx/interface/technologies/SOV/SOV_ww1_super_heavy_tank.dds" #We use SOVsian Tank as Generic One
+	}
 
 	#-------------------------------------------------------------------------------------
 	# BELGIUM : TANKS
@@ -3469,6 +3477,14 @@ spriteTypes = {
 		name = "GFX_ENG_ww1_super_heavy_tank_medium"
 		texturefile = "gfx/interface/technologies/ENG/ENG_ww1_super_heavy_tank.dds"
 	}
+	SpriteType = {
+		name = "GFX_ENG_ww1_heavy_tank3_medium"
+		texturefile = "gfx/interface/technologies/ENG/ENG_ww1_super_heavy_tank.dds"
+	}
+	SpriteType = {
+		name = "GFX_ENG_heavy_tank_chassis_3_medium"
+		texturefile = "gfx/interface/technologies/ENG/ENG_ww1_super_heavy_tank.dds"
+	}
 
 
 	#-------------------------------------------------------------------------------------
@@ -3523,6 +3539,14 @@ spriteTypes = {
 
 	SpriteType = {
 		name = "GFX_FRA_ww1_super_heavy_tank_medium"
+		texturefile = "gfx/interface/technologies/FRA/FRA_ww1_super_heavy_tank.dds"
+	}
+	SpriteType = {
+		name = "GFX_FRA_ww1_heavy_tank3_medium"
+		texturefile = "gfx/interface/technologies/FRA/FRA_ww1_super_heavy_tank.dds"
+	}
+	SpriteType = {
+		name = "GFX_FRA_heavy_tank_chassis_3_medium"
 		texturefile = "gfx/interface/technologies/FRA/FRA_ww1_super_heavy_tank.dds"
 	}
 
@@ -3632,6 +3656,14 @@ spriteTypes = {
 		name = "GFX_GER_ww1_super_heavy_tank_medium"
 		texturefile = "gfx/interface/technologies/GER/GER_ww1_super_heavy_tank.dds"
 	}
+	SpriteType = {
+		name = "GFX_GER_ww1_heavy_tank3_medium"
+		texturefile = "gfx/interface/technologies/GER/GER_ww1_super_heavy_tank.dds"
+	}
+	SpriteType = {
+		name = "GFX_GER_heavy_tank_chassis_3_medium"
+		texturefile = "gfx/interface/technologies/GER/GER_ww1_super_heavy_tank.dds"
+	}
 
 
 	#-------------------------------------------------------------------------------------
@@ -3716,6 +3748,14 @@ spriteTypes = {
 
 	SpriteType = {
 		name = "GFX_SOV_ww1_super_heavy_tank_medium"
+		texturefile = "gfx/interface/technologies/SOV/SOV_ww1_super_heavy_tank.dds"
+	}
+	SpriteType = {
+		name = "GFX_SOV_ww1_heavy_tank3_medium"
+		texturefile = "gfx/interface/technologies/SOV/SOV_ww1_super_heavy_tank.dds"
+	}
+	SpriteType = {
+		name = "GFX_SOV_heavy_tank_chassis_3_medium"
 		texturefile = "gfx/interface/technologies/SOV/SOV_ww1_super_heavy_tank.dds"
 	}
 

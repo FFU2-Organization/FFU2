@@ -5,10 +5,122 @@ technologies = {
 	# Improved Light Tank Chassis
 	# Advanced Light Tank Chassis
 	#
-	# Inter-War Heavy Tank
+	# 
 	# Basic Heavy Tank Chassis
+	# Improved Heavy Tank Chassis
+	# Advanced Heavy Tank Chassis
 	#
-	# Super-Heavy Tank Chassis
+	###
+
+	tank_unlocker1 = {
+
+		research_speed_factor = 0.05
+		
+		path = {
+			leads_to_tech = tank_unlocker2
+			research_cost_coeff = 1
+		}
+		
+		start_year = 1903
+		research_cost = 1
+		
+		folder = {
+			name = armour_folder
+			position = { x = -4 y = 1 }
+		}
+
+		folder = {
+			name = nsb_armour_folder
+			position = { x = 3 y = 1 }
+		}
+		
+		ai_will_do = {
+			factor = 200
+		}
+		
+		categories = {
+			electronics
+		}
+	}
+	
+	tank_unlocker2 = {
+
+		desc = "TANK_UNLOCKER_SPECIAL"
+		research_speed_factor = 0.05
+		on_research_complete = {
+			custom_effect_tooltip = TANK_UNLOCKER_RESEARCHED
+		}
+
+		allow = {
+            date > 1915.6.1
+        }
+		
+		start_year = 1915
+		research_cost = 0.5
+		enable_equipment_modules = {
+			tank_torsion_bar_suspension
+			#tank_bogie_suspension
+			#tank_wheeled_suspension
+
+			tank_gasoline_engine
+			
+			tank_riveted_armor
+
+			#tank_heavy_two_man_tank_turret
+			#tank_heavy_three_man_tank_turret
+			#tank_heavy_fixed_superstructure_turret
+
+			additional_machine_guns
+			#extra_ammo_storage
+			#wet_ammo_storage
+			#expanded_fuel_tank
+
+			secondary_turret_hmg
+			secondary_turret_small_cannon
+
+			
+			ffu2_tank_module_unditching_beam
+			ffu2_tank_module_trench_crossing_fascine
+
+			ffu2_tank_module_improved_ventilation
+			ffu2_tank_module_anti_grenade_screens
+		}
+		
+		path = {
+			leads_to_tech = ww1_light_tank
+			research_cost_coeff = 1
+		}
+		path = {
+			leads_to_tech = ww1_heavy_tank
+			research_cost_coeff = 1
+		}
+		path = {
+			leads_to_tech = engine_tech_1
+			research_cost_coeff = 1
+		}
+		path = {
+			leads_to_tech = armor_tech_1
+			research_cost_coeff = 1
+		}
+
+		folder = {
+			name = armour_folder
+			position = { x = -4 y = 3 }
+		}
+
+		folder = {
+			name = nsb_armour_folder
+			position = { x = 3 y = 3 }
+		}
+		
+		ai_will_do = {
+			factor = 200
+		}
+		
+		categories = {
+			electronics
+		}
+	}
 
 	gwtank = { #Armored Car
 
@@ -19,15 +131,6 @@ technologies = {
 		}
 		
 		enable_equipment_modules = {
-			ffu2_tank_module_improved_observation_slits
-			ffu2_tank_module_improved_ventilation
-			ffu2_tank_module_trench_crossing_tail
-			ffu2_tank_module_unditching_beam
-			ffu2_tank_module_trench_crossing_fascine
-			ffu2_tank_module_improved_cooling_system
-			ffu2_tank_module_improved_crew_compartment
-			ffu2_tank_module_wireless_telegraph
-			ffu2_tank_module_anti_grenade_screens
 		}
 
 		enable_subunits = {	
@@ -43,20 +146,12 @@ technologies = {
 			leads_to_tech = ww1_armored_car_2
 			research_cost_coeff = 1
 		}
-		path = {
-			leads_to_tech = ww1_light_tank
-			research_cost_coeff = 1
-		}
-		path = {
-			leads_to_tech = ww1_heavy_tank
-			research_cost_coeff = 1
-		}
 	
 		research_cost = 1.2
 		start_year = 1910
 		folder = {
 			name = nsb_armour_folder
-			position = { x = -8 y = 0 }
+			position = { x = 0 y = 0 }
 		}
 		
 		ai_will_do = {
@@ -73,7 +168,10 @@ technologies = {
 		enable_equipments = { armored_car_equipment_1 }
 
 		research_cost = 1.2
-		folder = { name = nsb_armour_folder position={ x=-8 y = 2 } }
+		folder = {
+			name = nsb_armour_folder
+			position = { x=0 y = 2 }
+		}
 		categories = {
 			armor
 			cat_light_armor
@@ -122,7 +220,7 @@ technologies = {
 		research_cost = 1.5
 		folder = {
 			name = nsb_armour_folder
-			position = { x = -5 y = 3 }
+			position = { x = 3 y = 3 }
 		}
 		categories = {
 			armor
@@ -136,7 +234,7 @@ technologies = {
 		enable_equipments = { armored_car_equipment_2 }
 
 		research_cost = 1.2
-		folder = { name = nsb_armour_folder position={ x=-8 y = 5 } }
+		folder = { name = nsb_armour_folder position={ x=0 y = 5 } }
 		categories = {
 			armor
 			cat_light_armor
@@ -150,7 +248,7 @@ technologies = {
 		enable_equipments = { armored_car_equipment_3 }
 
 		research_cost = 1.2
-		folder = { name = nsb_armour_folder position={ x=-8 y = 10 } }
+		folder = { name = nsb_armour_folder position={ x=0 y = 10 } }
 		categories = {
 			armor
 			cat_light_armor
@@ -160,6 +258,9 @@ technologies = {
 	}
 
 	ww1_light_tank = { # Basic Light Tank Chassis
+		XOR = {
+			ww1_heavy_tank
+		}
 
 		enable_equipments = {
 			light_tank_chassis_1
@@ -174,8 +275,13 @@ technologies = {
 		}
 
 		enable_equipment_modules = {
-			tank_close_support_gun
-			tank_high_velocity_cannon
+			tank_small_cannon
+
+			tank_suspensionless_tracks
+			tank_light_one_man_tank_turret
+			tank_light_two_man_tank_turret
+			tank_light_three_man_tank_turret
+			#tank_light_fixed_superstructure_turret
 		}
 
 		on_research_complete = {
@@ -187,14 +293,11 @@ technologies = {
 			research_cost_coeff = 1
 		}
 
-		dependencies = {
-			tank_unlocker2 = 1
-		}
 		
 		research_cost = 2
 		folder = {
 			name = nsb_armour_folder
-			position = { x = -2 y = 4.5 }
+			position = { x = 0 y = 5 }
 		}
 		categories = {
 			armor
@@ -213,8 +316,12 @@ technologies = {
 		}
 
 		enable_equipment_modules = {
-			tank_small_cannon
-			tank_high_velocity_cannon_2
+			tank_small_cannon_2
+
+			ffu2_tank_module_trench_crossing_tail
+			ffu2_tank_module_improved_observation_slits
+			ffu2_tank_module_improved_crew_compartment
+			ffu2_tank_module_improved_cooling_system
 		}
 
 		path = {
@@ -225,14 +332,14 @@ technologies = {
 		research_cost = 2
 		folder = {
 			name = nsb_armour_folder
-			position = { x = -2 y = 8.5 }
+			position = { x = 0 y = 7 }
 		}
 		categories = {
 			armor
 			cat_light_armor
 		}
 		ai_will_do = { factor=1 }
-		start_year = 1917
+		start_year = 1916
 	}
 
 
@@ -246,35 +353,38 @@ technologies = {
 		}
 
 		enable_equipment_modules = {
-			tank_small_cannon_2
-			tank_high_velocity_cannon_3
+			tank_small_cannon_3
+			ffu2_tank_module_wireless_telegraph
 		}
 	
 		research_cost = 2
 		folder = {
 			name = nsb_armour_folder
-			position = { x = -2 y = 10.5 }
+			position = { x = 0 y = 9 }
 		}
 		categories = {
 			armor
 			cat_light_armor
 		}
 		ai_will_do = { factor=1 }
-		start_year = 1918
+		start_year = 1917
 	}
 	
-	ww1_heavy_tank = { # Inter-War Heavy Tank
+	ww1_heavy_tank = { # Basic Heavy Tank Chassis
+		XOR = {
+			ww1_light_tank
+		}
+
 		enable_equipments = {
-			heavy_tank_chassis_0
+			heavy_tank_chassis_1
 		}
 
 		enable_equipment_modules = {
 			tank_heavy_cannon
-			tank_medium_howitzer
+			tank_heavy_howitzer
 
 			ffu2_tank_module_side_sponsons
 			ffu2_tank_module_frontal_gun_mount
-			ffu2_tank_module_offset_gun_mount
 		}
 
 		enable_subunits = {
@@ -287,24 +397,53 @@ technologies = {
 			custom_effect_tooltip = UNLOCK_DIVISION_TEMPLATE
 		}
 
-		dependencies = {
-			tank_unlocker2 = 1
-		}
 
 		path = {
 			leads_to_tech = ww1_heavy_tank2
 			research_cost_coeff = 1
 		}
 
+		research_cost = 2
+		folder = {
+			name = nsb_armour_folder
+			position = { x = 3 y = 5 }
+		}
+		categories = { 
+			armor
+			cat_heavy_armor
+		}
+		ai_will_do = { factor=50 }
+		start_year = 1915
+	}
+
+	ww1_heavy_tank2 = { # Improved Heavy Tank Chassis
+		enable_equipments = {
+			heavy_tank_chassis_2
+			#heavy_tank_destroyer_chassis_1
+			#heavy_tank_artillery_chassis_1
+			#heavy_tank_aa_chassis_1
+		}
+
+		enable_equipment_modules = {
+			tank_heavy_cannon_2
+			tank_heavy_howitzer_2
+
+			ffu2_tank_module_multi_turret_layout
+
+			ffu2_tank_module_trench_crossing_tail
+			ffu2_tank_module_improved_crew_compartment
+			ffu2_tank_module_improved_cooling_system
+		}
+
 		path = {
-			leads_to_tech = ww1_super_heavy_tank
+			leads_to_tech = ww1_heavy_tank3
 			research_cost_coeff = 1
 		}
 
 		research_cost = 2
 		folder = {
 			name = nsb_armour_folder
-			position = { x = 1 y = 6.5 }
+			position = { x = 3 y = 7 }
 		}
 		categories = { 
 			armor
@@ -314,26 +453,27 @@ technologies = {
 		start_year = 1916
 	}
 
-	ww1_heavy_tank2 = { # Basic Heavy Tank Chassis
+	ww1_heavy_tank3 = { # Advanced Heavy Tank Chassis
 		enable_equipments = {
-			heavy_tank_chassis_1
+			heavy_tank_chassis_3
 			#heavy_tank_destroyer_chassis_1
 			#heavy_tank_artillery_chassis_1
 			#heavy_tank_aa_chassis_1
 		}
 
 		enable_equipment_modules = {
-			tank_heavy_cannon_2
-			tank_medium_howitzer_2
+			tank_heavy_cannon_3
+			tank_heavy_howitzer_3
 
-			ffu2_tank_module_multi_turret_layout
 			ffu2_tank_module_rotating_turret
+			ffu2_tank_module_wireless_telegraph
+			ffu2_tank_module_improved_observation_slits
 		}
 
 		research_cost = 2
 		folder = {
 			name = nsb_armour_folder
-			position = { x = 1 y = 8.5 }
+			position = { x = 3 y = 9 }
 		}
 		categories = { 
 			armor
@@ -341,48 +481,6 @@ technologies = {
 		}
 		ai_will_do = { factor=50 }
 		start_year = 1917
-	}
-
-	ww1_super_heavy_tank = { # Super-Heavy Tank Chassis
-
-		enable_equipments = {
-			super_heavy_tank_chassis_1
-			#super_heavy_tank_destroyer_chassis_1
-			#super_heavy_tank_artillery_chassis_1
-			#super_heavy_tank_aa_chassis_1
-		}
-
-		enable_subunits = {
-			super_heavy_armor
-		}
-
-		enable_equipment_modules = {
-			tank_super_heavy_cannon
-			tank_super_heavy_three_man_tank_turret
-			tank_super_heavy_four_man_tank_turret
-		}
-
-		on_research_complete = {
-
-			custom_effect_tooltip = UNLOCK_DIVISION_TEMPLATE
-		}
-	
-		research_cost = 2.5
-		start_year = 1917
-		folder = {
-			name = nsb_armour_folder
-			position = { x = 4 y = 8.5 }
-		}
-
-		
-		ai_will_do = {
-			factor = 0
-		}
-		
-		categories = {
-			armor
-			cat_heavy_armor
-		}
 	}
 	
 	armor_tech_1 = {
@@ -405,7 +503,7 @@ technologies = {
 		start_year = 1915
 		folder = {
 			name = nsb_armour_folder
-			position = { x = 1 y = 4.5 }
+			position = { x = 7 y = 6 }
 		}
 
 		categories = {
@@ -433,7 +531,7 @@ technologies = {
 		start_year = 1917
 		folder = {
 			name = nsb_armour_folder
-			position = { x = 1  y = 8.5 }
+			position = { x = 7 y = 8 }
 		}
 
 		categories = {
@@ -461,7 +559,7 @@ technologies = {
 		start_year = 1915
 		folder = {
 			name = nsb_armour_folder
-			position = { x = 2 y = 4.5 }
+			position = { x = 5 y = 5 }
 		}
 
 		categories = {
@@ -489,7 +587,7 @@ technologies = {
 		start_year = 1916
 		folder = {
 			name = nsb_armour_folder
-			position = { x = 2 y = 6.5 }
+			position = { x = 5 y = 7 }
 		}
 
 		categories = {
@@ -503,10 +601,10 @@ technologies = {
         #    tank_gas_turbine_engine
 		#}	
 
-		path = {
-			leads_to_tech = engine_tech_4
-			research_cost_coeff = 1
-		}
+		#path = {
+		#	leads_to_tech = engine_tech_4
+		#	research_cost_coeff = 1
+		#}
 		on_research_complete = {
 			custom_effect_tooltip = engine_tech_3_tt
 		}
@@ -515,7 +613,7 @@ technologies = {
 		start_year = 1917
 		folder = {
 			name = nsb_armour_folder
-			position = { x = 2 y = 8.5 }
+			position = { x = 5 y = 9 }
 		}
 
 		categories = {
@@ -529,13 +627,13 @@ technologies = {
 		start_year = 1918
 		folder = {
 			name = nsb_armour_folder
-			position = { x = 2 y = 10.5 }
+			position = { x = 5 y = 11 }
 		}
 		on_research_complete = {
 			custom_effect_tooltip = engine_tech_4_tt
 		}
 		show_effect_as_desc = yes
-
+	
 		categories = {
 			armor
 		}

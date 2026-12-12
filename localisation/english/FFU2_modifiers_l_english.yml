@@ -139,6 +139,21 @@
 
  consumer_goods_tt:0 " $MODIFIER_CONSUMER_GOODS_EXPECTED_VALUE$: $RIGHT|Y=%1$"
 
+ ffu2_armor_research_speed:0 "£armor_research_texticon  Armour research speed"
+ ffu2_armor_research_speed_tt:0 " $ffu2_armor_research_speed$: $RIGHT|+=%0$"
+ ffu2_light_tank_header:0 "§Y$light_tank_equipment$§!:"
+ ffu2_light_tank_header_line:0 "$ffu2_light_tank_header$\n"
+ ffu2_light_tank_build_cost_ic:0 "$ffu2_light_tank_header_line$     £production_cost_modifier_texticon  Production Cost"
+ ffu2_light_tank_build_cost_ic_tt:0 "     $STAT_COMMON_BUILD_COST_IC$ $RIGHT|-=%0$"
+ ffu2_light_tank_soft_attack:0 "[GetFfu2LightTankAttackHeader]     £soft_attack_modifier_texticon  Soft Attack"
+ ffu2_light_tank_soft_attack_tt:0 "     $STAT_ARMY_SOFT_ATTACK$$RIGHT|+=%0$"
+ ffu2_light_tank_breakthrough:0 "     £breakthrough_modifier_texticon  Breakthrough"
+ ffu2_light_tank_breakthrough_tt:0 "     $STAT_ARMY_BREAKTHROUGH$$RIGHT|+=%0$"
+ ffu2_light_tank_reliability:0 "     £avg_reliability_modifier_texticon  Reliability"
+ ffu2_light_tank_reliability_tt:0 "     $STAT_COMMON_RELIABILITY$$RIGHT|+=%0$"
+ ffu2_light_tank_defense:0 "     £defense_modifier_texticon  Defense"
+ ffu2_light_tank_defense_tt:0 "     $STAT_ARMY_DEFENSE$$RIGHT|+=%0$"
+
  SOV_imperial_russian_army_modifier:0 "Imperial Russian Army"
 
  SOV_east_prussia_offensive_modifier:0 "East Prussia Maneuvering"

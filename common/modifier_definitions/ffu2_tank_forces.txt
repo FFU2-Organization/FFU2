@@ -1,0 +1,42 @@
+# Equipment and research effects are applied by FRA_apply_tank_forces.
+ffu2_armor_research_speed = {
+	color_type = good
+	value_type = percentage
+	precision = 0
+	category = country
+}
+
+ffu2_light_tank_build_cost_ic = {
+	color_type = bad
+	value_type = percentage
+	precision = 0
+	category = country
+}
+
+ffu2_light_tank_soft_attack = {
+	color_type = good
+	value_type = percentage
+	precision = 0
+	category = country
+}
+
+ffu2_light_tank_breakthrough = {
+	color_type = good
+	value_type = percentage
+	precision = 0
+	category = country
+}
+
+ffu2_light_tank_reliability = {
+	color_type = good
+	value_type = percentage
+	precision = 0
+	category = country
+}
+
+ffu2_light_tank_defense = {
+	color_type = good
+	value_type = percentage
+	precision = 0
+	category = country
+}

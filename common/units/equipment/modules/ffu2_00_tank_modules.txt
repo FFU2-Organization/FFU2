@@ -8,10 +8,10 @@ equipment_modules = {
 		gfx = ffu2_tank_module_side_sponsons
 
 		add_stats = {
-			build_cost_ic = 2.5
-			breakthrough = 14
+			build_cost_ic = 4
+			breakthrough = 25
 			defense = 1
-			reliability = -0.03
+			reliability = -0.05
 		}
 		multiply_stats = {
 			maximum_speed = -0.05
@@ -42,40 +42,11 @@ equipment_modules = {
 			build_cost_ic = 1.5
 			breakthrough = 10
 			defense = 3
-			reliability = 0.02
-		}
-
-	}
-
-	ffu2_tank_module_offset_gun_mount = {
-		abbreviation = "ogm"
-		category = tank_heavy_turret_type
-		sfx = sfx_ui_sd_module_turret
-		gfx = ffu2_tank_module_offset_gun_mount
-
-		add_stats = {
-			build_cost_ic = 0.5
-			breakthrough = 7
-			defense = 1
+			reliability = 0.1
 		}
 		multiply_stats = {
 			soft_attack = -0.05
 			hard_attack = -0.05
-		}
-
-	}
-
-	ffu2_tank_module_rotating_turret = {
-		abbreviation = "rt"
-		category = tank_heavy_turret_type
-		sfx = sfx_ui_sd_module_turret
-		gfx = ffu2_tank_module_rotating_turret
-
-		add_stats = {
-			build_cost_ic = 3.5
-			breakthrough = 18
-			defense = 2
-			reliability = -0.05
 		}
 
 	}
@@ -85,16 +56,12 @@ equipment_modules = {
 		category = tank_heavy_turret_type
 		sfx = sfx_ui_sd_module_turret
 		gfx = ffu2_tank_module_multi_turret_layout
-
+		
 		add_stats = {
-			build_cost_ic = 5
-			breakthrough = 24
+			build_cost_ic = 3.5
+			breakthrough = 28
 			defense = 3
-			reliability = -0.1
-			fuel_consumption = 0.5
-		}
-		multiply_stats = {
-			maximum_speed = -0.1
+			reliability = 0.1
 		}
 		allowed_module_categories = {
 			special_type_slot_1 = {
@@ -112,6 +79,21 @@ equipment_modules = {
 		}
 	}
 
+	ffu2_tank_module_rotating_turret = {
+		abbreviation = "rt"
+		category = tank_heavy_turret_type
+		sfx = sfx_ui_sd_module_turret
+		gfx = ffu2_tank_module_rotating_turret
+
+		add_stats = {
+			build_cost_ic = 3.5
+			breakthrough = 30
+			defense = 9
+			reliability = 0.2
+		}
+
+	}
+
 	# Special Modules
 	ffu2_tank_module_improved_observation_slits = {
 		abbreviation = "ios"
@@ -120,11 +102,19 @@ equipment_modules = {
 		gfx = ffu2_tank_module_improved_observation_slits
 
 		add_stats = {
-			build_cost_ic = 0.5
-			breakthrough = 3
-			defense = 1
-		}
+			build_cost_ic = 2
 
+			soft_attack = 5
+			hard_attack = 3
+			breakthrough = 5
+			defense = 5
+		}
+		multiply_stats = {
+			soft_attack = 0.05
+			hard_attack = 0.15
+			breakthrough = 0.1
+			defense = 0.25
+		}
 	}
 
 	ffu2_tank_module_improved_ventilation = {
@@ -134,11 +124,8 @@ equipment_modules = {
 		gfx = ffu2_tank_module_improved_ventilation
 
 		add_stats = {
-			build_cost_ic = 0.4
-			reliability = 0.03
-		}
-		multiply_stats = {
-			soft_attack = 0.03
+			build_cost_ic = 2
+			reliability = 0.15
 		}
 
 	}
@@ -150,11 +137,10 @@ equipment_modules = {
 		gfx = ffu2_tank_module_trench_crossing_tail
 
 		add_stats = {
-			build_cost_ic = 0.5
-			breakthrough = 4
-		}
-		multiply_stats = {
-			maximum_speed = -0.03
+			build_cost_ic = 2
+			breakthrough = 6
+			reliability = 0.05
+			defense = 1
 		}
 
 	}
@@ -166,7 +152,7 @@ equipment_modules = {
 		gfx = ffu2_tank_module_unditching_beam
 
 		add_stats = {
-			build_cost_ic = 0.5
+			build_cost_ic = 2
 			reliability = 0.05
 		}
 
@@ -179,7 +165,7 @@ equipment_modules = {
 		gfx = ffu2_tank_module_trench_crossing_fascine
 
 		add_stats = {
-			build_cost_ic = 0.75
+			build_cost_ic = 2
 			breakthrough = 5
 			defense = 1
 		}
@@ -196,10 +182,12 @@ equipment_modules = {
 		gfx = ffu2_tank_module_improved_cooling_system
 
 		add_stats = {
-			build_cost_ic = 0.75
-			reliability = 0.07
+			build_cost_ic = 2
+			reliability = 0.1
 		}
-
+		multiply_stats = {
+			reliability = 0.25
+		}
 	}
 
 	ffu2_tank_module_improved_crew_compartment = {
@@ -209,12 +197,12 @@ equipment_modules = {
 		gfx = ffu2_tank_module_improved_crew_compartment
 
 		add_stats = {
-			build_cost_ic = 0.8
+			build_cost_ic = 2
 			breakthrough = 3
 			defense = 2
 		}
 		multiply_stats = {
-			soft_attack = 0.04
+			soft_attack = 0.1
 		}
 
 	}
@@ -226,9 +214,13 @@ equipment_modules = {
 		gfx = ffu2_tank_module_wireless_telegraph
 
 		add_stats = {
-			build_cost_ic = 1
+			build_cost_ic = 2
 			breakthrough = 5
 			defense = 2
+		}
+		multiply_stats = {
+			breakthrough = 0.25
+			defense = 0.25
 		}
 
 	}
@@ -240,9 +232,9 @@ equipment_modules = {
 		gfx = ffu2_tank_module_anti_grenade_screens
 
 		add_stats = {
-			build_cost_ic = 0.5
-			defense = 2
-			armor_value = 1
+			build_cost_ic = 2
+			defense = 4
+			armor_value = 5
 		}
 
 	}

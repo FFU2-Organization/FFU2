@@ -1,0 +1,8 @@
+defined_text = {
+    name = GetFfu2LightTankAttackHeader
+    text = {
+        trigger = { check_variable = { FRA_light_tank_build_cost_ic < 0 } }
+        localization_key = generic_null
+    }
+    text = { localization_key = ffu2_light_tank_header_line }
+}

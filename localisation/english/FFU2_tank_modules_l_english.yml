@@ -5,8 +5,6 @@
  ffu2_tank_module_side_sponsons_desc:0 "Weapons mounted in armored projections on the sides of the hull provide a wide field of fire, at the expense of additional weight and complexity."
  ffu2_tank_module_frontal_gun_mount:0 "Frontal Gun Mount"
  ffu2_tank_module_frontal_gun_mount_desc:0 "Mounting the main gun directly in the front of the hull simplifies the design, but limits its field of fire."
- ffu2_tank_module_offset_gun_mount:0 "Offset Gun Mount"
- ffu2_tank_module_offset_gun_mount_desc:0 "An offset gun mount makes use of the limited space inside the hull without requiring a complex turret mechanism, though its field of fire is restricted."
  ffu2_tank_module_rotating_turret:0 "Rotating Turret"
  ffu2_tank_module_rotating_turret_desc:0 "A fully rotating turret allows the main armament to engage targets in different directions without turning the hull, but requires a more complex mechanism."
  ffu2_tank_module_multi_turret_layout:0 "Multi-Turret Layout"

@@ -14,12 +14,6 @@ spriteTypes = {
 	}
 
 	spriteType = {
-		name = "GFX_EMI_ffu2_tank_module_offset_gun_mount"
-		textureFile = "gfx/interface/equipmentdesigner/tanks/modules/ffu2_tank_module_offset_gun_mount.dds"
-		legacy_lazy_load = no
-	}
-
-	spriteType = {
 		name = "GFX_EMI_ffu2_tank_module_rotating_turret"
 		textureFile = "gfx/interface/equipmentdesigner/tanks/modules/ffu2_tank_module_rotating_turret.dds"
 		legacy_lazy_load = no

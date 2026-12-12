@@ -449,6 +449,63 @@ ffu2_fq_can_820 = {
     }
 }
 
+ffu2_fq_can_1291 = {
+    has_focus_tree = british_focus
+    NOT = {
+        has_completed_focus = ENG_lincoln_tank_works
+    }
+    has_capitulated = no
+    OR = {
+        has_completed_focus = ENG_little_willie
+    }
+    AND = {
+        owns_state = 10
+        controls_state = 10
+    }
+}
+
+ffu2_fq_can_1292 = {
+    has_focus_tree = british_focus
+    NOT = {
+        has_completed_focus = ENG_mark_i_order
+    }
+    has_capitulated = no
+    OR = {
+        has_completed_focus = ENG_lincoln_tank_works
+    }
+    AND = {
+        has_tech = ww1_heavy_tank
+    }
+}
+
+ffu2_fq_can_1293 = {
+    has_focus_tree = british_focus
+    NOT = {
+        has_completed_focus = ENG_mark_iv_contracts
+    }
+    has_capitulated = no
+    OR = {
+        has_completed_focus = ENG_lincoln_tank_works
+    }
+}
+
+ffu2_fq_can_1294 = {
+    has_focus_tree = british_focus
+    NOT = {
+        has_completed_focus = ENG_heavy_tank_series
+    }
+    has_capitulated = no
+    OR = {
+        has_completed_focus = ENG_mark_i_order
+    }
+    OR = {
+        has_completed_focus = ENG_mark_iv_contracts
+    }
+    AND = {
+        has_tech = ww1_heavy_tank2
+    }
+}
+
 ffu2_fq_can_821 = {
     has_focus_tree = british_focus
     NOT = {

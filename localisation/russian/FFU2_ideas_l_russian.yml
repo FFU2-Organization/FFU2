@@ -487,6 +487,9 @@
 
  FRA_war_zone_modifier:0 "Они не пройдут!"
 
+ FRA_tank_forces:0 "Французские танковые войска"
+ FRA_tank_forces_desc:0 "От первых испытаний до серийного выпуска Renault FT армия и промышленность вместе развивают французские танковые войска."
+
  FRA_wartime_economy_spirit:0 "Wartime Economy Spirit"
 
  FRA_ww1_revanchism:0 "Реваншизм"

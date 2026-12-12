@@ -62199,12 +62199,258 @@ scripted_gui = {
                 }
             }
 
+            b1295_visible = {
+                NOT = {
+                    AND = {
+                        ffu2_fq_idle = no
+                        has_shine_effect_on_focus = FRA_estienne_initiative
+                    }
+                }
+                set_temp_variable = {
+                    ffu2_fq_frame_1295 = 1
+                }
+                OR = {
+                    AND = {
+                        is_in_array = {
+                            ffu2_fq_queue = 1295
+                        }
+                        set_temp_variable = {
+                            ffu2_fq_frame_1295 = 2
+                        }
+                    }
+                    NOT = {
+                        is_in_array = {
+                            ffu2_fq_queue = 1295
+                        }
+                    }
+                }
+                NOT = {
+                    has_completed_focus = FRA_estienne_initiative
+                }
+            }
+
+            b1297_visible = {
+                NOT = {
+                    AND = {
+                        ffu2_fq_idle = no
+                        has_shine_effect_on_focus = FRA_billancourt_works
+                    }
+                }
+                set_temp_variable = {
+                    ffu2_fq_frame_1297 = 1
+                }
+                OR = {
+                    AND = {
+                        is_in_array = {
+                            ffu2_fq_queue = 1297
+                        }
+                        set_temp_variable = {
+                            ffu2_fq_frame_1297 = 2
+                        }
+                    }
+                    NOT = {
+                        is_in_array = {
+                            ffu2_fq_queue = 1297
+                        }
+                    }
+                }
+                NOT = {
+                    has_completed_focus = FRA_billancourt_works
+                }
+            }
+
+            b1298_visible = {
+                NOT = {
+                    AND = {
+                        ffu2_fq_idle = no
+                        has_shine_effect_on_focus = FRA_thousand_renaults
+                    }
+                }
+                set_temp_variable = {
+                    ffu2_fq_frame_1298 = 1
+                }
+                OR = {
+                    AND = {
+                        is_in_array = {
+                            ffu2_fq_queue = 1298
+                        }
+                        set_temp_variable = {
+                            ffu2_fq_frame_1298 = 2
+                        }
+                    }
+                    NOT = {
+                        is_in_array = {
+                            ffu2_fq_queue = 1298
+                        }
+                    }
+                }
+                NOT = {
+                    has_completed_focus = FRA_thousand_renaults
+                }
+            }
+
+            b1299_visible = {
+                NOT = {
+                    AND = {
+                        ffu2_fq_idle = no
+                        has_shine_effect_on_focus = FRA_rotating_turret
+                    }
+                }
+                set_temp_variable = {
+                    ffu2_fq_frame_1299 = 1
+                }
+                OR = {
+                    AND = {
+                        is_in_array = {
+                            ffu2_fq_queue = 1299
+                        }
+                        set_temp_variable = {
+                            ffu2_fq_frame_1299 = 2
+                        }
+                    }
+                    NOT = {
+                        is_in_array = {
+                            ffu2_fq_queue = 1299
+                        }
+                    }
+                }
+                NOT = {
+                    has_completed_focus = FRA_rotating_turret
+                }
+            }
+
+            b1300_visible = {
+                NOT = {
+                    AND = {
+                        ffu2_fq_idle = no
+                        has_shine_effect_on_focus = FRA_infantry_escort_tanks
+                    }
+                }
+                set_temp_variable = {
+                    ffu2_fq_frame_1300 = 1
+                }
+                OR = {
+                    AND = {
+                        is_in_array = {
+                            ffu2_fq_queue = 1300
+                        }
+                        set_temp_variable = {
+                            ffu2_fq_frame_1300 = 2
+                        }
+                    }
+                    NOT = {
+                        is_in_array = {
+                            ffu2_fq_queue = 1300
+                        }
+                    }
+                }
+                NOT = {
+                    has_completed_focus = FRA_infantry_escort_tanks
+                }
+            }
+
+            b1302_visible = {
+                NOT = {
+                    AND = {
+                        ffu2_fq_idle = no
+                        has_shine_effect_on_focus = FRA_steel_hornets
+                    }
+                }
+                set_temp_variable = {
+                    ffu2_fq_frame_1302 = 1
+                }
+                OR = {
+                    AND = {
+                        is_in_array = {
+                            ffu2_fq_queue = 1302
+                        }
+                        set_temp_variable = {
+                            ffu2_fq_frame_1302 = 2
+                        }
+                    }
+                    NOT = {
+                        is_in_array = {
+                            ffu2_fq_queue = 1302
+                        }
+                    }
+                }
+                NOT = {
+                    has_completed_focus = FRA_steel_hornets
+                }
+            }
+
             b737_click_enabled = {
                 OR = {
                     is_in_array = {
                         ffu2_fq_queue = 737
                     }
 
+                    check_variable = {
+                        ffu2_fq_queue^num < 100
+                    }
+                }
+            }
+
+            b1295_click_enabled = {
+                OR = {
+                    is_in_array = {
+                        ffu2_fq_queue = 1295
+                    }
+                    check_variable = {
+                        ffu2_fq_queue^num < 100
+                    }
+                }
+            }
+
+            b1297_click_enabled = {
+                OR = {
+                    is_in_array = {
+                        ffu2_fq_queue = 1297
+                    }
+                    check_variable = {
+                        ffu2_fq_queue^num < 100
+                    }
+                }
+            }
+
+            b1298_click_enabled = {
+                OR = {
+                    is_in_array = {
+                        ffu2_fq_queue = 1298
+                    }
+                    check_variable = {
+                        ffu2_fq_queue^num < 100
+                    }
+                }
+            }
+
+            b1299_click_enabled = {
+                OR = {
+                    is_in_array = {
+                        ffu2_fq_queue = 1299
+                    }
+                    check_variable = {
+                        ffu2_fq_queue^num < 100
+                    }
+                }
+            }
+
+            b1300_click_enabled = {
+                OR = {
+                    is_in_array = {
+                        ffu2_fq_queue = 1300
+                    }
+                    check_variable = {
+                        ffu2_fq_queue^num < 100
+                    }
+                }
+            }
+
+            b1302_click_enabled = {
+                OR = {
+                    is_in_array = {
+                        ffu2_fq_queue = 1302
+                    }
                     check_variable = {
                         ffu2_fq_queue^num < 100
                     }
@@ -62218,6 +62464,60 @@ scripted_gui = {
 
                 is_in_array = {
                     ffu2_fq_queue = 737
+                }
+            }
+
+            t1295_visible = {
+                NOT = {
+                    has_completed_focus = FRA_estienne_initiative
+                }
+                is_in_array = {
+                    ffu2_fq_queue = 1295
+                }
+            }
+
+            t1297_visible = {
+                NOT = {
+                    has_completed_focus = FRA_billancourt_works
+                }
+                is_in_array = {
+                    ffu2_fq_queue = 1297
+                }
+            }
+
+            t1298_visible = {
+                NOT = {
+                    has_completed_focus = FRA_thousand_renaults
+                }
+                is_in_array = {
+                    ffu2_fq_queue = 1298
+                }
+            }
+
+            t1299_visible = {
+                NOT = {
+                    has_completed_focus = FRA_rotating_turret
+                }
+                is_in_array = {
+                    ffu2_fq_queue = 1299
+                }
+            }
+
+            t1300_visible = {
+                NOT = {
+                    has_completed_focus = FRA_infantry_escort_tanks
+                }
+                is_in_array = {
+                    ffu2_fq_queue = 1300
+                }
+            }
+
+            t1302_visible = {
+                NOT = {
+                    has_completed_focus = FRA_steel_hornets
+                }
+                is_in_array = {
+                    ffu2_fq_queue = 1302
                 }
             }
 
@@ -66489,6 +66789,108 @@ scripted_gui = {
                 ffu2_fq_reindex = yes
             }
 
+            b1295_click = {
+                if = {
+                    limit = {
+                        is_in_array = {
+                            ffu2_fq_queue = 1295
+                        }
+                    }
+                    remove_from_array = {
+                        ffu2_fq_queue = 1295
+                    }
+                }
+                else = {
+                    ffu2_fq_add_1295 = yes
+                }
+                ffu2_fq_reindex = yes
+            }
+
+            b1297_click = {
+                if = {
+                    limit = {
+                        is_in_array = {
+                            ffu2_fq_queue = 1297
+                        }
+                    }
+                    remove_from_array = {
+                        ffu2_fq_queue = 1297
+                    }
+                }
+                else = {
+                    ffu2_fq_add_1297 = yes
+                }
+                ffu2_fq_reindex = yes
+            }
+
+            b1298_click = {
+                if = {
+                    limit = {
+                        is_in_array = {
+                            ffu2_fq_queue = 1298
+                        }
+                    }
+                    remove_from_array = {
+                        ffu2_fq_queue = 1298
+                    }
+                }
+                else = {
+                    ffu2_fq_add_1298 = yes
+                }
+                ffu2_fq_reindex = yes
+            }
+
+            b1299_click = {
+                if = {
+                    limit = {
+                        is_in_array = {
+                            ffu2_fq_queue = 1299
+                        }
+                    }
+                    remove_from_array = {
+                        ffu2_fq_queue = 1299
+                    }
+                }
+                else = {
+                    ffu2_fq_add_1299 = yes
+                }
+                ffu2_fq_reindex = yes
+            }
+
+            b1300_click = {
+                if = {
+                    limit = {
+                        is_in_array = {
+                            ffu2_fq_queue = 1300
+                        }
+                    }
+                    remove_from_array = {
+                        ffu2_fq_queue = 1300
+                    }
+                }
+                else = {
+                    ffu2_fq_add_1300 = yes
+                }
+                ffu2_fq_reindex = yes
+            }
+
+            b1302_click = {
+                if = {
+                    limit = {
+                        is_in_array = {
+                            ffu2_fq_queue = 1302
+                        }
+                    }
+                    remove_from_array = {
+                        ffu2_fq_queue = 1302
+                    }
+                }
+                else = {
+                    ffu2_fq_add_1302 = yes
+                }
+                ffu2_fq_reindex = yes
+            }
+
             b738_click = {
                 if = {
                     limit = {
@@ -67683,6 +68085,30 @@ scripted_gui = {
 
             b737 = {
                 frame = ffu2_fq_frame_737
+            }
+
+            b1295 = {
+                frame = ffu2_fq_frame_1295
+            }
+
+            b1297 = {
+                frame = ffu2_fq_frame_1297
+            }
+
+            b1298 = {
+                frame = ffu2_fq_frame_1298
+            }
+
+            b1299 = {
+                frame = ffu2_fq_frame_1299
+            }
+
+            b1300 = {
+                frame = ffu2_fq_frame_1300
+            }
+
+            b1302 = {
+                frame = ffu2_fq_frame_1302
             }
 
             b738 = {
@@ -69891,12 +70317,176 @@ scripted_gui = {
                 }
             }
 
+            b1291_visible = {
+                NOT = {
+                    AND = {
+                        ffu2_fq_idle = no
+                        has_shine_effect_on_focus = ENG_lincoln_tank_works
+                    }
+                }
+                set_temp_variable = {
+                    ffu2_fq_frame_1291 = 1
+                }
+                OR = {
+                    AND = {
+                        is_in_array = {
+                            ffu2_fq_queue = 1291
+                        }
+                        set_temp_variable = {
+                            ffu2_fq_frame_1291 = 2
+                        }
+                    }
+                    NOT = {
+                        is_in_array = {
+                            ffu2_fq_queue = 1291
+                        }
+                    }
+                }
+                NOT = {
+                    has_completed_focus = ENG_lincoln_tank_works
+                }
+            }
+
+            b1292_visible = {
+                NOT = {
+                    AND = {
+                        ffu2_fq_idle = no
+                        has_shine_effect_on_focus = ENG_mark_i_order
+                    }
+                }
+                set_temp_variable = {
+                    ffu2_fq_frame_1292 = 1
+                }
+                OR = {
+                    AND = {
+                        is_in_array = {
+                            ffu2_fq_queue = 1292
+                        }
+                        set_temp_variable = {
+                            ffu2_fq_frame_1292 = 2
+                        }
+                    }
+                    NOT = {
+                        is_in_array = {
+                            ffu2_fq_queue = 1292
+                        }
+                    }
+                }
+                NOT = {
+                    has_completed_focus = ENG_mark_i_order
+                }
+            }
+
+            b1293_visible = {
+                NOT = {
+                    AND = {
+                        ffu2_fq_idle = no
+                        has_shine_effect_on_focus = ENG_mark_iv_contracts
+                    }
+                }
+                set_temp_variable = {
+                    ffu2_fq_frame_1293 = 1
+                }
+                OR = {
+                    AND = {
+                        is_in_array = {
+                            ffu2_fq_queue = 1293
+                        }
+                        set_temp_variable = {
+                            ffu2_fq_frame_1293 = 2
+                        }
+                    }
+                    NOT = {
+                        is_in_array = {
+                            ffu2_fq_queue = 1293
+                        }
+                    }
+                }
+                NOT = {
+                    has_completed_focus = ENG_mark_iv_contracts
+                }
+            }
+
+            b1294_visible = {
+                NOT = {
+                    AND = {
+                        ffu2_fq_idle = no
+                        has_shine_effect_on_focus = ENG_heavy_tank_series
+                    }
+                }
+                set_temp_variable = {
+                    ffu2_fq_frame_1294 = 1
+                }
+                OR = {
+                    AND = {
+                        is_in_array = {
+                            ffu2_fq_queue = 1294
+                        }
+                        set_temp_variable = {
+                            ffu2_fq_frame_1294 = 2
+                        }
+                    }
+                    NOT = {
+                        is_in_array = {
+                            ffu2_fq_queue = 1294
+                        }
+                    }
+                }
+                NOT = {
+                    has_completed_focus = ENG_heavy_tank_series
+                }
+            }
+
             b820_click_enabled = {
                 OR = {
                     is_in_array = {
                         ffu2_fq_queue = 820
                     }
 
+                    check_variable = {
+                        ffu2_fq_queue^num < 100
+                    }
+                }
+            }
+
+            b1291_click_enabled = {
+                OR = {
+                    is_in_array = {
+                        ffu2_fq_queue = 1291
+                    }
+                    check_variable = {
+                        ffu2_fq_queue^num < 100
+                    }
+                }
+            }
+
+            b1292_click_enabled = {
+                OR = {
+                    is_in_array = {
+                        ffu2_fq_queue = 1292
+                    }
+                    check_variable = {
+                        ffu2_fq_queue^num < 100
+                    }
+                }
+            }
+
+            b1293_click_enabled = {
+                OR = {
+                    is_in_array = {
+                        ffu2_fq_queue = 1293
+                    }
+                    check_variable = {
+                        ffu2_fq_queue^num < 100
+                    }
+                }
+            }
+
+            b1294_click_enabled = {
+                OR = {
+                    is_in_array = {
+                        ffu2_fq_queue = 1294
+                    }
                     check_variable = {
                         ffu2_fq_queue^num < 100
                     }
@@ -69910,6 +70500,42 @@ scripted_gui = {
 
                 is_in_array = {
                     ffu2_fq_queue = 820
+                }
+            }
+
+            t1291_visible = {
+                NOT = {
+                    has_completed_focus = ENG_lincoln_tank_works
+                }
+                is_in_array = {
+                    ffu2_fq_queue = 1291
+                }
+            }
+
+            t1292_visible = {
+                NOT = {
+                    has_completed_focus = ENG_mark_i_order
+                }
+                is_in_array = {
+                    ffu2_fq_queue = 1292
+                }
+            }
+
+            t1293_visible = {
+                NOT = {
+                    has_completed_focus = ENG_mark_iv_contracts
+                }
+                is_in_array = {
+                    ffu2_fq_queue = 1293
+                }
+            }
+
+            t1294_visible = {
+                NOT = {
+                    has_completed_focus = ENG_heavy_tank_series
+                }
+                is_in_array = {
+                    ffu2_fq_queue = 1294
                 }
             }
 
@@ -74603,6 +75229,74 @@ scripted_gui = {
                 ffu2_fq_reindex = yes
             }
 
+            b1291_click = {
+                if = {
+                    limit = {
+                        is_in_array = {
+                            ffu2_fq_queue = 1291
+                        }
+                    }
+                    remove_from_array = {
+                        ffu2_fq_queue = 1291
+                    }
+                }
+                else = {
+                    ffu2_fq_add_1291 = yes
+                }
+                ffu2_fq_reindex = yes
+            }
+
+            b1292_click = {
+                if = {
+                    limit = {
+                        is_in_array = {
+                            ffu2_fq_queue = 1292
+                        }
+                    }
+                    remove_from_array = {
+                        ffu2_fq_queue = 1292
+                    }
+                }
+                else = {
+                    ffu2_fq_add_1292 = yes
+                }
+                ffu2_fq_reindex = yes
+            }
+
+            b1293_click = {
+                if = {
+                    limit = {
+                        is_in_array = {
+                            ffu2_fq_queue = 1293
+                        }
+                    }
+                    remove_from_array = {
+                        ffu2_fq_queue = 1293
+                    }
+                }
+                else = {
+                    ffu2_fq_add_1293 = yes
+                }
+                ffu2_fq_reindex = yes
+            }
+
+            b1294_click = {
+                if = {
+                    limit = {
+                        is_in_array = {
+                            ffu2_fq_queue = 1294
+                        }
+                    }
+                    remove_from_array = {
+                        ffu2_fq_queue = 1294
+                    }
+                }
+                else = {
+                    ffu2_fq_add_1294 = yes
+                }
+                ffu2_fq_reindex = yes
+            }
+
             b821_click = {
                 if = {
                     limit = {
@@ -75979,6 +76673,22 @@ scripted_gui = {
 
             b820 = {
                 frame = ffu2_fq_frame_820
+            }
+
+            b1291 = {
+                frame = ffu2_fq_frame_1291
+            }
+
+            b1292 = {
+                frame = ffu2_fq_frame_1292
+            }
+
+            b1293 = {
+                frame = ffu2_fq_frame_1293
+            }
+
+            b1294 = {
+                frame = ffu2_fq_frame_1294
             }
 
             b821 = {

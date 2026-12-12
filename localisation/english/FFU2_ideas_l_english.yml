@@ -487,6 +487,9 @@
 
  FRA_war_zone_modifier:0 "On ne passe pas !"
 
+ FRA_tank_forces:0 "French Tank Corps"
+ FRA_tank_forces_desc:0 "From the first trials to mass production of the Renault FT, the army and industry work together to develop the French Tank Corps."
+
  FRA_wartime_economy_spirit:0 "Wartime Economy Spirit"
 
  FRA_ww1_revanchism:0 "Revanchism"

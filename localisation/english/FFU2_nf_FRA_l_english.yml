@@ -154,8 +154,26 @@
  FRA_tank_revolution:0 "Tank Revolution"
  FRA_tank_revolution_desc:0 ""
 
- FRA_renault_ft:0 "Renault FT"
- FRA_renault_ft_desc:0 ""
+ FRA_estienne_initiative:0 "Estienne’s Initiative"
+ FRA_estienne_initiative_desc:0 "Colonel Estienne proposes a small team of officers to conduct trials of tracked vehicles. Their reports will go straight to the Minister of War."
+
+ FRA_renault_ft:0 "The Renault FT Project"
+ FRA_renault_ft_desc:0 "Louis Renault has proposed a compact vehicle with a crew of two. We shall commission a prototype and set aside a proving ground for trials."
+
+ FRA_billancourt_works:0 "The Billancourt Works"
+ FRA_billancourt_works_desc:0 "There is room for two new assembly halls along the Seine at Billancourt. Barges can bring steel straight to the factory wharves."
+
+ FRA_thousand_renaults:0 "A Thousand Renaults"
+ FRA_thousand_renaults_desc:0 "The order exceeds the capacity of a single factory. We shall distribute drawings to subcontractors and divide the work among them."
+
+ FRA_rotating_turret:0 "The Revolving Turret"
+ FRA_rotating_turret_desc:0 "During trials, crew commanders praised the view from the revolving turret. We shall adopt it for the entire production run."
+
+ FRA_infantry_escort_tanks:0 "Infantry Escort Tanks"
+ FRA_infantry_escort_tanks_desc:0 "Joint exercises will teach infantrymen and tank crews to keep pace with one another. Mechanics can use the intervals to investigate recurring faults."
+
+ FRA_steel_hornets:0 "Swarm of Steel Hornets"
+ FRA_steel_hornets_desc:0 "Train after train leaves the factory yards laden with light tanks. The crews trained at Champlieu follow the first hundred machines to the front."
 
  FRA_threeyear_law:0 "Three-Year Law"
  FRA_threeyear_law_desc:0 ""
