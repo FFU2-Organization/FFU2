@@ -1,4 +1,4 @@
-# Equipment and research effects are applied by FRA_apply_tank_forces.
+# Display-only tokens for FRA_tank_forces; actual research and equipment effects are applied via hidden_ideas in common/ideas/FRA.txt.
 ffu2_armor_research_speed = {
 	color_type = good
 	value_type = percentage
@@ -9,7 +9,7 @@ ffu2_armor_research_speed = {
 ffu2_light_tank_build_cost_ic = {
 	color_type = bad
 	value_type = percentage
-	precision = 0
+	precision = 1
 	category = country
 }
 

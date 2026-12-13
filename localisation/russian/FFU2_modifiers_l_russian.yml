@@ -144,7 +144,7 @@
  ffu2_light_tank_header:0 "§Y$light_tank_equipment$§!:"
  ffu2_light_tank_header_line:0 "$ffu2_light_tank_header$\n"
  ffu2_light_tank_build_cost_ic:0 "$ffu2_light_tank_header_line$     £production_cost_modifier_texticon  Стоимость производства"
- ffu2_light_tank_build_cost_ic_tt:0 "     $STAT_COMMON_BUILD_COST_IC$$RIGHT|-=%0$"
+ ffu2_light_tank_build_cost_ic_tt:0 "     $STAT_COMMON_BUILD_COST_IC$$RIGHT|-=%1$"
  ffu2_light_tank_soft_attack:0 "[GetFfu2LightTankAttackHeader]     £soft_attack_modifier_texticon  Противопехотная атака"
  ffu2_light_tank_soft_attack_tt:0 "     $STAT_ARMY_SOFT_ATTACK$ $RIGHT|+=%0$"
  ffu2_light_tank_breakthrough:0 "     £breakthrough_modifier_texticon  Прорыв"
