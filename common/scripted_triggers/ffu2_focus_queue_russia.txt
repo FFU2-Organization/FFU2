@@ -20,9 +20,6 @@ ffu2_fq_can_596 = {
     OR = {
         has_completed_focus = RUS_ww1_recover_after_civwar
     }
-
-    AND = {
-    }
 }
 
 ffu2_fq_can_597 = {

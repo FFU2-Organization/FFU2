@@ -171,6 +171,14 @@ recruit_character = FRA_louis_pivet
 
 	add_dynamic_modifier = { modifier = FRA_economic_situation }
 
+	# FRA_tank_forces is activated by Estienne’s Initiative.
+	set_variable = { FRA_armor_research_speed         = 0.10 }
+	set_variable = { FRA_light_tank_build_cost_ic     = 0 }
+	set_variable = { FRA_light_tank_soft_attack       = 0 }
+	set_variable = { FRA_light_tank_breakthrough      = 0 }
+	set_variable = { FRA_light_tank_reliability       = 0 }
+	set_variable = { FRA_light_tank_defense           = 0 }
+
 	
 	create_equipment_variant = {
 		type = support_equipment_1

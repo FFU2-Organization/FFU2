@@ -280,6 +280,24 @@ defined_text = {
                     v = 737
                 }
                 check_variable = {
+                    v = 1295
+                }
+                check_variable = {
+                    v = 1297
+                }
+                check_variable = {
+                    v = 1298
+                }
+                check_variable = {
+                    v = 1299
+                }
+                check_variable = {
+                    v = 1300
+                }
+                check_variable = {
+                    v = 1302
+                }
+                check_variable = {
                     v = 738
                 }
                 check_variable = {
@@ -439,6 +457,20 @@ defined_text = {
 
             check_variable = {
                 v < 883
+            }
+        }
+
+        localization_key = "[ffu2_fq_icon_uk]"
+    }
+
+    text = {
+        trigger = {
+            check_variable = {
+                v > 1290
+            }
+
+            check_variable = {
+                v < 1295
             }
         }
 
@@ -843,7 +875,7 @@ defined_text = {
             }
         }
 
-        localization_key = "GFX_GER_a7v-86394"
+        localization_key = "GFX_focus_generic_A7V_tank"
     }
 
     text = {
@@ -2897,7 +2929,7 @@ defined_text = {
             }
         }
 
-        localization_key = "GFX_TUR_fleet_expansion-45124"
+        localization_key = "GFX_focus_generic_refit_civilian_ships"
     }
 
     text = {
@@ -3067,7 +3099,7 @@ defined_text = {
             }
         }
 
-        localization_key = "GFX_focus_generic_coastal_fort"
+        localization_key = "GFX_focus_BEL_better_than_maginot"
     }
 
     text = {
@@ -3467,7 +3499,7 @@ defined_text = {
             }
         }
 
-        localization_key = "GFX_goal_generic_occupy_start_war"
+        localization_key = "GFX_TUR_the_die_is_cast"
     }
 
     text = {
@@ -3477,7 +3509,7 @@ defined_text = {
             }
         }
 
-        localization_key = "GFX_goal_generic_construct_military"
+        localization_key = "GFX_focus_PRC_equipment_from_copper_coins"
     }
 
     text = {
@@ -3487,7 +3519,7 @@ defined_text = {
             }
         }
 
-        localization_key = "GFX_goal_generic_army_artillery2"
+        localization_key = "GFX_focus_PHI_beach_defense_strategy"
     }
 
     text = {
@@ -3497,7 +3529,7 @@ defined_text = {
             }
         }
 
-        localization_key = "GFX_goal_generic_allies_build_infantry"
+        localization_key = "GFX_focus_RAJ_the_sun_sets"
     }
 
     text = {
@@ -3507,7 +3539,7 @@ defined_text = {
             }
         }
 
-        localization_key = "GFX_goal_generic_consumer_goods"
+        localization_key = "GFX_focus_PRC_urbanization"
     }
 
     text = {
@@ -3527,7 +3559,7 @@ defined_text = {
             }
         }
 
-        localization_key = "GFX_goal_generic_construct_civ_factory"
+        localization_key = "GFX_focus_ROM_modernization_of_construction_tools"
     }
 
     text = {
@@ -3547,7 +3579,7 @@ defined_text = {
             }
         }
 
-        localization_key = "GFX_goal_generic_army_doctrines"
+        localization_key = "GFX_focus_AUS_frontmiliz_focus"
     }
 
     text = {
@@ -3557,7 +3589,7 @@ defined_text = {
             }
         }
 
-        localization_key = "GFX_goal_generic_construct_mil_factory"
+        localization_key = "GFX_focus_generic_reorient_production"
     }
 
     text = {
@@ -3567,7 +3599,7 @@ defined_text = {
             }
         }
 
-        localization_key = "GFX_goal_generic_production2"
+        localization_key = "GFX_focus_generic_currency_reforms"
     }
 
     text = {
@@ -3577,7 +3609,7 @@ defined_text = {
             }
         }
 
-        localization_key = "GFX_goal_generic_production2"
+        localization_key = "GFX_focus_ROM_the_vein_of_the_nation"
     }
 
     text = {
@@ -3587,7 +3619,7 @@ defined_text = {
             }
         }
 
-        localization_key = "GFX_goal_generic_production2"
+        localization_key = "GFX_focus_PER_push_to_mountains"
     }
 
     text = {
@@ -3597,7 +3629,7 @@ defined_text = {
             }
         }
 
-        localization_key = "GFX_goal_generic_production2"
+        localization_key = "GFX_focus_PER_march_to_nile"
     }
 
     text = {
@@ -8058,8 +8090,61 @@ defined_text = {
                 v = 737
             }
         }
+        localization_key = "GFX_ffu2_FRA_renault_ft"
+    }
 
-        localization_key = "GFX_FRA_renault_ft-45157"
+    text = {
+        trigger = {
+            check_variable = {
+                v = 1295
+            }
+        }
+        localization_key = "GFX_ffu2_FRA_estienne_initiative"
+    }
+
+    text = {
+        trigger = {
+            check_variable = {
+                v = 1297
+            }
+        }
+        localization_key = "GFX_ffu2_FRA_billancourt_works"
+    }
+
+    text = {
+        trigger = {
+            check_variable = {
+                v = 1298
+            }
+        }
+        localization_key = "GFX_ffu2_FRA_thousand_renaults"
+    }
+
+    text = {
+        trigger = {
+            check_variable = {
+                v = 1299
+            }
+        }
+        localization_key = "GFX_ffu2_FRA_rotating_turret"
+    }
+
+    text = {
+        trigger = {
+            check_variable = {
+                v = 1300
+            }
+        }
+        localization_key = "GFX_ffu2_FRA_infantry_escort_tanks"
+    }
+
+    text = {
+        trigger = {
+            check_variable = {
+                v = 1302
+            }
+        }
+        localization_key = "GFX_ffu2_FRA_steel_hornets"
     }
 
     text = {
@@ -8907,6 +8992,42 @@ defined_text = {
         }
 
         localization_key = "GFX_focus_generic_mark_IV_tank"
+    }
+
+    text = {
+        trigger = {
+            check_variable = {
+                v = 1291
+            }
+        }
+        localization_key = "GFX_ffu2_ENG_lincoln_tank_works"
+    }
+
+    text = {
+        trigger = {
+            check_variable = {
+                v = 1292
+            }
+        }
+        localization_key = "GFX_focus_early_tank"
+    }
+
+    text = {
+        trigger = {
+            check_variable = {
+                v = 1293
+            }
+        }
+        localization_key = "GFX_ffu2_ENG_mark_iv_contracts"
+    }
+
+    text = {
+        trigger = {
+            check_variable = {
+                v = 1294
+            }
+        }
+        localization_key = "GFX_ffu2_ENG_heavy_tank_series"
     }
 
     text = {

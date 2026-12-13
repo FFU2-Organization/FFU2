@@ -131,7 +131,7 @@ technologies = {
         }
         folder = {
             name = nsb_armour_folder
-            position = { x = -5 y = 8.5 }
+            position = { x = 0 y = 0 }
         }
 		categories = {}
 		ai_will_do = {

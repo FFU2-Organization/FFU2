@@ -2507,6 +2507,122 @@ ffu2_fq_add_820 = {
     }
 }
 
+ffu2_fq_add_1291 = {
+    if = {
+        limit = {
+            NOT = {
+                AND = {
+                    ffu2_fq_idle = no
+                    has_shine_effect_on_focus = ENG_lincoln_tank_works
+                }
+            }
+            has_focus_tree = british_focus
+            NOT = {
+                has_completed_focus = ENG_lincoln_tank_works
+            }
+            NOT = {
+                is_in_array = {
+                    ffu2_fq_queue = 1291
+                }
+            }
+            check_variable = {
+                ffu2_fq_queue^num < 100
+            }
+        }
+        add_to_array = {
+            ffu2_fq_queue = 1291
+        }
+        clr_country_flag = ffu2_fq_blocked
+    }
+}
+
+ffu2_fq_add_1292 = {
+    if = {
+        limit = {
+            NOT = {
+                AND = {
+                    ffu2_fq_idle = no
+                    has_shine_effect_on_focus = ENG_mark_i_order
+                }
+            }
+            has_focus_tree = british_focus
+            NOT = {
+                has_completed_focus = ENG_mark_i_order
+            }
+            NOT = {
+                is_in_array = {
+                    ffu2_fq_queue = 1292
+                }
+            }
+            check_variable = {
+                ffu2_fq_queue^num < 100
+            }
+        }
+        add_to_array = {
+            ffu2_fq_queue = 1292
+        }
+        clr_country_flag = ffu2_fq_blocked
+    }
+}
+
+ffu2_fq_add_1293 = {
+    if = {
+        limit = {
+            NOT = {
+                AND = {
+                    ffu2_fq_idle = no
+                    has_shine_effect_on_focus = ENG_mark_iv_contracts
+                }
+            }
+            has_focus_tree = british_focus
+            NOT = {
+                has_completed_focus = ENG_mark_iv_contracts
+            }
+            NOT = {
+                is_in_array = {
+                    ffu2_fq_queue = 1293
+                }
+            }
+            check_variable = {
+                ffu2_fq_queue^num < 100
+            }
+        }
+        add_to_array = {
+            ffu2_fq_queue = 1293
+        }
+        clr_country_flag = ffu2_fq_blocked
+    }
+}
+
+ffu2_fq_add_1294 = {
+    if = {
+        limit = {
+            NOT = {
+                AND = {
+                    ffu2_fq_idle = no
+                    has_shine_effect_on_focus = ENG_heavy_tank_series
+                }
+            }
+            has_focus_tree = british_focus
+            NOT = {
+                has_completed_focus = ENG_heavy_tank_series
+            }
+            NOT = {
+                is_in_array = {
+                    ffu2_fq_queue = 1294
+                }
+            }
+            check_variable = {
+                ffu2_fq_queue^num < 100
+            }
+        }
+        add_to_array = {
+            ffu2_fq_queue = 1294
+        }
+        clr_country_flag = ffu2_fq_blocked
+    }
+}
+
 ffu2_fq_process_820 = {
     if = {
         limit = {
@@ -2540,6 +2656,146 @@ ffu2_fq_process_820 = {
         }
     }
 
+    else = {
+        set_country_flag = ffu2_fq_blocked
+        set_temp_variable = {
+            ffu2_fq_stop = 1
+        }
+    }
+}
+
+ffu2_fq_process_1291 = {
+    if = {
+        limit = {
+            OR = {
+                NOT = {
+                    has_focus_tree = british_focus
+                }
+                has_completed_focus = ENG_lincoln_tank_works
+            }
+        }
+        remove_from_array = {
+            array = ffu2_fq_queue
+            index = 0
+        }
+        set_temp_variable = {
+            ffu2_fq_stop = 0
+        }
+    }
+    else_if = {
+        limit = {
+            ffu2_fq_can_1291 = yes
+        }
+        load_oob = ffu2_focus_queue/1291
+        set_temp_variable = {
+            ffu2_fq_stop = 1
+        }
+    }
+    else = {
+        set_country_flag = ffu2_fq_blocked
+        set_temp_variable = {
+            ffu2_fq_stop = 1
+        }
+    }
+}
+
+ffu2_fq_process_1292 = {
+    if = {
+        limit = {
+            OR = {
+                NOT = {
+                    has_focus_tree = british_focus
+                }
+                has_completed_focus = ENG_mark_i_order
+            }
+        }
+        remove_from_array = {
+            array = ffu2_fq_queue
+            index = 0
+        }
+        set_temp_variable = {
+            ffu2_fq_stop = 0
+        }
+    }
+    else_if = {
+        limit = {
+            ffu2_fq_can_1292 = yes
+        }
+        load_oob = ffu2_focus_queue/1292
+        set_temp_variable = {
+            ffu2_fq_stop = 1
+        }
+    }
+    else = {
+        set_country_flag = ffu2_fq_blocked
+        set_temp_variable = {
+            ffu2_fq_stop = 1
+        }
+    }
+}
+
+ffu2_fq_process_1293 = {
+    if = {
+        limit = {
+            OR = {
+                NOT = {
+                    has_focus_tree = british_focus
+                }
+                has_completed_focus = ENG_mark_iv_contracts
+            }
+        }
+        remove_from_array = {
+            array = ffu2_fq_queue
+            index = 0
+        }
+        set_temp_variable = {
+            ffu2_fq_stop = 0
+        }
+    }
+    else_if = {
+        limit = {
+            ffu2_fq_can_1293 = yes
+        }
+        load_oob = ffu2_focus_queue/1293
+        set_temp_variable = {
+            ffu2_fq_stop = 1
+        }
+    }
+    else = {
+        set_country_flag = ffu2_fq_blocked
+        set_temp_variable = {
+            ffu2_fq_stop = 1
+        }
+    }
+}
+
+ffu2_fq_process_1294 = {
+    if = {
+        limit = {
+            OR = {
+                NOT = {
+                    has_focus_tree = british_focus
+                }
+                has_completed_focus = ENG_heavy_tank_series
+            }
+        }
+        remove_from_array = {
+            array = ffu2_fq_queue
+            index = 0
+        }
+        set_temp_variable = {
+            ffu2_fq_stop = 0
+        }
+    }
+    else_if = {
+        limit = {
+            ffu2_fq_can_1294 = yes
+        }
+        load_oob = ffu2_focus_queue/1294
+        set_temp_variable = {
+            ffu2_fq_stop = 1
+        }
+    }
     else = {
         set_country_flag = ffu2_fq_blocked
         set_temp_variable = {

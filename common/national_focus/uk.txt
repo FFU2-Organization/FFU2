@@ -1025,14 +1025,88 @@
 			factor = 1
 		}
 		completion_reward = {
-			add_tech_bonus={ name=ENG_little_willie bonus=1 uses = 1 ahead_reduction = 0.5
+			add_tech_bonus={ 
+				name = ENG_little_willie
+				bonus = 1
+				uses = 1
+				ahead_reduction = 1.0
 				technology = ww1_heavy_tank
-				technology = ww1_heavy_tank2
-				technology = ww1_super_heavy_tank
 			}
 		}
 	}
 	
+	focus = {
+		id = ENG_lincoln_tank_works
+		icon = GFX_ffu2_ENG_lincoln_tank_works
+		relative_position_id = ENG_little_willie
+		x = -2
+		y = 2
+		cost = 5
+		prerequisite = { focus = ENG_little_willie }
+		available = { owns_state = 10 controls_state = 10 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			10 = {
+				add_extra_state_shared_building_slots = 4
+				add_building_construction = { type = arms_factory level = 4 instant_build = yes }
+			}
+		}
+	}
+
+	focus = {
+		id = ENG_mark_i_order
+		icon = GFX_focus_early_tank
+		relative_position_id = ENG_lincoln_tank_works
+		x = -1
+		y = 1
+		cost = 5
+		prerequisite = { focus = ENG_lincoln_tank_works }
+		available = { has_tech = ww1_heavy_tank }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_timed_idea = { idea = ENG_mark_i_order days = 365 }
+		}
+	}
+
+	focus = {
+		id = ENG_mark_iv_contracts
+		icon = GFX_ffu2_ENG_mark_iv_contracts
+		relative_position_id = ENG_lincoln_tank_works
+		x = 1
+		y = 1
+		cost = 5
+		prerequisite = { focus = ENG_lincoln_tank_works }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			if = {
+				limit = { NOT = { has_tech = ww1_heavy_tank2 } }
+				add_tech_bonus = {
+					name = ENG_mark_iv_contracts
+					bonus = 1
+					uses = 1
+					technology = ww1_heavy_tank2
+				}
+			}
+			else = { army_experience = 15 }
+		}
+	}
+
+	focus = {
+		id = ENG_heavy_tank_series
+		icon = GFX_ffu2_ENG_heavy_tank_series
+		relative_position_id = ENG_lincoln_tank_works
+		x = 0
+		y = 2
+		cost = 5
+		prerequisite = { focus = ENG_mark_i_order }
+		prerequisite = { focus = ENG_mark_iv_contracts }
+		available = { has_tech = ww1_heavy_tank2 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_timed_idea = { idea = ENG_heavy_tank_series days = 730 }
+		}
+	}
+
 	#Royal Engineers
 	focus={
 		id=ENG_royal_engineers

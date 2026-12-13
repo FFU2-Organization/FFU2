@@ -3,91 +3,6 @@ technologies = {
 
 #======================================================
 
-	tank_unlocker1 = {
-
-		research_speed_factor = 0.05
-		
-		path = {
-			leads_to_tech = tank_unlocker2
-			research_cost_coeff = 1
-		}
-		
-		start_year = 1903
-		research_cost = 1
-		
-		folder = {
-			name = electronics_folder
-			position = { x = 0 y = 0 }
-		}
-		
-		ai_will_do = {
-			factor = 200
-		}
-		
-		categories = {
-			electronics
-		}
-	}
-	
-	tank_unlocker2 = {
-
-		desc = "TANK_UNLOCKER_SPECIAL"
-		research_speed_factor = 0.05
-		on_research_complete = {
-			custom_effect_tooltip = TANK_UNLOCKER_RESEARCHED
-		}
-
-		allow = {
-            date > 1915.6.1
-        }
-		
-		start_year = 1915
-		research_cost = 0.5
-		enable_equipment_modules = {
-			tank_torsion_bar_suspension
-			tank_bogie_suspension
-			tank_wheeled_suspension
-			tank_gasoline_engine					
-			tank_riveted_armor
-			tank_suspensionless_tracks
-			tank_light_one_man_tank_turret
-			tank_light_two_man_tank_turret
-			tank_light_three_man_tank_turret
-			tank_light_fixed_superstructure_turret
-			tank_heavy_two_man_tank_turret
-			tank_heavy_three_man_tank_turret
-			tank_heavy_fixed_superstructure_turret
-			extra_ammo_storage
-			wet_ammo_storage	
-			expanded_fuel_tank			
-		}
-		
-		folder = {
-			name = electronics_folder
-			position = { x = 0 y = 4 }
-		}
-
-		folder = {
-			name = armour_folder
-			position = { x = -4 y = 3 }
-		}
-
-		folder = {
-			name = nsb_armour_folder
-			position = { x = -4 y = 3 }
-		}
-		
-		ai_will_do = {
-			factor = 200
-		}
-		
-		categories = {
-			electronics
-		}
-	}
-
-#======================================================
-
 	chemical_research = {
 
 		research_speed_factor = 0.01
@@ -346,10 +261,6 @@ technologies = {
 			research_cost_coeff = 1
 		}
 		
-		enable_equipment_modules = { 
-			tank_radio_1
-		}
-		
 		folder = {
 			name = electronics_folder
 			position = { x = -2 y = 4 }
@@ -375,11 +286,7 @@ technologies = {
 			leads_to_tech = supertech2
 			research_cost_coeff = 1
 		}
-		
-		enable_equipment_modules = { 
-			tank_radio_2
-		}
-		
+				
 		research_cost = 1.0
 		start_year = 1914
 		
@@ -408,9 +315,6 @@ technologies = {
 		path = {
 			leads_to_tech = electronic_ww2
 			research_cost_coeff = 1
-		}
-		enable_equipment_modules = { 
-			tank_radio_3
 		}
 		
 		research_cost = 1.0
@@ -579,9 +483,6 @@ technologies = {
 		category_all_armor = {
 			default_morale = 0.03
 		}
-		enable_equipment_modules = {
-			smoke_launchers
-		}
 
 		path = {
 			leads_to_tech = dingfelder_engine1
@@ -641,10 +542,6 @@ technologies = {
 		category_all_armor = {
 			breakthrough = 0.05
 		}
-		
-		enable_equipment_modules = {
-			tank_half_track_suspension
-		}
 				
 		research_cost = 1.0
 		start_year = 1912
@@ -701,10 +598,6 @@ technologies = {
 		army_bonus_air_superiority_factor = 0.05
 		category_all_armor = {
 			default_morale = 0.03
-		}
-		
-		enable_equipment_modules = {
-			squeezebore_adaptor
 		}
 
 		path = {
@@ -763,10 +656,6 @@ technologies = {
 	
 		category_all_armor = {
 			breakthrough = 0.05
-		}
-		
-		enable_equipment_modules = {
-			tank_interleaved_suspension
 		}
 				
 		research_cost = 1.0

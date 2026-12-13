@@ -19521,10 +19521,69 @@ guiTypes = {
         buttonType = {
             name = b737
             position = {
-                x = 2304
+                x = 2016
+                y = 780
+            }
+            spriteType = GFX_ffu2_fq_button
+            pdx_tooltip = ffu2_fq_toggle_tt
+        }
+
+        buttonType = {
+            name = b1295
+            position = {
+                x = 2016
                 y = 650
             }
+            spriteType = GFX_ffu2_fq_button
+            pdx_tooltip = ffu2_fq_toggle_tt
+        }
 
+        buttonType = {
+            name = b1297
+            position = {
+                x = 1920
+                y = 910
+            }
+            spriteType = GFX_ffu2_fq_button
+            pdx_tooltip = ffu2_fq_toggle_tt
+        }
+
+        buttonType = {
+            name = b1298
+            position = {
+                x = 1920
+                y = 1040
+            }
+            spriteType = GFX_ffu2_fq_button
+            pdx_tooltip = ffu2_fq_toggle_tt
+        }
+
+        buttonType = {
+            name = b1299
+            position = {
+                x = 2112
+                y = 910
+            }
+            spriteType = GFX_ffu2_fq_button
+            pdx_tooltip = ffu2_fq_toggle_tt
+        }
+
+        buttonType = {
+            name = b1300
+            position = {
+                x = 2112
+                y = 1040
+            }
+            spriteType = GFX_ffu2_fq_button
+            pdx_tooltip = ffu2_fq_toggle_tt
+        }
+
+        buttonType = {
+            name = b1302
+            position = {
+                x = 2016
+                y = 1170
+            }
             spriteType = GFX_ffu2_fq_button
             pdx_tooltip = ffu2_fq_toggle_tt
         }
@@ -19532,11 +19591,94 @@ guiTypes = {
         instantTextboxType = {
             name = t737
             position = {
-                x = 2304
+                x = 2016
+                y = 786
+            }
+            text = "[?ffu2_fq_order_737|0]"
+            font = hoi_16mbs
+            maxWidth = 30
+            maxHeight = 20
+            format = center
+            alwaystransparent = yes
+        }
+
+        instantTextboxType = {
+            name = t1295
+            position = {
+                x = 2016
                 y = 656
             }
+            text = "[?ffu2_fq_order_1295|0]"
+            font = hoi_16mbs
+            maxWidth = 30
+            maxHeight = 20
+            format = center
+            alwaystransparent = yes
+        }
 
-            text = "[?ffu2_fq_order_737|0]"
+        instantTextboxType = {
+            name = t1297
+            position = {
+                x = 1920
+                y = 916
+            }
+            text = "[?ffu2_fq_order_1297|0]"
+            font = hoi_16mbs
+            maxWidth = 30
+            maxHeight = 20
+            format = center
+            alwaystransparent = yes
+        }
+
+        instantTextboxType = {
+            name = t1298
+            position = {
+                x = 1920
+                y = 1046
+            }
+            text = "[?ffu2_fq_order_1298|0]"
+            font = hoi_16mbs
+            maxWidth = 30
+            maxHeight = 20
+            format = center
+            alwaystransparent = yes
+        }
+
+        instantTextboxType = {
+            name = t1299
+            position = {
+                x = 2112
+                y = 916
+            }
+            text = "[?ffu2_fq_order_1299|0]"
+            font = hoi_16mbs
+            maxWidth = 30
+            maxHeight = 20
+            format = center
+            alwaystransparent = yes
+        }
+
+        instantTextboxType = {
+            name = t1300
+            position = {
+                x = 2112
+                y = 1046
+            }
+            text = "[?ffu2_fq_order_1300|0]"
+            font = hoi_16mbs
+            maxWidth = 30
+            maxHeight = 20
+            format = center
+            alwaystransparent = yes
+        }
+
+        instantTextboxType = {
+            name = t1302
+            position = {
+                x = 2016
+                y = 1176
+            }
+            text = "[?ffu2_fq_order_1302|0]"
             font = hoi_16mbs
             maxWidth = 30
             maxHeight = 20
@@ -21727,6 +21869,46 @@ guiTypes = {
             pdx_tooltip = ffu2_fq_toggle_tt
         }
 
+        buttonType = {
+            name = b1291
+            position = {
+                x = 1920
+                y = 910
+            }
+            spriteType = GFX_ffu2_fq_button
+            pdx_tooltip = ffu2_fq_toggle_tt
+        }
+
+        buttonType = {
+            name = b1292
+            position = {
+                x = 1824
+                y = 1040
+            }
+            spriteType = GFX_ffu2_fq_button
+            pdx_tooltip = ffu2_fq_toggle_tt
+        }
+
+        buttonType = {
+            name = b1293
+            position = {
+                x = 2016
+                y = 1040
+            }
+            spriteType = GFX_ffu2_fq_button
+            pdx_tooltip = ffu2_fq_toggle_tt
+        }
+
+        buttonType = {
+            name = b1294
+            position = {
+                x = 1920
+                y = 1170
+            }
+            spriteType = GFX_ffu2_fq_button
+            pdx_tooltip = ffu2_fq_toggle_tt
+        }
+
         instantTextboxType = {
             name = t820
             position = {
@@ -21735,6 +21917,62 @@ guiTypes = {
             }
 
             text = "[?ffu2_fq_order_820|0]"
+            font = hoi_16mbs
+            maxWidth = 30
+            maxHeight = 20
+            format = center
+            alwaystransparent = yes
+        }
+
+        instantTextboxType = {
+            name = t1291
+            position = {
+                x = 1920
+                y = 916
+            }
+            text = "[?ffu2_fq_order_1291|0]"
+            font = hoi_16mbs
+            maxWidth = 30
+            maxHeight = 20
+            format = center
+            alwaystransparent = yes
+        }
+
+        instantTextboxType = {
+            name = t1292
+            position = {
+                x = 1824
+                y = 1046
+            }
+            text = "[?ffu2_fq_order_1292|0]"
+            font = hoi_16mbs
+            maxWidth = 30
+            maxHeight = 20
+            format = center
+            alwaystransparent = yes
+        }
+
+        instantTextboxType = {
+            name = t1293
+            position = {
+                x = 2016
+                y = 1046
+            }
+            text = "[?ffu2_fq_order_1293|0]"
+            font = hoi_16mbs
+            maxWidth = 30
+            maxHeight = 20
+            format = center
+            alwaystransparent = yes
+        }
+
+        instantTextboxType = {
+            name = t1294
+            position = {
+                x = 1920
+                y = 1176
+            }
+            text = "[?ffu2_fq_order_1294|0]"
             font = hoi_16mbs
             maxWidth = 30
             maxHeight = 20

@@ -1,0 +1,384 @@
+spriteTypes = {
+	SpriteType = {
+		name = "GFX_ffu2_ENG_lincoln_tank_works"
+		texturefile = "gfx/interface/goals/ENG/ffu2_ENG_lincoln_tank_works.dds"
+	}
+
+	##Icon Shine For: Renault FT
+	SpriteType = {
+		name = "GFX_ffu2_ENG_lincoln_tank_works_shine"
+		texturefile = "gfx/interface/goals/ENG/ffu2_ENG_lincoln_tank_works.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/ENG/ffu2_ENG_lincoln_tank_works.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		animation = {
+			animationmaskfile = "gfx/interface/goals/ENG/ffu2_ENG_lincoln_tank_works.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+	SpriteType = {
+		name = "GFX_ffu2_ENG_mark_iv_contracts"
+		texturefile = "gfx/interface/goals/ENG/ffu2_ENG_mark_iv_contracts.dds"
+	}
+
+	##Icon Shine For: Renault FT
+	SpriteType = {
+		name = "GFX_ffu2_ENG_mark_iv_contracts_shine"
+		texturefile = "gfx/interface/goals/ENG/ffu2_ENG_mark_iv_contracts.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/ENG/ffu2_ENG_mark_iv_contracts.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		animation = {
+			animationmaskfile = "gfx/interface/goals/ENG/ffu2_ENG_mark_iv_contracts.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+	SpriteType = {
+		name = "GFX_ffu2_ENG_heavy_tank_series"
+		texturefile = "gfx/interface/goals/ENG/ffu2_ENG_heavy_tank_series.dds"
+	}
+
+	##Icon Shine For: Renault FT
+	SpriteType = {
+		name = "GFX_ffu2_ENG_heavy_tank_series_shine"
+		texturefile = "gfx/interface/goals/ENG/ffu2_ENG_heavy_tank_series.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/ENG/ffu2_ENG_heavy_tank_series.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		animation = {
+			animationmaskfile = "gfx/interface/goals/ENG/ffu2_ENG_heavy_tank_series.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+	SpriteType = {
+		name = "GFX_ffu2_FRA_estienne_initiative"
+		texturefile = "gfx/interface/goals/FRA/ffu2_FRA_estienne_initiative.dds"
+	}
+
+	##Icon Shine For: Renault FT
+	SpriteType = {
+		name = "GFX_ffu2_FRA_estienne_initiative_shine"
+		texturefile = "gfx/interface/goals/FRA/ffu2_FRA_estienne_initiative.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/FRA/ffu2_FRA_estienne_initiative.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		animation = {
+			animationmaskfile = "gfx/interface/goals/FRA/ffu2_FRA_estienne_initiative.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+	##Icon Shine For: Renault FT
+	SpriteType = {
+		name = "GFX_ffu2_FRA_renault_ft"
+		texturefile = "gfx/interface/goals/FRA/ffu2_FRA_renault_ft.dds"
+	}
+
+	##Icon Shine For: Renault FT
+	SpriteType = {
+		name = "GFX_ffu2_FRA_renault_ft_shine"
+		texturefile = "gfx/interface/goals/FRA/ffu2_FRA_renault_ft.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/FRA/ffu2_FRA_renault_ft.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		animation = {
+			animationmaskfile = "gfx/interface/goals/FRA/ffu2_FRA_renault_ft.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+	SpriteType = {
+		name = "GFX_ffu2_FRA_billancourt_works"
+		texturefile = "gfx/interface/goals/FRA/ffu2_FRA_billancourt_works.dds"
+	}
+
+	##Icon Shine For: Renault FT
+	SpriteType = {
+		name = "GFX_ffu2_FRA_billancourt_works_shine"
+		texturefile = "gfx/interface/goals/FRA/ffu2_FRA_billancourt_works.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/FRA/ffu2_FRA_billancourt_works.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		animation = {
+			animationmaskfile = "gfx/interface/goals/FRA/ffu2_FRA_billancourt_works.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+	SpriteType = {
+		name = "GFX_ffu2_FRA_thousand_renaults"
+		texturefile = "gfx/interface/goals/FRA/ffu2_FRA_thousand_renaults.dds"
+	}
+
+	##Icon Shine For: Renault FT
+	SpriteType = {
+		name = "GFX_ffu2_FRA_thousand_renaults_shine"
+		texturefile = "gfx/interface/goals/FRA/ffu2_FRA_thousand_renaults.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/FRA/ffu2_FRA_thousand_renaults.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		animation = {
+			animationmaskfile = "gfx/interface/goals/FRA/ffu2_FRA_thousand_renaults.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+	SpriteType = {
+		name = "GFX_ffu2_FRA_rotating_turret"
+		texturefile = "gfx/interface/goals/FRA/ffu2_FRA_rotating_turret.dds"
+	}
+
+	##Icon Shine For: Renault FT
+	SpriteType = {
+		name = "GFX_ffu2_FRA_rotating_turret_shine"
+		texturefile = "gfx/interface/goals/FRA/ffu2_FRA_rotating_turret.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/FRA/ffu2_FRA_rotating_turret.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		animation = {
+			animationmaskfile = "gfx/interface/goals/FRA/ffu2_FRA_rotating_turret.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+	SpriteType = {
+		name = "GFX_ffu2_FRA_infantry_escort_tanks"
+		texturefile = "gfx/interface/goals/FRA/ffu2_FRA_infantry_escort_tanks.dds"
+	}
+
+	##Icon Shine For: Renault FT
+	SpriteType = {
+		name = "GFX_ffu2_FRA_infantry_escort_tanks_shine"
+		texturefile = "gfx/interface/goals/FRA/ffu2_FRA_infantry_escort_tanks.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/FRA/ffu2_FRA_infantry_escort_tanks.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		animation = {
+			animationmaskfile = "gfx/interface/goals/FRA/ffu2_FRA_infantry_escort_tanks.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+	##Icon Shine For: Renault FT
+	SpriteType = {
+		name = "GFX_ffu2_FRA_steel_hornets"
+		texturefile = "gfx/interface/goals/FRA/ffu2_FRA_steel_hornets.dds"
+	}
+
+	##Icon Shine For: Renault FT
+	SpriteType = {
+		name = "GFX_ffu2_FRA_steel_hornets_shine"
+		texturefile = "gfx/interface/goals/FRA/ffu2_FRA_steel_hornets.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/FRA/ffu2_FRA_steel_hornets.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		animation = {
+			animationmaskfile = "gfx/interface/goals/FRA/ffu2_FRA_steel_hornets.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+    spriteType = {
+        name = "GFX_idea_ffu2_FRA_tank_forces"
+        texturefile = "gfx/interface/ideas/ffu2_FRA_tank_forces.dds"
+    }
+    spriteType = {
+        name = "GFX_idea_ffu2_FRA_thousand_renaults"
+        texturefile = "gfx/interface/ideas/ffu2_FRA_thousand_renaults.dds"
+    }
+    spriteType = {
+        name = "GFX_idea_ffu2_FRA_rotating_turret"
+        texturefile = "gfx/interface/ideas/ffu2_FRA_rotating_turret.dds"
+    }
+    spriteType = {
+        name = "GFX_idea_ffu2_FRA_infantry_escort_tanks"
+        texturefile = "gfx/interface/ideas/ffu2_FRA_infantry_escort_tanks.dds"
+    }
+    spriteType = {
+        name = "GFX_idea_ffu2_FRA_steel_hornets"
+        texturefile = "gfx/interface/ideas/ffu2_FRA_steel_hornets.dds"
+    }
+}

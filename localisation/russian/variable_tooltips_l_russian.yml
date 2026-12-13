@@ -128,6 +128,7 @@
  dockyard_build_speed_factor_tooltip:0 "Скорость строительства §Yверфей§!: $RIGHT|+=%$\n"
 
  FRA_economic_situation_tt:0 "Modify §O$FRA_economic_situation$§! by: "
+ FRA_tank_forces_tt:0 "Изменения §O$FRA_tank_forces$§!:\n$ffu2_light_tank_header$"
 
  global_building_slots_factor_tooltip:0 "Макс. фабрик в области: $RIGHT|+=%$\n"
 

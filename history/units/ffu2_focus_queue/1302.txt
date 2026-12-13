@@ -1,0 +1,3 @@
+focus = {
+    current = FRA_steel_hornets
+}

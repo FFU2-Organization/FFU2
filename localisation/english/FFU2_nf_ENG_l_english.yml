@@ -113,6 +113,18 @@
  ENG_little_willie:0 "Little Willie"
  ENG_little_willie_desc:0 ""
 
+ ENG_lincoln_tank_works:0 "Expand the Lincoln Works"
+ ENG_lincoln_tank_works_desc:0 "The men who built Little Willie need a larger works. A new assembly hall in Lincoln will give Foster and Company room to take on an Army contract."
+
+ ENG_mark_i_order:0 "The First Mark I Order"
+ ENG_mark_i_order_desc:0 "A firm order for the Mark I will let the works reserve machinery and keep skilled hands on the payroll for a full year."
+
+ ENG_mark_iv_contracts:0 "Contracts for the Mark IV"
+ ENG_mark_iv_contracts_desc:0 "We shall send the drawings to several firms at once. Their foremen can settle the details of the Mark IV before the first production orders arrive."
+
+ ENG_heavy_tank_series:0 "Heavy Tanks in Series"
+ ENG_heavy_tank_series_desc:0 "A common set of gauges will allow a part made in Birmingham to fit a hull assembled in Lincoln. We can now place orders for two years of continuous production."
+
  ENG_royal_engineers:0 "Royal Engineers Corps"
  ENG_royal_engineers_desc:0 ""
 

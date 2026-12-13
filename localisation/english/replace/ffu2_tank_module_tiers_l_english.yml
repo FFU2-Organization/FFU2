@@ -1,0 +1,11 @@
+﻿l_english:
+ tank_small_cannon_3:0 "Advanced Small Cannon"
+ tank_small_cannon_3_desc:0 "The final small cannon upgrade for light tanks offers more firepower at a higher production cost."
+ modifier_module_tank_small_cannon_3_design_cost_factor:0 "£tank_design_cost_texticon  Design cost: Advanced Small Cannon"
+ tank_heavy_howitzer:0 "Basic Heavy Howitzer"
+ tank_heavy_howitzer_2:0 "Improved Heavy Howitzer"
+ tank_heavy_howitzer_2_desc:0 "This second-generation howitzer gives heavy tanks stronger support against infantry."
+ modifier_module_tank_heavy_howitzer_2_design_cost_factor:0 "£tank_design_cost_texticon  Design cost: Improved Heavy Howitzer"
+ tank_heavy_howitzer_3:0 "Advanced Heavy Howitzer"
+ tank_heavy_howitzer_3_desc:0 "The most powerful heavy howitzer in this series also costs the most to produce."
+ modifier_module_tank_heavy_howitzer_3_design_cost_factor:0 "£tank_design_cost_texticon  Design cost: Advanced Heavy Howitzer"

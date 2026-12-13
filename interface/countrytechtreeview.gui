@@ -724,239 +724,167 @@ guiTypes = {
 			drag_scroll = { left middle }
 			verticalScrollbar = "right_vertical_slider"
 			horizontalScrollbar = "bottom_horizontal_slider"
-			scroll_wheel_factor = 40
+			#scroll_wheel_factor = 40
+
+			background = {
+				name = "Background"
+				quadTextureSprite ="GFX_tiled_window_2b_border"
+			}
 
 			iconType = {
 				name = "can_assign_design_team_icon"
 				position = { x=0 y=42 }
 				spriteType = "GFX_design_team_icon2"
 			}
-
-			background = {
-				name = "Background"
-				quadTextureSprite ="GFX_tiled_window_2b_border"
-			}
 					
 			containerWindowType = {
 				name = "techtree_stripes"
 				position = { x= 0 y= 0 }
 				size = { 
-					width = 1450 height = 1090 
+					width = 1900 height = 1090
 					min = { width = 100%% height = 100%% }
 				}
 				clipping = no
-
-				background = {
-					name = "Background"
-					quadTextureSprite ="GFX_techtree_stripes"
-				}
-
+			
+				#background = {
+				#	name = "Background"
+				#	quadTextureSprite ="GFX_techtree_stripes"
+				#}
+			
 				iconType = {
 					name ="armortech_bg"
 					spriteType = "GFX_armortech_bg"
 					position = { x=0 y=0 }
 					alwaystransparent = yes
-				}					
-					
-				containerWindowType = {
-					name = "armour_year_right"
-					position = { x=-300 y=185 }
-					size = { width = 80 height = 100%% }
-					orientation = upper_right
-
-					instantTextBoxType = {
-						name = "armour_year1"
-						position = { x = 60 y = -5 }
-						textureFile = ""
-						font = "hoi_36header"
-						borderSize = {x = 0 y = 4}
-						text = "1910"
-						maxWidth = 80
-						maxHeight = 32
-						format = left
-						Orientation = "UPPER_LEFT"
-					}
-
-					instantTextBoxType = {
-						name = "armour_year2"
-						position = { x = 60 y = 160 }
-						textureFile = ""
-						font = "hoi_36header"
-						borderSize = {x = 0 y = 4}
-						text = "1912"
-						maxWidth = 80
-						maxHeight = 32
-						format = left
-						Orientation = "UPPER_LEFT"
-					}
-					
-					instantTextBoxType = {
-						name = "armour_year3"
-						position = { x = 60 y = 300 }
-						textureFile = ""
-						font = "hoi_36header"
-						borderSize = {x = 0 y = 4}
-						text = "1915"
-						maxWidth = 80
-						maxHeight = 32
-						format = left
-						Orientation = "UPPER_LEFT"
-					}	
-					
-					instantTextBoxType = {
-						name = "armour_year4"
-						position = { x = 60 y = 440 }
-						textureFile = ""
-						font = "hoi_36header"
-						borderSize = {x = 0 y = 4}
-						text = "1916"
-						maxWidth = 80
-						maxHeight = 32
-						format = left
-						Orientation = "UPPER_LEFT"
-					}
-						
-					instantTextBoxType = {
-						name = "armour_year5"
-						position = { x = 60 y = 585 }
-						textureFile = ""
-						font = "hoi_36header"
-						borderSize = {x = 0 y = 4}
-						text = "1917"
-						maxWidth = 80
-						maxHeight = 32
-						format = left
-						Orientation = "UPPER_LEFT"
-					}
-	
-					instantTextBoxType = {
-						name = "armour_year6"
-						position = { x = 60 y = 740 }
-						textureFile = ""
-						font = "hoi_36header"
-						borderSize = {x = 0 y = 4}
-						text = "1918"
-						maxWidth = 80
-						maxHeight = 32
-						format = left
-						Orientation = "UPPER_LEFT"
-					}			
-				}			
+				}
 			}
 
-			
-			containerWindowType = {
-				name = "nsb_armour_subtitles"
-				position = { x = 0 y = 172 }
-				size = { width = 600 height = 80% }				
-				orientation = center_up
-				origo = center_up
-			
-				instantTextBoxType = {
-					name = "armour_subtitle_heavy"
-					position = { x = 280 y = -30 }
-					textureFile = ""
-					font = "hoi_36header"
-					borderSize = {x = 0 y = 4}
-					text = "HEAVY TANKS"
-					maxWidth = 200
-					maxHeight = 62
-					format = center
-					Orientation = "UPPER_LEFT"
-				}	
+			instantTextBoxType = {
+				name = "armour_subtitle_armored_car"
+				position = { x = 237 y = 85 }
+				textureFile = ""
+				font = "hoi_36header"
+				borderSize = {x = 0 y = 4}
+				text = "ARMORED CARS"
+				maxWidth = 300
+				maxHeight = 62
+				format = center
+				Orientation = "UPPER_LEFT"
+			}
 
-				instantTextBoxType = {
-					name = "armour_subtitle_tachanka"
-					position = { x = -150 y = -30 }
-					textureFile = ""
-					font = "hoi_36header"
-					borderSize = {x = 0 y = 4}
-					text = "TACHANKAS"
-					maxWidth = 200
-					maxHeight = 50
-					format = center
-					Orientation = "UPPER_LEFT"
-				}	
-
-				instantTextBoxType = {
-					name = "armour_subtitle_light"
-					position = { x = 55 y = -30 }
-					textureFile = ""
-					font = "hoi_36header"
-					borderSize = {x = 0 y = 4}
-					text = "LIGHT TANKS"
-					maxWidth = 200
-					maxHeight = 50
-					format = center
-					Orientation = "UPPER_LEFT"
-				}	
-
-
-				instantTextBoxType = {
-					name = "armour_subtitle_armored_car"
-					position = { x = -400 y = -60  }
-					textureFile = ""
-					font = "hoi_36header"
-					borderSize = {x = 0 y = 4}
-					text = "ARMORED CARS"
-					maxWidth = 300
-					maxHeight = 62
-					format = center
-					Orientation = "UPPER_LEFT"
-				}
-				
+			instantTextBoxType = {
+				name = "armour_subtitle_heavy"
+				position = { x = 935 y = 85 }
+				textureFile = ""
+				font = "hoi_36header"
+				borderSize = {x = 0 y = 4}
+				text = "TANKS"
+				maxWidth = 300
+				maxHeight = 62
+				format = center
+				Orientation = "UPPER_LEFT"
 			}	
-			
+
+			instantTextBoxType = {
+				name = "armour_year1"
+				position = { x = 560 y = 450 }
+				textureFile = ""
+				font = "hoi_36header"
+				borderSize = {x = 0 y = 4}
+				text = "1915"
+				maxWidth = 180
+				maxHeight = 32
+				format = right
+				Orientation = "UPPER_LEFT"
+			}
+					
+			instantTextBoxType = {
+				name = "armour_year2"
+				position = { x = 560 y = 590 }
+				textureFile = ""
+				font = "hoi_36header"
+				borderSize = {x = 0 y = 4}
+				text = "1916"
+				maxWidth = 180
+				maxHeight = 32
+				format = right
+				Orientation = "UPPER_LEFT"
+			}
+						
+			instantTextBoxType = {
+				name = "armour_year3"
+				position = { x = 560 y = 730 }
+				textureFile = ""
+				font = "hoi_36header"
+				borderSize = {x = 0 y = 4}
+				text = "1917"
+				maxWidth = 180
+				maxHeight = 32
+				format = right
+				Orientation = "UPPER_LEFT"
+			}
+
+
+
+			instantTextBoxType = {
+				name = "tank_research_subtitle"
+				position = { x = 825 y = 800 }
+				font = "tahoma_60"
+				borderSize = {x = 0 y = 4}
+				text = "TITLE_TANK_RESERACH_SUBTITLE"
+				maxWidth = 550
+				maxHeight = 122
+				format = center
+				Orientation = "UPPER_LEFT"
+			}
+
 			containerWindowType = {
 				name = "tiled_research_bg_tank"
-				position = { x=500 y=50 }
-				size = { width = 1650 height = 1000 }
+				position = { x=750 y=400 }
+				size = { width = 685 height = 525 }
 				clipping = no
-	
+			
 				background = {
 					name = "Background"
 					quadTextureSprite ="GFX_tiled_research_bg"
 				}			
 			}
 			
+
+			instantTextBoxType = {
+				name = "dp_guns_tip_eng_subtitle"
+				position = { x = 1100 y = 340 }
+				font = "hoi_arrow_font"
+				borderSize = {x = 0 y = 4}
+				text = "Unlocks 1915"
+				maxWidth = 250
+				maxHeight = 122
+				format = center
+				Orientation = "UPPER_LEFT"
+			}
+
 			gridboxtype = {
 				name = "gwtank_tree"
-				position = { x = 10% y = 172 }
-				size = { width = 80% height = 80% }
+				position = { x= 350 y = 150 }
+				size = { width = 100%% height = 100%% }
 				slotsize = { width = 70 height = 70 }
-				format = "UP"
-			}
-
-			gridboxtype = {
-				name = "armor_tech_1_tree"
-				position = { x = 37% y = 172 }
-				size = { width = 80% height = 80% }
-				slotsize = { width = 70 height = 70 }
-				format = "UP"
-			}
-
-			gridboxtype = {
-				name = "engine_tech_1_tree"
-				position = { x = -22% y = 172 }
-				size = { width = 80% height = 80% }
-				slotsize = { width = 70 height = 70 }
-				format = "UP"
+				format = "UPPER_LEFT"
 			}
 			
 			gridboxtype = {
 				name = "tank_unlocker1_tree"
-				position = { x = 925 y = 15 }
-				size = { width = 400 height = 400 }
+				position = { x = 840 y = 80 }
+				size = { width = 635 height = 870 }
 				slotsize = { width = 70 height = 70 }
-				format = "UP"
+				format = "UPPER_LEFT"
 			}
-			
+
 			gridboxtype = {
 				name = "juggle_tank_tree"
-				position = { x = 925 y = 15 }
+				position = { x = 650 y = 150 }
 				size = { width = 100 height = 100 }
 				slotsize = { width = 70 height = 70 }
-				format = "UP"
+				format = "UPPER_LEFT"
 			}
 		}
 
@@ -2850,18 +2778,6 @@ guiTypes = {
 				Orientation = "UPPER_LEFT"
 			}
 
-			#KiS - Tank Unlocking Tech
-			gridboxtype = {
-				name = "tank_unlocker1_tree"
-				position = { x=1230 y=292 }
-				size = { width = 220 height = 650 }
-				slotsize = { width=60 height= 60 }
-				format = "UP"
-			}
-
-
-
-			
 			gridboxtype = {
 				name = "atomic_research_tree"
 				position = { x=655 y=292 }

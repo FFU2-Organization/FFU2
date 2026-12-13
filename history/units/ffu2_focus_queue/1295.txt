@@ -1,0 +1,3 @@
+focus = {
+    current = FRA_estienne_initiative
+}

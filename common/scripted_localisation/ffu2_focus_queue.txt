@@ -280,6 +280,24 @@ defined_text = {
                     v = 737
                 }
                 check_variable = {
+                    v = 1295
+                }
+                check_variable = {
+                    v = 1297
+                }
+                check_variable = {
+                    v = 1298
+                }
+                check_variable = {
+                    v = 1299
+                }
+                check_variable = {
+                    v = 1300
+                }
+                check_variable = {
+                    v = 1302
+                }
+                check_variable = {
                     v = 738
                 }
                 check_variable = {
@@ -439,6 +457,20 @@ defined_text = {
 
             check_variable = {
                 v < 883
+            }
+        }
+
+        localization_key = "[ffu2_fq_name_uk]"
+    }
+
+    text = {
+        trigger = {
+            check_variable = {
+                v > 1290
+            }
+
+            check_variable = {
+                v < 1295
             }
         }
 
@@ -8065,6 +8097,60 @@ defined_text = {
     text = {
         trigger = {
             check_variable = {
+                v = 1295
+            }
+        }
+        localization_key = FRA_estienne_initiative
+    }
+
+    text = {
+        trigger = {
+            check_variable = {
+                v = 1297
+            }
+        }
+        localization_key = FRA_billancourt_works
+    }
+
+    text = {
+        trigger = {
+            check_variable = {
+                v = 1298
+            }
+        }
+        localization_key = FRA_thousand_renaults
+    }
+
+    text = {
+        trigger = {
+            check_variable = {
+                v = 1299
+            }
+        }
+        localization_key = FRA_rotating_turret
+    }
+
+    text = {
+        trigger = {
+            check_variable = {
+                v = 1300
+            }
+        }
+        localization_key = FRA_infantry_escort_tanks
+    }
+
+    text = {
+        trigger = {
+            check_variable = {
+                v = 1302
+            }
+        }
+        localization_key = FRA_steel_hornets
+    }
+
+    text = {
+        trigger = {
+            check_variable = {
                 v = 738
             }
         }
@@ -8907,6 +8993,42 @@ defined_text = {
         }
 
         localization_key = ENG_little_willie
+    }
+
+    text = {
+        trigger = {
+            check_variable = {
+                v = 1291
+            }
+        }
+        localization_key = ENG_lincoln_tank_works
+    }
+
+    text = {
+        trigger = {
+            check_variable = {
+                v = 1292
+            }
+        }
+        localization_key = ENG_mark_i_order
+    }
+
+    text = {
+        trigger = {
+            check_variable = {
+                v = 1293
+            }
+        }
+        localization_key = ENG_mark_iv_contracts
+    }
+
+    text = {
+        trigger = {
+            check_variable = {
+                v = 1294
+            }
+        }
+        localization_key = ENG_heavy_tank_series
     }
 
     text = {

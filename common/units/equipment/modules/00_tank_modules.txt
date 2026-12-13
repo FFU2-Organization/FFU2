@@ -1,7 +1,7 @@
 equipment_modules = {
 	limit = {
 		has_dlc = "No Step Back" 
-	}
+}
 ### Engine Types
 
 	tank_gasoline_engine = {
@@ -15,7 +15,7 @@ equipment_modules = {
 			maximum_speed = 0.5
 		}
 		multiply_stats = {
-			maximum_speed = 0.15
+			#maximum_speed = 0.15
 		}
 
 	}
@@ -82,10 +82,8 @@ equipment_modules = {
 			defense = 2
 			breakthrough = 2
 		}
-		xp_cost = 1
 		multiply_stats = {
-			build_cost_ic = -0.1
-
+			#build_cost_ic = -0.1
 		}
 		build_cost_resources = {
 			steel = 1
@@ -103,7 +101,6 @@ equipment_modules = {
 			hardness = 0.02	
 		}
 		dismantle_cost_ic = 1
-		xp_cost = 1
 		multiply_stats = {
 			build_cost_ic = 0.2
 			armor_value = 0.3
@@ -117,14 +114,12 @@ equipment_modules = {
 		abbreviation = "wel"
 		category = tank_armor_type
 		sfx = sfx_ui_sd_module_sonar
-		xp_cost = 8
 
 		add_stats = {
 			defense = 4
 			breakthrough = 4
 		}
 		dismantle_cost_ic = 1
-		xp_cost = 1
 		multiply_stats = {
 			build_cost_ic = 0.05
 			armor_value = 0.2
@@ -144,7 +139,7 @@ equipment_modules = {
 
 		add_stats = {
 			build_cost_ic = 1
-			reliability = 0.15
+			reliability = -0.05
 		}
 		dismantle_cost_ic  = 2
 
@@ -220,12 +215,11 @@ equipment_modules = {
 		sfx = sfx_ui_sd_module_turret
 
 		add_stats = {
-			build_cost_ic = 0.5
-			breakthrough = 7
-			
+			build_cost_ic = 2
+			breakthrough = 20
+			defense = 12
 		}
 		dismantle_cost_ic = 0.5
-		xp_cost = 2
 		multiply_stats = {
 			
 		}
@@ -238,11 +232,11 @@ equipment_modules = {
 		sfx = sfx_ui_sd_module_turret
 
 		add_stats = {
-			build_cost_ic = 0.75
-			breakthrough = 10
-			
+			build_cost_ic = 4
+			maximum_speed = -1.5
+			breakthrough = 25
+			reliability = -0.3
 		}
-		xp_cost = 2
 		dismantle_cost_ic = 0.5
 		multiply_stats = {
 			
@@ -256,12 +250,12 @@ equipment_modules = {
 		sfx = sfx_ui_sd_module_turret
 
 		add_stats = {
-			build_cost_ic = 1
-			maximum_speed = -0.1
-			breakthrough = 14
+			build_cost_ic = 6
+			maximum_speed = -2
+			breakthrough = 30
+			reliability = -0.35
 		}
 		dismantle_cost_ic = 0.5
-		xp_cost = 2
 		multiply_stats = {
 			
 		}
@@ -285,13 +279,11 @@ equipment_modules = {
 			tank_super_heavy_main_armament = armor
 		}
 
-		xp_cost = 2
 		dismantle_cost_ic = 0.5
 		add_stats = {
 			build_cost_ic = 0.75
 			reliability = 0.2
 			defense = 3
-			
 		}
 
 		multiply_stats = {
@@ -320,7 +312,6 @@ equipment_modules = {
 				tank_heavy_main_armament
 			}
 		}
-		xp_cost = 2
 		dismantle_cost_ic = 1
 
 		add_stats = {
@@ -347,7 +338,6 @@ equipment_modules = {
 		}
 
 		dismantle_cost_ic = 1
-		xp_cost = 2
 		add_stats = {
 			build_cost_ic = 5.5
 			maximum_speed = -0.25
@@ -377,7 +367,6 @@ equipment_modules = {
 			tank_super_heavy_main_armament = armor
 		}
 		dismantle_cost_ic = 1
-		xp_cost = 2
 		add_stats = {
 			build_cost_ic = 5
 			reliability = 0.2
@@ -414,7 +403,6 @@ equipment_modules = {
 			breakthrough = 24
 		}
 		dismantle_cost_ic = 1
-		xp_cost = 1
 		multiply_stats = {
 			hard_attack = -0.1
 		}
@@ -440,7 +428,6 @@ equipment_modules = {
 			breakthrough = 35
 		}
 		dismantle_cost_ic = 1
-		xp_cost = 1
 		multiply_stats = {
 			
 		}
@@ -468,7 +455,6 @@ equipment_modules = {
 			module_category = tank_small_main_armament
 			convert_cost_ic = 0.5
 		}
-		xp_cost = 1
 	}
 
 	flamethrower = { #Hans, hol den Flammenwerfer!
@@ -488,7 +474,6 @@ equipment_modules = {
 			module_category = tank_small_main_armament
 			convert_cost_ic = 0.5
 		}
-		xp_cost = 1
 	}
 	
 	tank_close_support_gun = {
@@ -505,7 +490,6 @@ equipment_modules = {
 			reliability = -0.1
 		}
 		dismantle_cost_ic = 1
-		xp_cost = 1
 		can_convert_from = {
 			module_category = tank_small_main_armament
 			convert_cost_ic = 2
@@ -523,13 +507,10 @@ equipment_modules = {
 		add_stats = {
 			soft_attack = 30
 			hard_attack = 8
-			ap_attack = 20
-			build_cost_ic = 3
-			maximum_speed = -0.1
-			reliability = -0.1
+			ap_attack = 15
+			build_cost_ic = 5
 		}
 		dismantle_cost_ic = 1
-		xp_cost = 1
 		can_convert_from = {
 			module_category = tank_small_main_armament
 			convert_cost_ic = 3
@@ -545,18 +526,36 @@ equipment_modules = {
 		sfx = sfx_ui_sd_module_turret
 		parent = tank_small_cannon
 		add_stats = {
-			soft_attack = 35
-			hard_attack = 12
-			ap_attack = 30
+			soft_attack = 40
+			hard_attack = 20
+			ap_attack = 35
 			build_cost_ic = 4
-			maximum_speed = -0.1
-			reliability = -0.1
 		}
 		dismantle_cost_ic = 1
-		xp_cost = 1
 		can_convert_from = {
 			module_category = tank_small_main_armament
 			convert_cost_ic = 4
+		}
+		build_cost_resources = {
+			steel = 1
+		}
+	}
+
+	tank_small_cannon_3 = {
+		abbreviation = "sc3"
+		category = tank_small_main_armament
+		sfx = sfx_ui_sd_module_turret
+		parent = tank_small_cannon_2
+		add_stats = {
+			soft_attack = 55
+			hard_attack = 35
+			ap_attack = 75
+			build_cost_ic = 3
+		}
+		dismantle_cost_ic = 1
+		can_convert_from = {
+			module_category = tank_small_main_armament
+			convert_cost_ic = 5
 		}
 		build_cost_resources = {
 			steel = 1
@@ -577,7 +576,6 @@ equipment_modules = {
 			reliability = -0.15
 		}
 		dismantle_cost_ic = 1
-		xp_cost = 1
 		can_convert_from = {
 			module_category = tank_small_main_armament
 			convert_cost_ic = 4
@@ -603,7 +601,6 @@ equipment_modules = {
 			reliability = -0.25
 		}
 		dismantle_cost_ic = 1
-		xp_cost = 1
 		can_convert_from = {
 			module_category = tank_small_main_armament
 			convert_cost_ic = 4
@@ -628,7 +625,6 @@ equipment_modules = {
 			reliability = -0.35
 		}
 		dismantle_cost_ic = 1
-		xp_cost = 1
 		can_convert_from = {
 			module_category = tank_small_main_armament
 			convert_cost_ic = 5.5
@@ -654,7 +650,6 @@ equipment_modules = {
 			reliability = -0.25
 		}
 		dismantle_cost_ic = 1
-		xp_cost = 1
 		can_convert_from = {
 			module_category = tank_heavy_main_armament
 			convert_cost_ic = 6
@@ -680,7 +675,6 @@ equipment_modules = {
 			reliability = -0.35
 		}
 		dismantle_cost_ic = 1
-		xp_cost = 1
 		can_convert_from = {
 			module_category = tank_heavy_main_armament
 			convert_cost_ic = 7
@@ -689,60 +683,6 @@ equipment_modules = {
 			tungsten = 1
 			steel = 2
 			chromium = 2
-		}
-	}
-
-	tank_heavy_cannon = {
-		abbreviation = "hc1"
-		category = tank_heavy_main_armament
-		sfx = sfx_ui_sd_module_turret
-		allow_equipment_type = anti_tank
-
-		add_stats = {
-			soft_attack = 25
-			hard_attack = 30
-			ap_attack = 50
-			build_cost_ic = 6
-			maximum_speed = -0.2
-			reliability = -0.2
-		}
-		dismantle_cost_ic = 1
-		xp_cost = 1
-		can_convert_from = {
-			module_category = tank_heavy_main_armament
-			convert_cost_ic = 6
-		}
-		build_cost_resources = {
-			tungsten = 2
-			chromium = 2
-			steel = 1
-		}
-	}
-
-	tank_heavy_cannon_2 = {
-		abbreviation = "hc2"
-		category = tank_heavy_main_armament
-		sfx = sfx_ui_sd_module_turret
-		allow_equipment_type = anti_tank
-		parent = tank_heavy_cannon
-		add_stats = {
-			soft_attack = 35
-			hard_attack = 40
-			ap_attack = 75
-			build_cost_ic = 7
-			maximum_speed = -0.3
-			reliability = -0.3
-		}
-		dismantle_cost_ic = 1
-		xp_cost = 1
-		can_convert_from = {
-			module_category = tank_heavy_main_armament
-			convert_cost_ic = 7
-		}
-		build_cost_resources = {
-			tungsten = 2
-			chromium = 2
-			steel = 1
 		}
 	}
 
@@ -761,7 +701,6 @@ equipment_modules = {
 			reliability = -0.45
 		}
 		dismantle_cost_ic = 1
-		xp_cost = 1
 		can_convert_from = {
 			module_category = tank_super_heavy_main_armament
 			convert_cost_ic = 12
@@ -784,7 +723,6 @@ equipment_modules = {
 		add_stats = {
 			build_cost_ic = 0.5
 		}
-		xp_cost = 1
 		multiply_stats = {
 			defense = 0.20
 			breakthrough = 0.15
@@ -800,7 +738,6 @@ equipment_modules = {
 		add_stats = {
 			build_cost_ic = 1.5
 		}
-		xp_cost = 1
 		multiply_stats = {
 			defense = 0.30
 			breakthrough = 0.20
@@ -816,7 +753,6 @@ equipment_modules = {
 		add_stats = {
 			build_cost_ic = 2.5
 		}
-		xp_cost = 1
 		multiply_stats = {
 			defense = 0.40
 			breakthrough = 0.25
@@ -829,11 +765,14 @@ equipment_modules = {
 		sfx = sfx_ui_sd_module_turret
 
 		add_stats = {
-			build_cost_ic = 1.5
+			build_cost_ic = 2
 			soft_attack = 4
+			breakthrough = 1
 		}
-		xp_cost = 1
 		multiply_stats = {
+		}
+		build_cost_resources = {
+			steel = 1
 		}
 	}
 
@@ -846,11 +785,13 @@ equipment_modules = {
 			soft_attack = 5
 			hard_attack = 3
 			build_cost_ic = 3
-			reliability = -0.1
+			reliability = -0.05
 			breakthrough = 2
 		}
-		xp_cost = 1
 		multiply_stats = {
+		}
+		build_cost_resources = {
+			steel = 1
 		}
 	}
 
@@ -862,7 +803,6 @@ equipment_modules = {
 		add_stats = {
 		}
 		dismantle_cost_ic = 1
-		xp_cost = 1
 		multiply_stats = {
 			armor_value = 0.25
 			build_cost_ic = 0.1
@@ -878,7 +818,6 @@ equipment_modules = {
 			build_cost_ic = 2
 			breakthrough = 5
 		}
-		xp_cost = 1
 
 	}
 
@@ -892,7 +831,6 @@ equipment_modules = {
 			defense = 2
 			breakthrough = 1
 		}
-		xp_cost = 1
 		multiply_stats = {
 
 		}
@@ -908,7 +846,6 @@ equipment_modules = {
 			breakthrough = 2
 			defense = 4
 		}
-		xp_cost = 1
 	}
 
 	wet_ammo_storage = {
@@ -920,7 +857,6 @@ equipment_modules = {
 			reliability = 0.15
 			build_cost_ic = 1
 		}
-		xp_cost = 1
 		multiply_stats = {
 			
 		}
@@ -934,7 +870,6 @@ equipment_modules = {
 		add_stats = {
 			
 		}
-		xp_cost = 1
 		multiply_stats = {
 			ap_attack = 0.1
 		}
@@ -954,7 +889,6 @@ equipment_modules = {
 			breakthrough = 3
 			build_cost_ic = 0.5
 		}
-		xp_cost = 1
 		multiply_stats = {
 			
 		}
@@ -969,7 +903,6 @@ equipment_modules = {
 			entrenchment = 1
 			build_cost_ic = 1
 		}
-		xp_cost = 1
 		multiply_stats = {
 			
 		}
@@ -985,7 +918,6 @@ equipment_modules = {
 			build_cost_ic = 1
 		}
 		dismantle_cost_ic = 1
-		xp_cost = 1
 	}
 
 	additional_machine_guns = {
@@ -996,9 +928,8 @@ equipment_modules = {
 		add_stats = {
 			soft_attack = 1
 			defense = 2
-			build_cost_ic = 0.5
+			build_cost_ic = 2
 		}
-		xp_cost = 1
 		multiply_stats = {
 			
 		}
@@ -1014,7 +945,6 @@ equipment_modules = {
 			build_cost_ic = 1
 			maximum_speed = -0.25
 		}
-		xp_cost = 3
 		multiply_stats = {
 			
 		}
@@ -1035,7 +965,6 @@ equipment_modules = {
 			breakthrough = 0
 			hardness = -0.3
 		}
-		xp_cost = 8
 		multiply_stats = {
 			build_cost_ic = -0.3
 		}
@@ -1072,7 +1001,6 @@ equipment_modules = {
 			
 		}
 		dismantle_cost_ic = 1
-		xp_cost = 2
 		multiply_stats = {
 			
 			hard_attack = -0.10
@@ -1096,7 +1024,6 @@ equipment_modules = {
 			breakthrough = 16
 		}
 		dismantle_cost_ic = 1
-		xp_cost = 2
 		multiply_stats = {
 		}
 
@@ -1118,7 +1045,6 @@ equipment_modules = {
 			breakthrough = 24
 		}
 		dismantle_cost_ic = 1
-		xp_cost = 2
 		multiply_stats = {
 	
 		}
@@ -1142,7 +1068,6 @@ equipment_modules = {
 			tank_super_heavy_main_armament = armor
 		}
 
-		xp_cost = 2
 		dismantle_cost_ic = 1
 		add_stats = {
 			build_cost_ic = 1.5
@@ -1177,7 +1102,6 @@ equipment_modules = {
 			breakthrough = 24
 		}
 		dismantle_cost_ic = 1
-		xp_cost = 2
 		multiply_stats = {
 		}
 
@@ -1194,7 +1118,6 @@ equipment_modules = {
 			reliability = -0.25
 		}
 		dismantle_cost_ic = 0.5
-		xp_cost = 2
 		multiply_stats = {
 			
 		}
@@ -1217,7 +1140,6 @@ equipment_modules = {
 			reliability = -0.1
 		}
 		dismantle_cost_ic = 1
-		xp_cost = 1
 		can_convert_from = {
 			module_category = tank_small_main_armament
 			convert_cost_ic = 2
@@ -1240,7 +1162,6 @@ equipment_modules = {
 			reliability = -0.1
 		}
 		dismantle_cost_ic = 1
-		xp_cost = 1
 		can_convert_from = {
 			module_category = tank_small_main_armament
 			convert_cost_ic = 3
@@ -1267,7 +1188,6 @@ equipment_modules = {
 			reliability = -0.1
 		}
 		dismantle_cost_ic = 1
-		xp_cost = 1
 		can_convert_from = {
 			module_category = tank_medium_main_armament
 			convert_cost_ic = 4
@@ -1292,7 +1212,6 @@ equipment_modules = {
 			reliability = -0.1
 		}
 		dismantle_cost_ic = 1
-		xp_cost = 1
 		can_convert_from = {
 			module_category = tank_small_main_armament
 			convert_cost_ic = 1.5
@@ -1313,7 +1232,6 @@ equipment_modules = {
 			reliability = -0.1
 		}
 		dismantle_cost_ic = 1
-		xp_cost = 1
 		can_convert_from = {
 			module_category = tank_small_main_armament
 			convert_cost_ic = 2
@@ -1337,7 +1255,6 @@ equipment_modules = {
 			breakthrough = -4
 		}
 		dismantle_cost_ic = 1
-		xp_cost = 1
 		can_convert_from = {
 			module_category = tank_medium_main_armament
 			convert_cost_ic = 4
@@ -1366,7 +1283,6 @@ equipment_modules = {
 			breakthrough = -4
 		}
 		dismantle_cost_ic = 1
-		xp_cost = 1
 		can_convert_from = {
 			module_category = tank_medium_main_armament
 			convert_cost_ic = 5
@@ -1393,7 +1309,6 @@ equipment_modules = {
 			breakthrough = 2
 		}
 		dismantle_cost_ic = 1
-		xp_cost = 1
 		can_convert_from = {
 			module_category = tank_medium_main_armament
 			convert_cost_ic = 3
@@ -1422,7 +1337,6 @@ equipment_modules = {
 			breakthrough = 4
 		}
 		dismantle_cost_ic = 1
-		xp_cost = 1
 		can_convert_from = {
 			module_category = tank_medium_main_armament
 			convert_cost_ic = 4
@@ -1431,6 +1345,58 @@ equipment_modules = {
 			tungsten = 1
 			steel = 2
 			chromium = 1
+		}
+	}
+
+	tank_heavy_cannon = {
+		abbreviation = "hc1"
+		category = tank_heavy_main_armament
+		sfx = sfx_ui_sd_module_turret
+		allow_equipment_type = anti_tank
+
+		add_stats = {
+			soft_attack = 25
+			hard_attack = 30
+			ap_attack = 50
+			build_cost_ic = 6
+			maximum_speed = -0.2
+			reliability = -0.2
+		}
+		dismantle_cost_ic = 1
+		can_convert_from = {
+			module_category = tank_heavy_main_armament
+			convert_cost_ic = 6
+		}
+		build_cost_resources = {
+			tungsten = 2
+			chromium = 1
+			steel = 1
+		}
+	}
+
+	tank_heavy_cannon_2 = {
+		abbreviation = "hc2"
+		category = tank_heavy_main_armament
+		sfx = sfx_ui_sd_module_turret
+		allow_equipment_type = anti_tank
+		parent = tank_heavy_cannon
+		add_stats = {
+			soft_attack = 35
+			hard_attack = 40
+			ap_attack = 75
+			build_cost_ic = 7
+			maximum_speed = -0.3
+			reliability = -0.3
+		}
+		dismantle_cost_ic = 1
+		can_convert_from = {
+			module_category = tank_heavy_main_armament
+			convert_cost_ic = 7
+		}
+		build_cost_resources = {
+			tungsten = 2
+			chromium = 1
+			steel = 1
 		}
 	}
 	
@@ -1449,15 +1415,14 @@ equipment_modules = {
 			reliability = -0.3
 		}
 		dismantle_cost_ic = 1
-		xp_cost = 1
 		can_convert_from = {
 			module_category = tank_heavy_main_armament
 			convert_cost_ic = 8
 		}
 		build_cost_resources = {
-			tungsten = 3
+			tungsten = 2
 			chromium = 1
-			steel = 3
+			steel = 1
 		}
 	}
 
@@ -1468,7 +1433,7 @@ equipment_modules = {
 		allow_equipment_type = artillery
 
 		add_stats = {
-			soft_attack = 55
+			soft_attack = 40
 			hard_attack = 2
 			ap_attack = 60
 			build_cost_ic = 7
@@ -1477,7 +1442,6 @@ equipment_modules = {
 			breakthrough = -4
 		}
 		dismantle_cost_ic = 1
-		xp_cost = 1
 		can_convert_from = {
 			module_category = tank_heavy_main_armament
 			convert_cost_ic = 7
@@ -1486,7 +1450,65 @@ equipment_modules = {
 		build_cost_resources = {
 			tungsten = 1
 			chromium = 1
-			steel = 3
+			steel = 2
+		}
+	}
+
+	tank_heavy_howitzer_2 = {
+		abbreviation = "hh2"
+		category = tank_heavy_main_armament
+		sfx = sfx_ui_sd_module_turret
+		allow_equipment_type = artillery
+
+		parent = tank_heavy_howitzer
+		add_stats = {
+			soft_attack = 45
+			hard_attack = 3
+			ap_attack = 65
+			build_cost_ic = 8
+			maximum_speed = -0.5
+			reliability = -0.3
+			breakthrough = -4
+		}
+		dismantle_cost_ic = 1
+		can_convert_from = {
+			module_category = tank_heavy_main_armament
+			convert_cost_ic = 8
+		}
+
+		build_cost_resources = {
+			tungsten = 1
+			chromium = 1
+			steel = 2
+		}
+	}
+
+	tank_heavy_howitzer_3 = {
+		abbreviation = "hh3"
+		category = tank_heavy_main_armament
+		sfx = sfx_ui_sd_module_turret
+		allow_equipment_type = artillery
+
+		parent = tank_heavy_howitzer_2
+		add_stats = {
+			soft_attack = 60
+			hard_attack = 4
+			ap_attack = 70
+			build_cost_ic = 9
+			maximum_speed = -0.5
+			reliability = -0.3
+			breakthrough = -4
+		}
+		dismantle_cost_ic = 1
+		can_convert_from = {
+			module_category = tank_heavy_main_armament
+			convert_cost_ic = 9
+		}
+
+		build_cost_resources = {
+			tungsten = 1
+			chromium = 1
+			steel = 2
 		}
 	}
 	
@@ -1500,7 +1522,6 @@ equipment_modules = {
 			breakthrough = 4
 			defense = 4
 		}
-		xp_cost = 1
 		
 	}
 	
@@ -1521,7 +1542,6 @@ equipment_modules = {
 			build_cost_ic = 2
 			reliability = -0.15
 		}
-		xp_cost = 1
 		multiply_stats = {
 			build_cost_ic = 0.1
 		}

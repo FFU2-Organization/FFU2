@@ -656,9 +656,85 @@ ffu2_fq_can_737 = {
     NOT = {
         has_completed_focus = FRA_renault_ft
     }
+    has_capitulated = no
+    OR = {
+        has_completed_focus = FRA_estienne_initiative
+    }
+}
 
+ffu2_fq_can_1295 = {
+    has_focus_tree = french_focus
+    NOT = {
+        has_completed_focus = FRA_estienne_initiative
+    }
+    has_capitulated = no
     OR = {
         has_completed_focus = FRA_tank_revolution
+    }
+}
+
+ffu2_fq_can_1297 = {
+    has_focus_tree = french_focus
+    NOT = {
+        has_completed_focus = FRA_billancourt_works
+    }
+    has_capitulated = no
+    OR = {
+        has_completed_focus = FRA_renault_ft
+    }
+    AND = {
+        owns_state = 55
+        controls_state = 55
+    }
+}
+
+ffu2_fq_can_1298 = {
+    has_focus_tree = french_focus
+    NOT = {
+        has_completed_focus = FRA_thousand_renaults
+    }
+    has_capitulated = no
+    OR = {
+        has_completed_focus = FRA_billancourt_works
+    }
+}
+
+ffu2_fq_can_1299 = {
+    has_focus_tree = french_focus
+    NOT = {
+        has_completed_focus = FRA_rotating_turret
+    }
+    has_capitulated = no
+    OR = {
+        has_completed_focus = FRA_renault_ft
+    }
+}
+
+ffu2_fq_can_1300 = {
+    has_focus_tree = french_focus
+    NOT = {
+        has_completed_focus = FRA_infantry_escort_tanks
+    }
+    has_capitulated = no
+    OR = {
+        has_completed_focus = FRA_rotating_turret
+    }
+}
+
+ffu2_fq_can_1302 = {
+    has_focus_tree = french_focus
+    NOT = {
+        has_completed_focus = FRA_steel_hornets
+    }
+    has_capitulated = no
+    OR = {
+        has_completed_focus = FRA_thousand_renaults
+    }
+    OR = {
+        has_completed_focus = FRA_infantry_escort_tanks
+    }
+    AND = {
+        date > 1916.12.31
     }
 }
 
@@ -977,8 +1053,6 @@ ffu2_fq_can_762 = {
         has_completed_focus = FRA_ww1_equipment_effort_1
     }
     has_capitulated = no
-    OR = {
-    }
     NOT = {
         OR = {
             has_completed_focus = FRA_ww1_aircraftprod_1
@@ -995,8 +1069,6 @@ ffu2_fq_can_763 = {
         has_completed_focus = FRA_ww1_artillery_effort_1
     }
     has_capitulated = no
-    OR = {
-    }
     NOT = {
         OR = {
             has_completed_focus = FRA_ww1_aircraftprod_1
@@ -1013,8 +1085,6 @@ ffu2_fq_can_764 = {
         has_completed_focus = FRA_ww1_aircraftprod_1
     }
     has_capitulated = no
-    OR = {
-    }
     NOT = {
         OR = {
             has_completed_focus = FRA_ww1_army_effort_1
@@ -1031,8 +1101,6 @@ ffu2_fq_can_765 = {
         has_completed_focus = FRA_ww1_large_navy_1
     }
     has_capitulated = no
-    OR = {
-    }
     NOT = {
         OR = {
             has_completed_focus = FRA_ww1_aircraftprod_1
