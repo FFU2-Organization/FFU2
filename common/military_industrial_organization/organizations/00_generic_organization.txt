@@ -6391,26 +6391,42 @@ generic_artillery_organization = {
 	}
 
 	trait = {
-		token = generic_mio_trait_sliding_breech_block
-		name = generic_mio_trait_sliding_breech_block
-		icon = GFX_generic_mio_trait_icon_soft_attack
+		token = generic_mio_trait_advanced_barrel_forging
+		name = generic_mio_trait_advanced_barrel_forging
+		icon = GFX_generic_mio_trait_icon_efficiency_gain
 
-		position = { x=0 y=2 }
-		relative_position_id = generic_mio_trait_rapid_fire	
-
-		all_parents = {
-			generic_mio_trait_rapid_fire
-		}
+		position = { x=2 y=0 }
+		relative_position_id = generic_mio_trait_stable_platforms
 
 		limit_to_equipment_type = { 
-			artillery_equipment
 			light_field_gun_equipment
 			heavy_field_gun_equipment
 			rocket_artillery_equipment
 		}
 
-		equipment_bonus = {
-			soft_attack = 0.03
+		production_bonus = {
+			production_efficiency_gain_factor = 0.25
+		}
+	}
+
+	trait = {
+		token = generic_mio_trait_gun_mass_production
+		name = generic_mio_trait_gun_mass_production
+		icon = GFX_generic_mio_department_icon_facilities
+
+		position = { x=0 y=2 }
+		relative_position_id = generic_mio_trait_advanced_barrel_forging
+
+		all_parents = {	generic_mio_trait_advanced_barrel_forging }
+
+		limit_to_equipment_type = { 
+			light_field_gun_equipment
+			heavy_field_gun_equipment
+			rocket_artillery_equipment
+		}
+
+		production_bonus = {
+			production_efficiency_gain_factor = 0.20
 		}
 	}
 
@@ -6436,21 +6452,26 @@ generic_artillery_organization = {
 	}
 
 	trait = {
-		token = generic_mio_trait_advanced_barrel_forging
-		name = generic_mio_trait_advanced_barrel_forging
-		icon = GFX_generic_mio_trait_icon_efficiency_gain
+		token = generic_mio_trait_sliding_breech_block
+		name = generic_mio_trait_sliding_breech_block
+		icon = GFX_generic_mio_trait_icon_soft_attack
 
-		position = { x=2 y=0 }
-		relative_position_id = generic_mio_trait_stable_platforms
+		position = { x=0 y=2 }
+		relative_position_id = generic_mio_trait_rapid_fire	
+
+		all_parents = {
+			generic_mio_trait_rapid_fire
+		}
 
 		limit_to_equipment_type = { 
+			artillery_equipment
 			light_field_gun_equipment
 			heavy_field_gun_equipment
 			rocket_artillery_equipment
 		}
 
-		production_bonus = {
-			production_efficiency_gain_factor = 0.25
+		equipment_bonus = {
+			soft_attack = 0.03
 		}
 	}
 
@@ -6472,27 +6493,6 @@ generic_artillery_organization = {
 		equipment_bonus = {
 			soft_attack = 0.07
 			build_cost_ic = 0.1
-		}
-	}
-
-	trait = {
-		token = generic_mio_trait_gun_mass_production
-		name = generic_mio_trait_gun_mass_production
-		icon = GFX_generic_mio_department_icon_facilities
-
-		position = { x=0 y=2 }
-		relative_position_id = generic_mio_trait_advanced_barrel_forging
-
-		all_parents = {	generic_mio_trait_advanced_barrel_forging }
-
-		limit_to_equipment_type = { 
-			light_field_gun_equipment
-			heavy_field_gun_equipment
-			rocket_artillery_equipment
-		}
-
-		production_bonus = {
-			production_efficiency_gain_factor = 0.20
 		}
 	}
 

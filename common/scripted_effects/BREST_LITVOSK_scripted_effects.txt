@@ -449,6 +449,114 @@ USA_brest_litovsk_setup = {
 	load_focus_tree = usa_focus
 	set_variable = { super_events_enabled = 2 }
 
+	mio:USA_artillery_organization = {
+		complete_mio_trait = generic_mio_trait_mobile_limbers
+		complete_mio_trait = generic_mio_trait_improved_hydraulic_recoil_system
+		complete_mio_trait = generic_mio_trait_improved_heavy_artillery
+		complete_mio_trait = generic_mio_trait_advanced_barrel_forging
+		complete_mio_trait = generic_mio_trait_gun_mass_production
+		complete_mio_trait = generic_mio_trait_rapid_fire
+		complete_mio_trait = generic_mio_trait_sliding_breech_block
+		complete_mio_trait = generic_mio_trait_light_weight_barrels
+	}
+	mio:USA_infantry_equipment_organization = {
+		complete_mio_trait = generic_mio_trait_drum_pattern_sights
+		complete_mio_trait = generic_mio_trait_quality_materials
+		complete_mio_trait = generic_mio_trait_improved_small_arms_bullet_design
+		complete_mio_trait = generic_mio_trait_reinforced_stocks
+		complete_mio_trait = generic_mio_trait_advanced_barrel_forging
+		complete_mio_trait = generic_mio_trait_mass_rifle_production
+		complete_mio_trait = generic_mio_trait_bolt_action
+		complete_mio_trait = generic_mio_trait_heavy_anti_armor_ammunition
+		complete_mio_trait = generic_mio_trait_vehicle_mounted_capabilities
+		complete_mio_trait = generic_mio_trait_anti_vechicle_land_mines
+	}
+
+	# Support equipment
+	create_equipment_variant = {
+		type = support_equipment_1
+		design_team = mio:USA_infantry_equipment_organization
+		mark_older_equipment_obsolete = yes
+	}
+
+	# Rifles
+	create_equipment_variant = {
+		type = infantry_equipment_0
+		design_team = mio:USA_infantry_equipment_organization
+		mark_older_equipment_obsolete = yes
+	}
+	create_equipment_variant = {
+		type = infantry_equipment_1
+		design_team = mio:USA_infantry_equipment_organization
+		mark_older_equipment_obsolete = yes
+	}
+	create_equipment_variant = {
+		type = infantry_equipment_2
+		design_team = mio:USA_infantry_equipment_organization
+		mark_older_equipment_obsolete = yes
+	}
+	create_equipment_variant = {
+		type = infantry_equipment_3
+		design_team = mio:USA_infantry_equipment_organization
+		mark_older_equipment_obsolete = yes
+	}
+	create_equipment_variant = {
+		type = infantry_equipment_4
+		design_team = mio:USA_infantry_equipment_organization
+		mark_older_equipment_obsolete = yes
+	}
+
+	# Machine Guns
+	create_equipment_variant = {
+		type = machine_gun_equipment_0
+		design_team = mio:USA_infantry_equipment_organization
+		mark_older_equipment_obsolete = yes
+	}
+	create_equipment_variant = {
+		type = machine_gun_equipment_1
+		design_team = mio:USA_infantry_equipment_organization
+		mark_older_equipment_obsolete = yes
+	}
+	create_equipment_variant = {
+		type = machine_gun_equipment_2
+		design_team = mio:USA_infantry_equipment_organization
+		mark_older_equipment_obsolete = yes
+	}
+	create_equipment_variant = {
+		type = machine_gun_equipment_3
+		design_team = mio:USA_infantry_equipment_organization
+		mark_older_equipment_obsolete = yes
+	}
+
+	# Light Artillery
+	create_equipment_variant = {
+		type = light_field_gun_equipment_1
+		design_team = mio:USA_artillery_organization
+		mark_older_equipment_obsolete = yes
+	}
+	create_equipment_variant = {
+		type = light_field_gun_equipment_2
+		design_team = mio:USA_artillery_organization
+		mark_older_equipment_obsolete = yes
+	}
+	create_equipment_variant = {
+		type = artillery_equipment_1
+		design_team = mio:USA_artillery_organization
+		mark_older_equipment_obsolete = yes
+	}
+
+	# Misc
+	create_equipment_variant = {
+		type = motorized_equipment_1
+		design_team = mio:USA_infantry_tank_organization
+		mark_older_equipment_obsolete = yes
+	}
+	create_equipment_variant = {
+		type = train_equipment_1
+		design_team = mio:USA_infantry_tank_organization
+		mark_older_equipment_obsolete = yes
+	}
+
 	add_equipment_to_stockpile = {
 		type = convoy
 		amount = 500

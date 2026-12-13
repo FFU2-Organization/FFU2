@@ -4,6 +4,13 @@ instant_effect = {
 	set_technology = { bonus_bertha2 = 1 }
 	set_technology = { heavy_field_gun3 = 1 }
 	set_technology = { bonus_bertha3 = 1 }
+
+
+	create_equipment_variant = {
+		type = heavy_field_gun_equipment_3
+		design_team = mio:USA_artillery_organization
+		mark_older_equipment_obsolete = yes
+	}
 }
 
 division_template = {
