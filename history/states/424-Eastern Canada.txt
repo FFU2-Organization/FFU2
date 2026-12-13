@@ -11,6 +11,7 @@ state={
 		add_core_of = CAN
 		buildings = {
 			infrastructure = 1
+			arms_factory = 4
 			12653 = {
 				naval_base = 5
 			}

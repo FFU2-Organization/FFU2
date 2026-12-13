@@ -523,7 +523,7 @@ focus_tree = {	#PODHOLE and leifee from now(03.08.2024) <3
 		completion_reward={
 			custom_effect_tooltip = FFU_usa_military_buffski_tt
 			add_to_variable = { USA_industrial_capacity_dockyard = 0.45 tooltip = industrial_capacity_dockyard_tt }
-			add_to_variable = { USA_production_speed_dockyard_factor = 0.15 tooltip = production_speed_dockyard_factor_tt }
+			add_to_variable = { USA_production_speed_dockyard_factor = 0.35 tooltip = production_speed_dockyard_factor_tt }
 			add_to_variable = { USA_refit_ic_cost = -0.20 tooltip = ffu2_usa_refit_ic_cost_tt }
 			add_to_variable = { USA_refit_speed = 0.20 tooltip = refit_speed_tt }
 			hidden_effect = {

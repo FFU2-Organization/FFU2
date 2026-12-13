@@ -12,6 +12,7 @@ state={
 		add_core_of = CAN 
 		buildings = {
 			infrastructure = 3
+			arms_factory = 4
 			#industrial_complex = 1
 		}
 		1911.1.1.16 = {
