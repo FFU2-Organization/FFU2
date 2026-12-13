@@ -122,12 +122,9 @@ recruit_character=USA_robert_e_coontz
 	}
 
 	add_ideas = {
-		neutrality_idea
-		undisturbed_isolation 
-		disarmed_nation 
-		free_trade 
-		home_of_the_free
-		USA_industrial_titan
+		undisturbed_isolation
+		disarmed_nation
+		free_trade
 	}
 	
     add_equipment_to_stockpile= {	#Goes to SOV when annexed

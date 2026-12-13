@@ -257,6 +257,15 @@ focus_tree = {	#PODHOLE and leifee from now(03.08.2024) <3
 				category = naval_bomber
 			}
 
+			custom_effect_tooltip = FFU_usa_military_buffski_tt
+			add_to_variable = { USA_air_build_cost_ic = -0.10 tooltip = ffu2_usa_air_build_cost_ic_tt }
+			hidden_effect = {
+				if = {
+					limit = { NOT = { has_dynamic_modifier = { modifier = FFU_usa_military_buffski } } }
+					add_dynamic_modifier = { modifier = FFU_usa_military_buffski }
+				}
+				add_ideas = USA_air_comeback_hidden
+			}
 		}
 	}
 	##
@@ -302,6 +311,19 @@ focus_tree = {	#PODHOLE and leifee from now(03.08.2024) <3
 				technology = rocket_artillery4
 			}
 
+			custom_effect_tooltip = FFU_usa_military_buffski_tt
+			add_to_variable = { USA_infantry_build_cost_ic = -0.20 tooltip = ffu2_usa_infantry_build_cost_ic_tt }
+			add_to_variable = { USA_heavy_artillery_build_cost_ic = -0.15 tooltip = ffu2_usa_heavy_artillery_build_cost_ic_tt }
+			add_to_variable = { USA_light_artillery_build_cost_ic = -0.15 tooltip = ffu2_usa_light_artillery_build_cost_ic_tt }
+			add_to_variable = { USA_machine_gun_build_cost_ic = -0.15 tooltip = ffu2_usa_machine_gun_build_cost_ic_tt }
+			add_to_variable = { USA_support_build_cost_ic = -0.15 tooltip = ffu2_usa_support_build_cost_ic_tt }
+			hidden_effect = {
+				if = {
+					limit = { NOT = { has_dynamic_modifier = { modifier = FFU_usa_military_buffski } } }
+					add_dynamic_modifier = { modifier = FFU_usa_military_buffski }
+				}
+				add_ideas = USA_land_comeback_hidden
+			}
 		}
 	}
 	##
@@ -344,6 +366,15 @@ focus_tree = {	#PODHOLE and leifee from now(03.08.2024) <3
 				technology = armor_tech_2
 			}
 
+			custom_effect_tooltip = FFU_usa_military_buffski_tt
+			add_to_variable = { USA_tank_build_cost_ic = -0.10 tooltip = ffu2_usa_tank_build_cost_ic_tt }
+			hidden_effect = {
+				if = {
+					limit = { NOT = { has_dynamic_modifier = { modifier = FFU_usa_military_buffski } } }
+					add_dynamic_modifier = { modifier = FFU_usa_military_buffski }
+				}
+				add_ideas = USA_tank_comeback_hidden
+			}
 		}
 	}
 
@@ -490,9 +521,17 @@ focus_tree = {	#PODHOLE and leifee from now(03.08.2024) <3
 		prerequisite={focus=USA_navy_department}
 		cost=3
 		completion_reward={
-			add_command_power=100
-			army_experience=50
-			add_ideas=USA_war_department
+			custom_effect_tooltip = FFU_usa_military_buffski_tt
+			add_to_variable = { USA_industrial_capacity_dockyard = 0.45 tooltip = industrial_capacity_dockyard_tt }
+			add_to_variable = { USA_production_speed_dockyard_factor = 0.15 tooltip = production_speed_dockyard_factor_tt }
+			add_to_variable = { USA_refit_ic_cost = -0.20 tooltip = ffu2_usa_refit_ic_cost_tt }
+			add_to_variable = { USA_refit_speed = 0.20 tooltip = refit_speed_tt }
+			hidden_effect = {
+				if = {
+					limit = { NOT = { has_dynamic_modifier = { modifier = FFU_usa_military_buffski } } }
+					add_dynamic_modifier = { modifier = FFU_usa_military_buffski }
+				}
+			}
 		}
 	}
 	##Navy Department
@@ -514,3 +553,4 @@ focus_tree = {	#PODHOLE and leifee from now(03.08.2024) <3
 			}
 		}
 	}
+}

@@ -389,11 +389,6 @@ SOV_usa_resources = {
 USA_brest_litovsk_setup = {
 	inherit_technology = SOV
 
-
-
-
-
-
 	remove_ideas = {
 		ai_limiter
 		neutrality_idea
@@ -430,6 +425,19 @@ USA_brest_litovsk_setup = {
 		home_of_the_free
 		USA_industrial_titan
 	}
+
+	set_variable = { USA_infantry_build_cost_ic = 0 }
+	set_variable = { USA_heavy_artillery_build_cost_ic = 0 }
+	set_variable = { USA_light_artillery_build_cost_ic = 0 }
+	set_variable = { USA_machine_gun_build_cost_ic = 0 }
+	set_variable = { USA_support_build_cost_ic = 0 }
+	set_variable = { USA_tank_build_cost_ic = 0 }
+	set_variable = { USA_air_build_cost_ic = 0 }
+	set_variable = { USA_industrial_capacity_dockyard = 0 }
+	set_variable = { USA_production_speed_dockyard_factor = 0 }
+	set_variable = { USA_refit_ic_cost = 0 }
+	set_variable = { USA_refit_speed = 0 }
+	add_dynamic_modifier = { modifier = FFU_usa_military_buffski }
 
 	USA_woodrow_wilson = {
 		promote_character = yes

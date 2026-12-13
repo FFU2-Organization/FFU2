@@ -1,0 +1,49 @@
+# Display-only tokens for FFU_usa_military_buffski; actual equipment cost reductions are applied via hidden_ideas in common/ideas/usa.txt.
+ffu2_usa_infantry_build_cost_ic = {
+	color_type = bad
+	value_type = percentage
+	precision = 0
+	category = country
+}
+
+ffu2_usa_heavy_artillery_build_cost_ic = {
+	color_type = bad
+	value_type = percentage
+	precision = 0
+	category = country
+}
+
+ffu2_usa_light_artillery_build_cost_ic = {
+	color_type = bad
+	value_type = percentage
+	precision = 0
+	category = country
+}
+
+ffu2_usa_machine_gun_build_cost_ic = {
+	color_type = bad
+	value_type = percentage
+	precision = 0
+	category = country
+}
+
+ffu2_usa_support_build_cost_ic = {
+	color_type = bad
+	value_type = percentage
+	precision = 0
+	category = country
+}
+
+ffu2_usa_tank_build_cost_ic = {
+	color_type = bad
+	value_type = percentage
+	precision = 0
+	category = country
+}
+
+ffu2_usa_air_build_cost_ic = {
+	color_type = bad
+	value_type = percentage
+	precision = 0
+	category = country
+}

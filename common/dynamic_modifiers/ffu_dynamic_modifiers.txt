@@ -12,6 +12,24 @@ FFU_usa_joining = {
 	dig_in_speed_factor = 0.5
 }
 
+FFU_usa_military_buffski = {
+	enable = { always = yes }
+
+	icon = GFX_idea_eng_preparing_the_second_front
+
+	ffu2_usa_infantry_build_cost_ic        = USA_infantry_build_cost_ic
+	ffu2_usa_heavy_artillery_build_cost_ic = USA_heavy_artillery_build_cost_ic
+	ffu2_usa_light_artillery_build_cost_ic = USA_light_artillery_build_cost_ic
+	ffu2_usa_machine_gun_build_cost_ic     = USA_machine_gun_build_cost_ic
+	ffu2_usa_support_build_cost_ic         = USA_support_build_cost_ic
+	ffu2_usa_tank_build_cost_ic            = USA_tank_build_cost_ic
+	ffu2_usa_air_build_cost_ic             = USA_air_build_cost_ic
+	industrial_capacity_dockyard           = USA_industrial_capacity_dockyard
+	production_speed_dockyard_factor       = USA_production_speed_dockyard_factor
+	refit_ic_cost                          = USA_refit_ic_cost
+	refit_speed                            = USA_refit_speed
+}
+
 FFU_safe_coast_modifier = {
 
 	enable = { always = yes }

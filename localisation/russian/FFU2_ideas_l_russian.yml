@@ -79,6 +79,9 @@
 
  FFU_usa_joining:0 "США на подходе..."
 
+ FFU_usa_military_buffski:0 "Военные бонусы США"
+ FFU_usa_military_buffski_desc:0 "Американские программы промышленной мобилизации и перевооружения армии."
+
  fonderie_royale_de_canons:0 "Fonderie Royale de Canons"
 
  forges_de_clabecq:0 "Forges de Clabecq"
