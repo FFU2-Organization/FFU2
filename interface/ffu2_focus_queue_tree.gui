@@ -21393,8 +21393,8 @@ guiTypes = {
         buttonType = {
             name = b802
             position = {
-                x = 1440
-                y = 260
+                x = 1536
+                y = 390
             }
 
             spriteType = GFX_ffu2_fq_button
@@ -21404,8 +21404,8 @@ guiTypes = {
         instantTextboxType = {
             name = t802
             position = {
-                x = 1440
-                y = 266
+                x = 1536
+                y = 396
             }
 
             text = "[?ffu2_fq_order_802|0]"
@@ -21497,8 +21497,8 @@ guiTypes = {
         buttonType = {
             name = b806
             position = {
-                x = 1536
-                y = 390
+                x = 1440
+                y = 260
             }
 
             spriteType = GFX_ffu2_fq_button
@@ -21508,8 +21508,8 @@ guiTypes = {
         instantTextboxType = {
             name = t806
             position = {
-                x = 1536
-                y = 396
+                x = 1440
+                y = 266
             }
 
             text = "[?ffu2_fq_order_806|0]"

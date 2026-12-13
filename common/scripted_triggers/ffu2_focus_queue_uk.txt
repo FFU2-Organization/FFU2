@@ -217,7 +217,11 @@ ffu2_fq_can_802 = {
     }
 
     OR = {
-        has_completed_focus = ENG_pax_britannica
+        has_completed_focus = ENG_infrastructure_development_program
+    }
+
+    AND = {
+        date > 1911.6.1
     }
 }
 
@@ -228,7 +232,7 @@ ffu2_fq_can_803 = {
     }
 
     OR = {
-        has_completed_focus = ENG_social_reform
+        has_completed_focus = ENG_infrastructure_development_program
     }
 
     AND = {
@@ -269,11 +273,7 @@ ffu2_fq_can_806 = {
     }
 
     OR = {
-        has_completed_focus = ENG_social_reform
-    }
-
-    AND = {
-        date > 1911.6.1
+        has_completed_focus = ENG_pax_britannica
     }
 }
 
@@ -284,7 +284,7 @@ ffu2_fq_can_807 = {
     }
 
     OR = {
-        has_completed_focus = ENG_infrastructure_development_program
+        has_completed_focus = ENG_social_reform
     }
 
     AND = {

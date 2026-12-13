@@ -74,6 +74,28 @@
 			}
 	    }
 	}
+
+	#Focus for Infrastructure Development Program
+	focus = {
+		id = ENG_infrastructure_development_program
+		#icon = GFX_focus_generic_train
+		icon=GFX_FRA_elecltrify_factories-77934
+		relative_position_id=ENG_pax_britannica
+		x = 0
+		y = 1
+		cost = 5
+		available_if_capitulated = yes
+		prerequisite = { focus = ENG_pax_britannica }
+		ai_will_do = {
+			factor = 1
+		}
+		completion_reward = {
+			add_timed_idea={
+				idea = ENG_infrastructure_development_idea
+				days = 365
+			}
+		}
+	}
 	
 	##########################################
 	###				Colonies		       ###
@@ -563,21 +585,24 @@
 	focus = {
 		id = ENG_social_reform
 		icon = GFX_ENG_social_reform-91625
-		relative_position_id=ENG_pax_britannica
-		x = 0
+		relative_position_id=ENG_infrastructure_development_program
+		x = 1
 		y = 1
 		cost = 5
 		available_if_capitulated = yes
-		prerequisite = { focus = ENG_pax_britannica }
+		available = { date > 1911.6.1 }
+		prerequisite = { focus = ENG_infrastructure_development_program }
 		ai_will_do = {
 			factor = 1
 		}
 		completion_reward = {
-			add_political_power= 50
-			add_stability= 0.10
-			add_timed_idea={
-				idea=ENG_infrastructure_development_idea
-				days=365
+			add_political_power = 50
+			add_stability = 0.1
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+			swap_ideas = {
+				remove_idea = ENG_empire_shackled
+				add_idea = ENG_empire_shackled2
 			}
 		}
 	}
@@ -587,7 +612,7 @@
 		id = ENG_parliament_act_1911
 		icon = GFX_ENG_parliament_act_1911-46518
 		#icon=GFX_ENG_parliament_act
-		relative_position_id=ENG_social_reform
+		relative_position_id=ENG_infrastructure_development_program
 		x = -1
 		y = 1
 		cost = 5
@@ -595,15 +620,15 @@
 		available = { has_political_power > 100 }
 		cancel_if_invalid = no
 		continue_if_invalid = no
-		prerequisite = { focus = ENG_social_reform }
+		prerequisite = { focus = ENG_infrastructure_development_program }
 		ai_will_do = {
 			factor = 1
 		}
 		completion_reward = {
 		add_political_power = -100
 		swap_ideas={
-				remove_idea=ENG_widespread_labour_strikes
-				add_idea=ENG_labour_strikes 
+				remove_idea = ENG_widespread_labour_strikes
+				add_idea = ENG_labour_strikes 
 			}
 		}
 	}
@@ -663,41 +688,18 @@
 	###				Industry		       ###
 	##########################################
 	
-	#Focus for Infrastructure Development Program
-	focus = {
-		id = ENG_infrastructure_development_program
-		#icon = GFX_focus_generic_train
-		icon=GFX_FRA_elecltrify_factories-77934
-		relative_position_id=ENG_social_reform
-		x = 1
-		y = 1
-		cost = 5
-		available_if_capitulated = yes
-		available={date>1911.6.1}
-		prerequisite = { focus = ENG_social_reform }
-		ai_will_do = {
-			factor = 1
-		}
-		completion_reward = {
-			swap_ideas={
-				remove_idea=ENG_empire_shackled
-				add_idea=ENG_empire_shackled2
-			}
-		}
-	}
-	
 	#Factory and Workshop Act
 	focus={
 		id=ENG_factory_and_workshop_act
 		#icon=GFX_focus_generic_industry_2
 		#icon=GFX_focus_socialist_worker
 		icon=GFX_focus_british_industry
-		relative_position_id=ENG_infrastructure_development_program
+		relative_position_id=ENG_social_reform
 		x=0
 		y=1
 		cost=5
 		available_if_capitulated=yes
-		prerequisite={focus=ENG_infrastructure_development_program}
+		prerequisite={focus=ENG_social_reform}
 		ai_will_do = { factor = 1 }
 		available = {date>1912.10.1 }
 		completion_reward = {
@@ -751,7 +753,7 @@
 	focus = {
 		id = ENG_defence_of_the_realm_act
 		icon = GFX_focus_generic_home_defense
-		relative_position_id=ENG_social_reform
+		relative_position_id=ENG_infrastructure_development_program
 		x = 0
 		y = 4
 		cost = 5
@@ -983,6 +985,13 @@
 				technology = support_weapons4
 				technology = support_weapons5 
 			}
+			
+			4 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory level = 1 instant_build = yes
+				}
+			}
 		}
 	}
 	
@@ -1006,7 +1015,14 @@
 				technology = gwtank
 				technology = ww1_armored_car_2
 				technology = ww1_armored_car_3
-				technology = ww1_armored_car_4 }
+				technology = ww1_armored_car_4
+			}
+			5 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory level = 1 instant_build = yes
+				}
+			}
 		}
 	}
 	
@@ -1041,7 +1057,7 @@
 		relative_position_id = ENG_little_willie
 		x = -2
 		y = 2
-		cost = 5
+		cost = 10
 		prerequisite = { focus = ENG_little_willie }
 		available = { owns_state = 10 controls_state = 10 }
 		ai_will_do = { factor = 1 }
@@ -1128,6 +1144,12 @@
 				technology = tech_engineers3
 				technology = tech_engineers4
 			}
+			13 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory level = 1 instant_build = yes
+				}
+			}
 		}
 	}
 	
@@ -1145,11 +1167,21 @@
 			factor = 1
 		}
 		completion_reward = {
-			add_tech_bonus={ name=ENG_stokes_mortar bonus=2 uses = 2
-technology = rocket_artillery 
-technology = rocket_artillery2
-technology = rocket_artillery3
-technology = rocket_artillery4 }
+			add_tech_bonus = {
+				name = ENG_stokes_mortar
+				bonus = 2
+				uses = 2
+				technology = rocket_artillery 
+				technology = rocket_artillery2
+				technology = rocket_artillery3
+				technology = rocket_artillery4
+			}
+			7 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory level = 1 instant_build = yes
+				}
+			}
 		}
 	}
 	
@@ -1167,11 +1199,21 @@ technology = rocket_artillery4 }
 			factor = 1
 		}
 		completion_reward = {
-			add_tech_bonus={ name=ENG_qf_1pounder_pompom_aa bonus=1 uses = 2
-technology = interwar_antiair 
-technology = antiair1
-technology = antiair2
-technology = antiair3 }
+			add_tech_bonus = {
+				name = ENG_qf_1pounder_pompom_aa
+				bonus = 1
+				uses = 2
+				technology = interwar_antiair
+				technology = antiair1
+				technology = antiair2
+				technology = antiair3
+			}
+			10 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory level = 1 instant_build = yes
+				}
+			}
 		}
 	}
 
@@ -1189,14 +1231,24 @@ technology = antiair3 }
 			factor = 1
 		}
 		completion_reward = {
-			add_tech_bonus={ name=ENG_school_of_sniping_observation_and_scouting bonus=2 uses = 2
-technology = tech_recon2
-technology = tech_recon3
-technology = tech_recon4
-technology = tech_sniper
-technology = tech_sniper2
-technology = tech_sniper3
-technology = tech_sniper4 }
+			add_tech_bonus = {
+				name = ENG_school_of_sniping_observation_and_scouting
+				bonus = 2
+				uses = 2
+				technology = tech_recon2
+				technology = tech_recon3
+				technology = tech_recon4
+				technology = tech_sniper
+				technology = tech_sniper2
+				technology = tech_sniper3
+				technology = tech_sniper4
+			}
+			276 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory level = 1 instant_build = yes
+				}
+			}
 		}
 	}
 	
@@ -1217,6 +1269,12 @@ technology = tech_sniper4 }
 			add_tech_bonus={
 				name=ENG_lewis_automatic_machine_gun bonus=1 uses=3
 				category=infantry_weapons
+			}
+			8 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory level = 1 instant_build = yes
+				}
 			}
 		}
 	}
@@ -1241,6 +1299,12 @@ technology = tech_sniper4 }
 				technology=ww1_infantry_equip3
 				technology=infantry_weapons1 
 			}
+			9 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory level = 1 instant_build = yes
+				}
+			}
 		}
 	}
 	
@@ -1264,6 +1328,12 @@ technology = tech_sniper4 }
 				technology = tech_logistics_company3
 				technology = tech_logistics_company4
 			}
+			9 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory level = 1 instant_build = yes
+				}
+			}
 		}
 	}
 	
@@ -1283,6 +1353,12 @@ technology = tech_sniper4 }
 		}
 		completion_reward = {
 			army_experience = 75
+			11 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory level = 1 instant_build = yes
+				}
+			}
 		}
 	}
 	
@@ -1307,6 +1383,12 @@ technology = tech_sniper4 }
 				add_idea=ENG_bef2
 			}
 			army_experience = 100
+			12 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory level = 1 instant_build = yes
+				}
+			}
 		}
 	}
 	
