@@ -666,4 +666,11 @@ USA_brest_litovsk_setup = {
 			}
 		}
 	}
+
+	# 150 inf divs anyway
+	hidden_effect = {
+		USA = {
+			hidden_effect = { load_oob = "USA_first_focus_army" }
+		}
+	}
 }
