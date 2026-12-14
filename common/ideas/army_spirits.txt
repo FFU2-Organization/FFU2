@@ -1,6 +1,6 @@
 ideas = {
 	academy_spirit = {
-		
+
 		bold_attack_spirit = {
 			ledger = army
 			modifier = {
@@ -11,9 +11,9 @@ ideas = {
 			}
 		}
 		tenacious_defense_spirit = {
-			ledger = army			
+			ledger = army
 			modifier = {
-			    defence = 0.05
+				defence = 0.05
 			}
 			ai_will_do = {
 				factor = 1
@@ -22,7 +22,7 @@ ideas = {
 		meticulous_preparation_spirit = {
 			ledger = army
 			modifier = {
-			    max_planning = 0.05
+				max_planning = 0.05
 				planning_speed = -0.15
 			}
 			ai_will_do = {
@@ -38,12 +38,11 @@ ideas = {
 			ai_will_do = {
 				factor = 1
 			}
-
 		}
 		academy_scholarships_spirit = {
 			ledger = army
 			modifier = {
-			    research_speed_factor = 0.05
+				research_speed_factor = 0.05
 			}
 			ai_will_do = {
 				factor = 1
@@ -52,8 +51,8 @@ ideas = {
 		political_loyalty_spirit = {
 			ledger = army
 			modifier = {
-			    #stability_weekly = 0.001
-			    #war_support_weekly = 0.001
+				#stability_weekly = 0.001
+				#war_support_weekly = 0.001
 				party_popularity_stability_factor = 0.15
 				war_support_factor = 0.05
 			}
@@ -73,21 +72,20 @@ ideas = {
 		}
 		mobile_warfare_academy_spirit = {
 			ledger = army
-			modifier = {			
+			modifier = { }
+			research_bonus = {
+				armor = 0.25
 			}
-            research_bonus = {
-                armor = 0.25
-            }
 			#equipment_bonus = {
-				#light_tank_chassis = {					
-				#	build_cost_ic = -0.03 instant = yes
-				#}
-                #heavy_tank_chassis = {					
-				#	build_cost_ic = -0.01 instant = yes
-				#}
-				#super_heavy_tank_chassis = {
-				#	build_cost_ic = -0.05 instant = yes
-				#}
+			#light_tank_chassis = {
+			#	build_cost_ic = -0.03 instant = yes
+			#}
+			#heavy_tank_chassis = {
+			#	build_cost_ic = -0.01 instant = yes
+			#}
+			#super_heavy_tank_chassis = {
+			#	build_cost_ic = -0.05 instant = yes
+			#}
 			#}
 			ai_will_do = {
 				factor = 1
@@ -105,9 +103,9 @@ ideas = {
 		theatre_training_spirit = {
 			ledger = army
 			modifier = {
-                acclimatization_cold_climate_gain_factor = 0.3
-                acclimatization_hot_climate_gain_factor = 0.3
-                attrition = -0.2			
+				acclimatization_cold_climate_gain_factor = 0.3
+				acclimatization_hot_climate_gain_factor = 0.3
+				attrition = -0.2
 			}
 			ai_will_do = {
 				factor = 1
@@ -141,9 +139,9 @@ ideas = {
 		elevated_engineering_corps_spirit = {
 			ledger = army
 			modifier = {
-			    industry_repair_factor = 0.25
+				industry_repair_factor = 0.25
 				equipment_conversion_speed = 0.15
-                production_factory_start_efficiency_factor = 0.025
+				production_factory_start_efficiency_factor = 0.025
 				#railway_gun_bombardment_factor = 0.05
 			}
 			ai_will_do = {
@@ -158,8 +156,11 @@ ideas = {
 				cavalry_defence_factor = 0.05
 			}
 			equipment_bonus = {
-                #support_equipment = { build_cost_ic=-0.15 instant=yes }
-				tachanka_equipment = { build_cost_ic=-0.05 instant=yes }
+				#support_equipment = { build_cost_ic=-0.15 instant=yes }
+				tachanka_equipment = {
+					build_cost_ic = -0.05
+					instant = yes
+				}
 			}
 			ai_will_do = {
 				factor = 1
@@ -169,7 +170,7 @@ ideas = {
 		quick_improvisation_spirit = {
 			ledger = army
 			modifier = {
-				cas_damage_reduction = 0.10				
+				cas_damage_reduction = 0.10
 			}
 			ai_will_do = {
 				factor = 1
@@ -179,7 +180,7 @@ ideas = {
 		relief_of_command_spirit = {
 			ledger = army
 			modifier = {
-			    stability_factor = 0.1
+				stability_factor = 0.1
 				experience_gain_army_factor = 0.20
 				army_advisor_cost_factor = -0.5
 			}
@@ -215,14 +216,16 @@ ideas = {
 		mobile_warfare_army_spirit = {
 			ledger = army
 			modifier = {
-            	experience_gain_motorized_combat_factor = 0.1
+				experience_gain_motorized_combat_factor = 0.1
 			}
 			equipment_bonus = {
-				armored_car_equipment = {					
-					build_cost_ic = -0.1 instant = yes
+				armored_car_equipment = {
+					build_cost_ic = -0.1
+					instant = yes
 				}
-				motorized_equipment = {					
-					build_cost_ic = -0.1 instant = yes
+				motorized_equipment = {
+					build_cost_ic = -0.1
+					instant = yes
 				}
 			}
 			ai_will_do = {
@@ -236,11 +239,13 @@ ideas = {
 				experience_gain_artillery_combat_factor = 0.1
 			}
 			equipment_bonus = {
-				light_field_gun_equipment = {					
-					build_cost_ic = -0.05 instant = yes
+				light_field_gun_equipment = {
+					build_cost_ic = -0.05
+					instant = yes
 				}
-				rocket_artillery_equipment = {					
-					build_cost_ic = -0.05 instant = yes
+				rocket_artillery_equipment = {
+					build_cost_ic = -0.05
+					instant = yes
 				}
 			}
 			ai_will_do = {
@@ -267,11 +272,13 @@ ideas = {
 				experience_gain_infantry_combat_factor = 0.1
 			}
 			equipment_bonus = {
-				infantry_equipment = {					
-					build_cost_ic = -0.05 instant = yes
+				infantry_equipment = {
+					build_cost_ic = -0.05
+					instant = yes
 				}
-                machine_gun_equipment = {					
-					build_cost_ic = -0.05 instant = yes
+				machine_gun_equipment = {
+					build_cost_ic = -0.05
+					instant = yes
 				}
 			}
 			ai_will_do = {
@@ -376,10 +383,11 @@ ideas = {
 				production_speed_rail_way_factor = 0.1
 			}
 			equipment_bonus = {
-				train_equipment = {					
-					build_cost_ic = -0.25 instant = yes
+				train_equipment = {
+					build_cost_ic = -0.25
+					instant = yes
 				}
-			  }
+			}
 			ai_will_do = {
 				factor = 1
 			}
@@ -396,11 +404,13 @@ ideas = {
 				factor = 1
 			}
 		}
-		
+
 		heritage_of_accomplishment = {
 			ledger = army
 			#available = { has_dlc = "By Blood Alone" }
-			visible = { has_dlc = "By Blood Alone" }
+			visible = {
+				has_dlc = "By Blood Alone"
+			}
 			modifier = {
 				mobilization_speed = 0.45
 			}
@@ -408,7 +418,9 @@ ideas = {
 				factor = 1
 				modifier = {
 					factor = 0
-					NOT = { has_dlc = "No Step Back" }
+					NOT = {
+						has_dlc = "No Step Back"
+					}
 				}
 			}
 		}

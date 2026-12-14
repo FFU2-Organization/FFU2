@@ -740,3 +740,7 @@
  kuk_fliegerarsenal_fischamend:0 "k.u.k. Fliegerarsenal Fischamend"
  kuk_munitionsfabrik_wollersdorf:0 "k.u.k. Munitionsfabrik Wöllersdorf"
  udr_factories:0 "UDR Factories"
+
+ tank_concern:0 "Tank Designer"
+
+ aircraft_concern:0 "Aircraft Designer"

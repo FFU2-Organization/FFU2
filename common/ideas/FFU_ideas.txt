@@ -52,7 +52,7 @@ ideas = {
 			picture = chistmas_truce-102183
 			modifier = {
 				breakthrough_factor = -1.00
-                army_attack_factor = -1.00
+				army_attack_factor = -1.00
 				#army_strength_factor = 9.00
 				#army_morale_factor = 9.00
 				#army_org_factor = 9.0
@@ -61,8 +61,7 @@ ideas = {
 		}
 
 		DayOne_Efficiency = {
-			allowed = {
-			}
+			allowed = { }
 			picture = generic_production_bonus
 			removal_cost = -1
 			modifier = {
@@ -93,7 +92,9 @@ ideas = {
 			}
 		}
 		GRE_First_Balkan = {
-			allowed = { always = no }
+			allowed = {
+				always = no
+			}
 			removal_cost = -1
 			picture = tur_kemalist_army_officers_minimal_power_disloyal
 			modifier = {
@@ -108,8 +109,10 @@ ideas = {
 			}
 		}
 		MNT_First_Balkan = {
-			allowed = { always = no }
-			removal_cost = -1	
+			allowed = {
+				always = no
+			}
+			removal_cost = -1
 			picture = tur_kemalist_army_officers_minimal_power_disloyal
 			modifier = {
 				army_core_attack_factor = 8
@@ -122,10 +125,12 @@ ideas = {
 				defense_bonus_against = 0.15
 			}
 		}
-    	SER_First_Balkan = {
-		  allowed = { always = no }
+		SER_First_Balkan = {
+			allowed = {
+				always = no
+			}
 			removal_cost = -1
-			
+
 			picture = tur_kemalist_army_officers_minimal_power_disloyal
 			modifier = {
 				army_core_attack_factor = 2
@@ -139,7 +144,9 @@ ideas = {
 			}
 		}
 		TUR_First_Balkan_1 = {
-		  	allowed = { always = no }
+			allowed = {
+				always = no
+			}
 			removal_cost = -1
 			picture = tur_kemalist_army_officers_powerful_loyal
 			modifier = {
@@ -150,7 +157,9 @@ ideas = {
 		}
 
 		TUR_First_Balkan_2 = {
-		  	allowed = { always = no }
+			allowed = {
+				always = no
+			}
 			removal_cost = -1
 			picture = tur_kemalist_army_officers_powerful_loyal
 			modifier = {
@@ -163,7 +172,9 @@ ideas = {
 		}
 
 		TUR_First_Balkan_3 = {
-		  	allowed = { always = no }
+			allowed = {
+				always = no
+			}
 			removal_cost = -1
 			picture = tur_kemalist_army_officers_powerful_loyal
 			modifier = {
@@ -179,13 +190,12 @@ ideas = {
 				always = no
 			}
 			picture = trench_warfare
-			removal_cost=-1
-			modifier={
+			removal_cost = -1
+			modifier = {
 				production_cost_trench_factor = -0.5
 			}
 		}
 
-		
 		german_westfront_nerf = {
 			allowed = {
 				always = no
@@ -237,17 +247,18 @@ ideas = {
 	}
 
 	hidden_ideas = {
-	
+
 		FFU_instant_capitulation_idea = {
-			allowed = { always = no }
+			allowed = {
+				always = no
+			}
 			picture = generic_goods_red_bonus
 			removal_cost = -1
 			modifier = {
 				surrender_limit = -2.0
 			}
 		}
-	
-	
+
 		trenches_banned = {
 			allowed = {
 				always = no
@@ -257,7 +268,7 @@ ideas = {
 				production_speed_trench_factor = -1000.0
 			}
 		}
-	
+
 		civ_greed_mode = {
 			allowed = {
 				always = no
@@ -267,7 +278,7 @@ ideas = {
 				production_speed_arms_factory_factor = -1000.0
 			}
 		}
-		
+
 		bloat_mode = {
 			allowed = {
 				always = no
@@ -292,7 +303,7 @@ ideas = {
 				global_building_slots_factor = 2.0
 			}
 		}
-		
+
 		more_manpower_mode = {
 			allowed = {
 				always = no

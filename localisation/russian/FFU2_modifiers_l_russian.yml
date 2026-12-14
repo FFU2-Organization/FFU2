@@ -158,6 +158,8 @@
 
  SOV_east_prussia_offensive_modifier:0 "Восточно-Прусский манёвр"
 
+ GER_schlieffen_offensive_modifier:0 "План Шлиффена"
+
  SOV_RUS_bop_lost_cores_modifier:0 "Потерянные регионы (Баланс сил)"
  SOV_RUS_bop_lost_cores_modifier_tt:0 "Баланс сил: [GetSovBopPositionStatus]\nЗахваченные корки Германии: [GetSovBopGerCoresStatus]\nЗахваченные корки Австро-Венгрии: [GetSovBopAusCoresStatus]\nЗахваченные корки Турции: [GetSovBopTurCoresStatus]\nПотеряно регионов (западных / русских): §Y[?SOV.SOV_bop_lost_polish_cores_count|0]§! / §Y[?SOV.SOV_bop_lost_russian_cores_count|0]§!"
  SOV_bop_cores_captured_tt:0 "§GЗахвачены (+0.20% в нед.)§!"

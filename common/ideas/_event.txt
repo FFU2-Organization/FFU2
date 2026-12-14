@@ -1,37 +1,24 @@
 ideas = {
 
 	country = {
-	
-	
-
-
-
-
-
-
-		
 
 		anti_soviet_pact = {
-			
+
 			removal_cost = -1 # Or make removable, with high cost?
 
 			available = {
 				is_subject = no
 			}
-			
+
 			allowed = {
 				always = no # Triggered via event
 			}
-	
+
 			ai_will_do = {
 				factor = 0
 			}
 
 			picture = anti_soviet_pact
 		}
-
-
-		
-		
 	}
 }

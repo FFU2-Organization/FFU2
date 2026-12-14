@@ -5,7 +5,9 @@ ideas = {
 
 		##### Starting maluses #####
 		AUS_social_unrest = {
-			allowed = { always = no }
+			allowed = {
+				always = no
+			}
 			removal_cost = -1
 			picture = generic_oppression
 			modifier = {
@@ -14,7 +16,9 @@ ideas = {
 			}
 		}
 		AUS_hungarian_budget_veto = {
-			allowed = { always = no }
+			allowed = {
+				always = no
+			}
 			removal_cost = -1
 			picture = generic_disjointed_gov
 			modifier = {
@@ -23,7 +27,9 @@ ideas = {
 			}
 		}
 		AUS_hungarian_backwardness = {
-			allowed = { always = no }
+			allowed = {
+				always = no
+			}
 			removal_cost = -1
 			picture = generic_agrarian_society
 			modifier = {
@@ -32,7 +38,9 @@ ideas = {
 			}
 		}
 		AUS_hungarian_backwardness_2 = {
-			allowed = { always = no }
+			allowed = {
+				always = no
+			}
 			removal_cost = -1
 			picture = generic_agrarian_society
 			modifier = {
@@ -41,7 +49,9 @@ ideas = {
 			}
 		}
 		AUS_obsolete_arsenals = {
-			allowed = { always = no }
+			allowed = {
+				always = no
+			}
 			removal_cost = -1
 			picture = generic_license_production
 			modifier = {
@@ -49,7 +59,9 @@ ideas = {
 			}
 		}
 		AUS_obsolete_arsenals_2 = {
-			allowed = { always = no }
+			allowed = {
+				always = no
+			}
 			removal_cost = -1
 			picture = generic_license_production
 			modifier = {
@@ -57,7 +69,9 @@ ideas = {
 			}
 		}
 		AUS_army_of_twelve_languages_idea = {
-			allowed = { always = no }
+			allowed = {
+				always = no
+			}
 			removal_cost = -1
 			picture = generic_reserve_divisions
 			modifier = {
@@ -69,7 +83,9 @@ ideas = {
 
 		##### Politics #####
 		AUS_factory_inspection = {
-			allowed = { always = no }
+			allowed = {
+				always = no
+			}
 			removal_cost = -1
 			picture = generic_goods_red_bonus
 			modifier = {
@@ -79,7 +95,9 @@ ideas = {
 			}
 		}
 		AUS_social_insurance = {
-			allowed = { always = no }
+			allowed = {
+				always = no
+			}
 			removal_cost = -1
 			picture = generic_constitutional_guarantees
 			modifier = {
@@ -88,7 +106,9 @@ ideas = {
 			}
 		}
 		AUS_reichsrat_suspended = {
-			allowed = { always = no }
+			allowed = {
+				always = no
+			}
 			removal_cost = -1
 			picture = generic_pp_unity_bonus
 			modifier = {
@@ -96,7 +116,9 @@ ideas = {
 			}
 		}
 		AUS_industrialists_council_idea = {
-			allowed = { always = no }
+			allowed = {
+				always = no
+			}
 			removal_cost = -1
 			picture = generic_production_bonus
 			modifier = {
@@ -106,7 +128,9 @@ ideas = {
 			}
 		}
 		AUS_centralised_monarchy = {
-			allowed = { always = no }
+			allowed = {
+				always = no
+			}
 			removal_cost = -1
 			picture = generic_central_management
 			modifier = {
@@ -117,7 +141,9 @@ ideas = {
 
 		##### Economy #####
 		AUS_csepel_arsenal = {
-			allowed = { always = no }
+			allowed = {
+				always = no
+			}
 			removal_cost = -1
 			picture = generic_production_bonus
 			modifier = {
@@ -125,7 +151,9 @@ ideas = {
 			}
 		}
 		AUS_ganz_works_idea = {
-			allowed = { always = no }
+			allowed = {
+				always = no
+			}
 			removal_cost = -1
 			picture = generic_production_bonus
 			modifier = {
@@ -133,7 +161,9 @@ ideas = {
 			}
 		}
 		AUS_creditanstalt_idea = {
-			allowed = { always = no }
+			allowed = {
+				always = no
+			}
 			removal_cost = -1
 			picture = generic_foreign_capital
 			modifier = {
@@ -141,7 +171,9 @@ ideas = {
 			}
 		}
 		AUS_war_production_office_idea = {
-			allowed = { always = no }
+			allowed = {
+				always = no
+			}
 			removal_cost = -1
 			picture = generic_war_preparation
 			modifier = {
@@ -149,7 +181,9 @@ ideas = {
 			}
 		}
 		AUS_ammunition_monopoly = {
-			allowed = { always = no }
+			allowed = {
+				always = no
+			}
 			removal_cost = -1
 			picture = generic_production_bonus
 			modifier = {
@@ -157,7 +191,9 @@ ideas = {
 			}
 		}
 		AUS_imperial_economic_plan_idea = {
-			allowed = { always = no }
+			allowed = {
+				always = no
+			}
 			removal_cost = -1
 			picture = generic_research_bonus
 			modifier = {
@@ -168,7 +204,9 @@ ideas = {
 
 		##### Army #####
 		AUS_territorial_army = {
-			allowed = { always = no }
+			allowed = {
+				always = no
+			}
 			removal_cost = -1
 			picture = generic_manpower_bonus
 			modifier = {
@@ -178,7 +216,9 @@ ideas = {
 			}
 		}
 		AUS_militia_armouries_idea = {
-			allowed = { always = no }
+			allowed = {
+				always = no
+			}
 			removal_cost = -1
 			picture = generic_infantry_bonus
 			equipment_bonus = {
@@ -189,7 +229,9 @@ ideas = {
 			}
 		}
 		AUS_imperial_royal_army = {
-			allowed = { always = no }
+			allowed = {
+				always = no
+			}
 			removal_cost = -1
 			picture = generic_army_war_college
 			modifier = {
@@ -199,7 +241,9 @@ ideas = {
 			}
 		}
 		AUS_officer_selection = {
-			allowed = { always = no }
+			allowed = {
+				always = no
+			}
 			removal_cost = -1
 			picture = generic_morale_bonus
 			modifier = {
@@ -209,7 +253,9 @@ ideas = {
 			}
 		}
 		AUS_imperial_training = {
-			allowed = { always = no }
+			allowed = {
+				always = no
+			}
 			removal_cost = -1
 			picture = generic_infantry_bonus
 			modifier = {
@@ -217,7 +263,9 @@ ideas = {
 			}
 		}
 		AUS_new_army_regulations = {
-			allowed = { always = no }
+			allowed = {
+				always = no
+			}
 			removal_cost = -1
 			picture = generic_morale_bonus
 			modifier = {
@@ -225,7 +273,9 @@ ideas = {
 			}
 		}
 		AUS_conrad_doctrine = {
-			allowed = { always = no }
+			allowed = {
+				always = no
+			}
 			removal_cost = -1
 			picture = generic_infantry_bonus
 			modifier = {
@@ -234,7 +284,9 @@ ideas = {
 			}
 		}
 		AUS_reformed_general_staff = {
-			allowed = { always = no }
+			allowed = {
+				always = no
+			}
 			removal_cost = -1
 			picture = generic_artillery_regiments
 			modifier = {
@@ -243,7 +295,9 @@ ideas = {
 			}
 		}
 		AUS_strafexpedition = {
-			allowed = { always = no }
+			allowed = {
+				always = no
+			}
 			removal_cost = -1
 			picture = generic_war_preparation
 			targeted_modifier = {
@@ -252,7 +306,9 @@ ideas = {
 			}
 		}
 		AUS_isonzo_line_idea = {
-			allowed = { always = no }
+			allowed = {
+				always = no
+			}
 			removal_cost = -1
 			picture = generic_fortify_the_borders
 			targeted_modifier = {
@@ -261,7 +317,9 @@ ideas = {
 			}
 		}
 		AUS_pola_arsenal = {
-			allowed = { always = no }
+			allowed = {
+				always = no
+			}
 			removal_cost = -1
 			picture = generic_navy_bonus
 			modifier = {
@@ -271,7 +329,9 @@ ideas = {
 
 		##### Kriegsfall B / R system and Serbia #####
 		AUS_kriegsfall_vindicated = {
-			allowed = { always = no }
+			allowed = {
+				always = no
+			}
 			removal_cost = -1
 			picture = generic_victors_of_ww1
 			modifier = {
@@ -279,7 +339,9 @@ ideas = {
 			}
 		}
 		AUS_plans_in_disarray = {
-			allowed = { always = no }
+			allowed = {
+				always = no
+			}
 			removal_cost = -1
 			picture = generic_disjointed_gov
 			modifier = {
@@ -287,7 +349,9 @@ ideas = {
 			}
 		}
 		AUS_serbian_resistance = {
-			allowed = { always = no }
+			allowed = {
+				always = no
+			}
 			removal_cost = -1
 			picture = generic_secret_police
 			modifier = {

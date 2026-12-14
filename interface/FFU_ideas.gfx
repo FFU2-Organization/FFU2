@@ -5705,4 +5705,12 @@ spriteType = { name = "GFX_idea_GRE_eleftherios_venizelos" texturefile = "gfx/in
 		name = "GFX_idea_GER_design_aeg"
 		texturefile = "gfx/interface/ideas/GER/GER_design_aeg.dds"
 	}
+	spriteType = {
+		name = "GFX_idea_slot_tank_concern"
+		texturefile = "gfx/interface/idea_slot_tank_manufacturer.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_slot_aircraft_concern"
+		texturefile = "gfx/interface/idea_slot_aircraft_manufacturer.dds"
+	}
 }

@@ -60,7 +60,7 @@ ideas = {
 				factor = 1
 			}
 		}
-		
+
 		effective_training_programs_spirit = {
 			ledger = air
 			modifier = {
@@ -105,7 +105,9 @@ ideas = {
 		}
 		cag_night_fighting_spirit = {
 			ledger = air
-			visible = { tag = ENG }
+			visible = {
+				tag = ENG
+			}
 			modifier = {
 				air_carrier_night_penalty_reduction_factor = 0.33
 			}
@@ -134,7 +136,9 @@ ideas = {
 		}
 		steel_wings_steel_hearts_spirit = {
 			ledger = air
-			visible = { has_government = communism }
+			visible = {
+				has_government = communism
+			}
 			modifier = {
 				air_untrained_pilots_penalty_factor = -0.33
 			}
@@ -162,7 +166,7 @@ ideas = {
 		}
 		massed_strike_spirit = {
 			ledger = air
-			
+
 			modifier = {
 				army_bonus_air_superiority_factor = 0.05
 			}
@@ -172,7 +176,7 @@ ideas = {
 		}
 		continuous_strike_spirit = {
 			ledger = air
-			
+
 			modifier = {
 				air_cas_efficiency = 0.25
 			}
@@ -180,9 +184,9 @@ ideas = {
 				factor = 1
 			}
 		}
-		strategic_strike_spirit = { 
+		strategic_strike_spirit = {
 			ledger = air
-			
+
 			modifier = {
 				air_strategic_bomber_bombing_factor = 0.1
 			}

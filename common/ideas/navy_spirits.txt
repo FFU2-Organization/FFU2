@@ -108,7 +108,7 @@ ideas = {
 			}
 			cost = 0
 		}
-		big_gun_club_spirit = {			
+		big_gun_club_spirit = {
 			research_bonus = {
 				bb_tech = 0.3
 				ca_tech = 0.3
@@ -161,7 +161,9 @@ ideas = {
 		}
 		integrated_designers_spirit = {
 			ledger = navy
-			visible = { has_dlc = "Man the Guns" }
+			visible = {
+				has_dlc = "Man the Guns"
+			}
 			research_bonus = {
 				ship_modules_tech = 0.15
 				naval_equipment = 0.15
@@ -198,7 +200,7 @@ ideas = {
 	naval_command_spirit = {
 		close_combat_navy_spirit = {
 			ledger = navy
-			modifier ={
+			modifier = {
 				navy_screen_attack_factor = 0.05
 				naval_torpedo_screen_penetration_factor = 0.05
 				naval_light_gun_hit_chance_factor = 0.025
@@ -304,7 +306,7 @@ ideas = {
 			}
 			cost = 0
 		}
-		surprise_attacks_spirit = { 
+		surprise_attacks_spirit = {
 			ledger = navy
 			modifier = {
 				spotting_chance = 0.10

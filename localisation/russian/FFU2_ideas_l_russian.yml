@@ -740,3 +740,7 @@
  kuk_fliegerarsenal_fischamend:0 "Императорский и королевский авиационный арсенал Фишаменд"
  kuk_munitionsfabrik_wollersdorf:0 "Императорский и королевский завод боеприпасов Вёллерсдорф"
  udr_factories:0 "Заводы UDR"
+
+ tank_concern:0 "Танковый конструктор"
+
+ aircraft_concern:0 "Авиаконструктор"

@@ -12,8 +12,11 @@ ENG_infantry_tank_organization = {
   name = "Infantry tank organization"
 	include = generic_infantry_tank_organization
 	icon = GFX_idea_generic_tank_manufacturer_1
-	allowed = {	
-		tag = ENG
+	allowed = {
+		always = no
+	}
+	visible = {
+		always = no
 	}
 }
 
@@ -21,8 +24,11 @@ ENG_mobile_tank_organization = {
   name = "Mobile tank organization"
 	include = generic_mobile_tank_organization
 	icon = GFX_idea_generic_tank_manufacturer_2
-	allowed = {	
-		tag = ENG
+	allowed = {
+		always = no
+	}
+	visible = {
+		always = no
 	}
 }
 
@@ -30,8 +36,11 @@ ENG_heavy_tank_organization = {
   name = "Heavy tank organization"
 	include = generic_heavy_tank_organization
 	icon = GFX_idea_generic_tank_manufacturer_3
-	allowed = {	
-		tag = ENG
+	allowed = {
+		always = no
+	}
+	visible = {
+		always = no
 	}
 }
 

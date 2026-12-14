@@ -1,94 +1,235 @@
-ideas={
-	naval_manufacturer={
-			
-			cammell_laird={ allowed={ original_TAG=ENG } research_bonus={ naval_equipment=0.10 } traits={ atlantic_fleet_naval_manufacturer } }
-			harland_wolff={ allowed={ original_TAG=ENG } research_bonus={ naval_equipment=0.10 } traits={ pacific_fleet_naval_manufacturer } }
-			john_brown_company={ allowed={ original_TAG=ENG } research_bonus={ naval_equipment=0.10 } traits={ coastal_defence_naval_manufacturer } }
-			wm_beardmore_and_co={ allowed={ original_TAG=ENG } research_bonus={ naval_equipment=0.10 } traits={ convoy_escort_naval_manufacturer } picture=generic_naval_manufacturer_2 }
+ideas = {
+	naval_manufacturer = {
+
+		cammell_laird = {
+			allowed = {
+				original_TAG = ENG
 			}
-	aircraft_manufacturer={
-			
-			#avro={ allowed={ original_TAG=ENG } research_bonus={ air_equipment=0.10 } traits={ heavy_aircraft_manufacturer } }
-			#de_havilland={ allowed={ original_TAG=ENG } research_bonus={ air_equipment=0.10 } traits={ medium_aircraft_manufacturer } }
-			#hawker={ allowed={ original_TAG=ENG } research_bonus={ air_equipment=0.10 } traits={ CAS_manufacturer } }
-			#supermarine={ allowed={ original_TAG=ENG } research_bonus={ air_equipment=0.10 } traits={ light_aircraft_manufacturer } }
-			sopwith_aviation_co={ allowed={ original_TAG=ENG } research_bonus={ air_equipment=0.10 } traits={ light_aircraft_manufacturer } picture=generic_air_manufacturer_3 }
-			short_brothers={ allowed={ original_TAG=ENG } research_bonus={ air_equipment=0.10 } traits={ naval_aircraft_manufacturer } picture=generic_air_manufacturer_1 }
-			handley_page_ltd={ allowed={ original_TAG=ENG } research_bonus={ air_equipment=0.10 } traits={ medium_aircraft_manufacturer } picture=generic_air_manufacturer_2 }
+			research_bonus = {
+				naval_equipment = 0.10
 			}
-	materiel_manufacturer={
-			
-			rsaf_enfield={ allowed={ original_TAG=ENG } research_bonus={ infantry_weapons=0.10 } traits={ infantry_equipment_manufacturer } }
-			leyland_motors={ allowed={ original_TAG=ENG } research_bonus={ motorized_equipment=0.10 } traits={ motorized_equipment_manufacturer } picture=generic_motorized_equipment_manufacturer_3 }
-			royal_arsenal={ allowed={ original_TAG=ENG } research_bonus={ artillery=0.10 } traits={ artillery_manufacturer } }
-			vauxhall={ allowed={ original_TAG=ENG } research_bonus={ motorized_equipment=0.10 } traits={ motorized_equipment_manufacturer } }
+			traits = { atlantic_fleet_naval_manufacturer }
+		}
+		harland_wolff = {
+			allowed = {
+				original_TAG = ENG
 			}
-	industrial_concern={
-			
-			armstrong_whitworth={
-				picture=generic_motorized_equipment_manufacturer_3
-				#picture=generic_tank_manufacturer_3
-				allowed={original_TAG=ENG}
-				research_bonus = { industry = 0.10 }
-				traits = { industrial_concern }
+			research_bonus = {
+				naval_equipment = 0.10
 			}
-			marconi={
-				picture=generic_radio_concern
-				allowed={original_TAG=ENG}
-				research_bonus = { electronics = 0.25 }
-				traits = { electronics_developer }
+			traits = { pacific_fleet_naval_manufacturer }
+		}
+		john_brown_company = {
+			allowed = {
+				original_TAG = ENG
 			}
-			british_westinghouse={
-				#picture=generic_motorized_equipment_manufacturer_3
-				picture=generic_tank_manufacturer_2
-				allowed={original_TAG=ENG}
-				research_bonus = { industry = 0.05 }
-				traits = { railway_company }
+			research_bonus = {
+				naval_equipment = 0.10
 			}
-			aioc={
-				allowed={original_TAG=ENG}
-				research_bonus = { industry = 0.05 }
-				traits = { refinery_concern }
+			traits = { coastal_defence_naval_manufacturer }
+		}
+		wm_beardmore_and_co = {
+			allowed = {
+				original_TAG = ENG
 			}
-			#british_south_africa_company={
-			#	picture={generic_tank_manufacturer_1}
-			#	allowed={original_TAG=ENG}
-			#	traits = { mining_concern }
-			#}
+			research_bonus = {
+				naval_equipment = 0.10
+			}
+			traits = { convoy_escort_naval_manufacturer }
+			picture = generic_naval_manufacturer_2
+		}
 	}
-	tank_manufacturer={
-			
-			fosters_of_lincoln={ allowed={ original_TAG=ENG } research_bonus={ armor=0.10 } traits={ heavy_tank_manufacturer } picture=generic_tank_manufacturer_2 }
-			rolls_royce={ allowed={ original_TAG=ENG } research_bonus={ armor=0.10 } traits={ fast_tank_manufacturer } picture=generic_tank_manufacturer_3 }
+	aircraft_concern = {
+
+		#avro={ allowed={ original_TAG=ENG } research_bonus={ air_equipment=0.10 } traits={ heavy_aircraft_manufacturer } }
+		#de_havilland={ allowed={ original_TAG=ENG } research_bonus={ air_equipment=0.10 } traits={ medium_aircraft_manufacturer } }
+		#hawker={ allowed={ original_TAG=ENG } research_bonus={ air_equipment=0.10 } traits={ CAS_manufacturer } }
+		#supermarine={ allowed={ original_TAG=ENG } research_bonus={ air_equipment=0.10 } traits={ light_aircraft_manufacturer } }
+		sopwith_aviation_co = {
+			allowed = {
+				original_TAG = ENG
 			}
-	country={
+			research_bonus = {
+				air_equipment = 0.10
+			}
+			traits = { light_aircraft_manufacturer }
+			picture = generic_air_manufacturer_3
+		}
+		short_brothers = {
+			allowed = {
+				original_TAG = ENG
+			}
+			research_bonus = {
+				air_equipment = 0.10
+			}
+			traits = { naval_aircraft_manufacturer }
+			picture = generic_air_manufacturer_1
+		}
+		handley_page_ltd = {
+			allowed = {
+				original_TAG = ENG
+			}
+			research_bonus = {
+				air_equipment = 0.10
+			}
+			traits = { medium_aircraft_manufacturer }
+			picture = generic_air_manufacturer_2
+		}
+	}
+	materiel_manufacturer = {
+
+		rsaf_enfield = {
+			allowed = {
+				original_TAG = ENG
+			}
+			research_bonus = {
+				infantry_weapons = 0.10
+			}
+			traits = { infantry_equipment_manufacturer }
+		}
+		leyland_motors = {
+			allowed = {
+				original_TAG = ENG
+			}
+			research_bonus = {
+				motorized_equipment = 0.10
+			}
+			traits = { motorized_equipment_manufacturer }
+			picture = generic_motorized_equipment_manufacturer_3
+		}
+		royal_arsenal = {
+			allowed = {
+				original_TAG = ENG
+			}
+			research_bonus = {
+				artillery = 0.10
+			}
+			traits = { artillery_manufacturer }
+		}
+		vauxhall = {
+			allowed = {
+				original_TAG = ENG
+			}
+			research_bonus = {
+				motorized_equipment = 0.10
+			}
+			traits = { motorized_equipment_manufacturer }
+		}
+	}
+	industrial_concern = {
+
+		armstrong_whitworth = {
+			picture = generic_motorized_equipment_manufacturer_3
+			#picture=generic_tank_manufacturer_3
+			allowed = {
+				original_TAG = ENG
+			}
+			research_bonus = {
+				industry = 0.10
+			}
+			traits = { industrial_concern }
+		}
+		marconi = {
+			picture = generic_radio_concern
+			allowed = {
+				original_TAG = ENG
+			}
+			research_bonus = {
+				electronics = 0.25
+			}
+			traits = { electronics_developer }
+		}
+		british_westinghouse = {
+			#picture=generic_motorized_equipment_manufacturer_3
+			picture = generic_tank_manufacturer_2
+			allowed = {
+				original_TAG = ENG
+			}
+			research_bonus = {
+				industry = 0.05
+			}
+			traits = { railway_company }
+		}
+		aioc = {
+			allowed = {
+				original_TAG = ENG
+			}
+			research_bonus = {
+				industry = 0.05
+			}
+			traits = { refinery_concern }
+		}
+		#british_south_africa_company={
+		#	picture={generic_tank_manufacturer_1}
+		#	allowed={original_TAG=ENG}
+		#	traits = { mining_concern }
+		#}
+	}
+	tank_concern = {
+
+		fosters_of_lincoln = {
+			allowed = {
+				original_TAG = ENG
+			}
+			research_bonus = {
+				armor = 0.10
+			}
+			traits = { heavy_tank_manufacturer }
+			picture = generic_tank_manufacturer_2
+		}
+		rolls_royce = {
+			allowed = {
+				original_TAG = ENG
+			}
+			research_bonus = {
+				armor = 0.10
+			}
+			traits = { infantry_tank_manufacturer }
+			picture = generic_tank_manufacturer_3
+		}
+	}
+	country = {
 
 		ENG_mark_i_order = {
 			picture = generic_tank_manufacturer_1
-			allowed = { original_tag = ENG }
+			allowed = {
+				original_tag = ENG
+			}
 			removal_cost = -1
 			equipment_bonus = {
-				heavy_tank_chassis = { build_cost_ic = -0.075 instant = yes }
+				heavy_tank_chassis = {
+					build_cost_ic = -0.075
+					instant = yes
+				}
 				#heavy_tank_equipment = { build_cost_ic = -0.075 instant = yes }
 			}
 		}
 		ENG_heavy_tank_series = {
 			picture = generic_tank_manufacturer_1
-			allowed = { original_tag = ENG }
+			allowed = {
+				original_tag = ENG
+			}
 			removal_cost = -1
 			equipment_bonus = {
-				heavy_tank_chassis = { build_cost_ic = -0.1 instant = yes }
+				heavy_tank_chassis = {
+					build_cost_ic = -0.1
+					instant = yes
+				}
 				#heavy_tank_equipment = { build_cost_ic = -0.1 instant = yes }
 			}
 		}
 
-		stiff_upper_lip={
-			allowed={ always=no }
-			removal_cost=-1
-			allowed_civil_war={ always=yes }
-			modifier={ 
-				drift_defence_factor=0.5
-				surrender_limit = 1.0 
+		stiff_upper_lip = {
+			allowed = {
+				always = no
+			}
+			removal_cost = -1
+			allowed_civil_war = {
+				always = yes
+			}
+			modifier = {
+				drift_defence_factor = 0.5
+				surrender_limit = 1.0
 				army_core_attack_factor = 0.3
 				army_core_defence_factor = 0.3
 			}
@@ -110,7 +251,7 @@ ideas={
 			}
 		}
 
-		ENG_grand_fleet2 = {								#gotta add some interesting buff
+		ENG_grand_fleet2 = { #gotta add some interesting buff
 			ledger = army
 			picture = GRE_british_naval_mission
 			allowed = {
@@ -128,7 +269,7 @@ ideas={
 			}
 		}
 
-		ENG_grand_fleet3 = {							#and then add here buff for destroyers to kill off german subs
+		ENG_grand_fleet3 = { #and then add here buff for destroyers to kill off german subs
 			ledger = army
 			picture = GRE_british_naval_mission
 			allowed = {
@@ -149,7 +290,6 @@ ideas={
 			}
 		}
 
-
 		ENG_bef = {
 			ledger = army
 			picture = ENG_bef-91854
@@ -157,10 +297,10 @@ ideas={
 				original_TAG = ENG
 			}
 			modifier = {
-					land_reinforce_rate = 0.01
-					#army_attack_factor = -0.05
-					breakthrough_factor = -0.10
-					supply_consumption_factor = -0.05
+				land_reinforce_rate = 0.01
+				#army_attack_factor = -0.05
+				breakthrough_factor = -0.10
+				supply_consumption_factor = -0.05
 			}
 		}
 
@@ -171,13 +311,13 @@ ideas={
 				original_TAG = ENG
 			}
 			modifier = {
-					land_reinforce_rate = 0.01
-					army_attack_factor = 0.05
-					#breakthrough_factor = -0.10
-					supply_consumption_factor = -0.05
+				land_reinforce_rate = 0.01
+				army_attack_factor = 0.05
+				#breakthrough_factor = -0.10
+				supply_consumption_factor = -0.05
 			}
 		}
-		
+
 		ENG_bef_foulkes = {
 			ledger = army
 			picture = ENG_bef-91854
@@ -185,14 +325,14 @@ ideas={
 				original_TAG = ENG
 			}
 			modifier = {
-					land_reinforce_rate = 0.01
-					army_attack_factor = 0.05
-					army_artillery_attack_factor = 0.05
-					army_artillery_defence_factor = 0.05
-					supply_consumption_factor = -0.05
+				land_reinforce_rate = 0.01
+				army_attack_factor = 0.05
+				army_artillery_attack_factor = 0.05
+				army_artillery_defence_factor = 0.05
+				supply_consumption_factor = -0.05
 			}
 		}
-		
+
 		ENG_bef_fuller = {
 			ledger = army
 			picture = ENG_bef-91854
@@ -200,18 +340,18 @@ ideas={
 				original_TAG = ENG
 			}
 			modifier = {
-					land_reinforce_rate = 0.01
-					army_attack_factor = 0.05
-					#air_superiority_bonus_in_combat = 0.05
-					army_armor_speed_factor=0.05
-					#army_armor_attack_factor=0.05
-					#army_armor_defence_factor=0.05
-					motorized_attack_factor=0.05
-					motorized_defence_factor=0.05
-					supply_consumption_factor = -0.05
+				land_reinforce_rate = 0.01
+				army_attack_factor = 0.05
+				#air_superiority_bonus_in_combat = 0.05
+				army_armor_speed_factor = 0.05
+				#army_armor_attack_factor=0.05
+				#army_armor_defence_factor=0.05
+				motorized_attack_factor = 0.05
+				motorized_defence_factor = 0.05
+				supply_consumption_factor = -0.05
 			}
 		}
-		
+
 		ENTENTE_poor_military_genius_1 = {
 			picture = chi_wargaming_division
 			removal_cost = -1
@@ -270,7 +410,7 @@ ideas={
 				}
 			}
 		}
-		
+
 		ENG_raf = {
 			picture = ARG_raf_cooperation
 			removal_cost = -1
@@ -293,7 +433,7 @@ ideas={
 				}
 			}
 		}
-		
+
 		ENG_trenchard_doctrine = {
 			picture = generic_air_bonus
 			removal_cost = -1
@@ -302,7 +442,7 @@ ideas={
 				air_mission_efficiency = 0.10
 			}
 		}
-		
+
 		ENG_home_defence_network = {
 			picture = generic_air_bonus
 			removal_cost = -1
@@ -403,7 +543,6 @@ ideas={
 				production_cost_industrial_complex_factor = -0.15
 			}
 		}
-        
 
 		ENG_britain_needs_you_at_once = {
 			picture = eng_imperial_conscription
@@ -449,32 +588,37 @@ ideas={
 				war_support_weekly = 0.001
 			}
 		}
-		
-		ENG_convoys_bonus={
-			removal_cost=-1
-			picture=generic_navy_bonus
-			equipment_bonus={
+
+		ENG_convoys_bonus = {
+			removal_cost = -1
+			picture = generic_navy_bonus
+			equipment_bonus = {
 				convoy = {
-					build_cost_ic = -0.40 instant = yes
+					build_cost_ic = -0.40
+					instant = yes
 				}
 			}
 		}
-		
-		ENG_aircraft_mass_production={
-			removal_cost=-1
-			picture=generic_air_bonus
-			equipment_bonus={
+
+		ENG_aircraft_mass_production = {
+			removal_cost = -1
+			picture = generic_air_bonus
+			equipment_bonus = {
 				small_plane_airframe = {
-					build_cost_ic = -0.02 instant = yes
+					build_cost_ic = -0.02
+					instant = yes
 				}
 				small_plane_naval_bomber_airframe = {
-					build_cost_ic = -0.02 instant = yes
+					build_cost_ic = -0.02
+					instant = yes
 				}
 				medium_plane_airframe = {
-					build_cost_ic = -0.02 instant = yes
+					build_cost_ic = -0.02
+					instant = yes
 				}
 				large_plane_airframe = {
-					build_cost_ic = -0.02 instant = yes
+					build_cost_ic = -0.02
+					instant = yes
 				}
 			}
 		}
@@ -482,57 +626,65 @@ ideas={
 		ENG_gallipoli_campaign = {
 			picture = ENG_gallipoli_campaign-91344
 			allowed = {
-				original_TAG=ENG
+				original_TAG = ENG
 			}
-			modifier={
+			modifier = {
 				naval_invasion_penalty = -0.10
 			}
 			targeted_modifier = {
 				TAG = TUR
 				attack_bonus_against = 0.15
-				breakthrough_bonus_against=0.15
+				breakthrough_bonus_against = 0.15
 			}
 			targeted_modifier = {
 				TAG = LBA
 				attack_bonus_against = 0.15
-				breakthrough_bonus_against=0.15
+				breakthrough_bonus_against = 0.15
 			}
 		}
-		
+
 		ENG_australian_wheat_imports = {
-			allowed = { always = no }
-			allowed_civil_war = { always = yes }
-			
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+
 			modifier = {
-				consumer_goods_expected_value=-0.03
+				consumer_goods_expected_value = -0.03
 			}
 
 			picture = generic_agrarian_reform
 			removal_cost = -1
 		}
-		
+
 		ENG_infrastructure_development_idea = {
-			allowed = { always = no }
-			allowed_civil_war = { always = yes }
-			
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+
 			modifier = {
-				production_speed_infrastructure_factor=0.25
+				production_speed_infrastructure_factor = 0.25
 			}
 
 			picture = ARG_invest_in_railways
 			removal_cost = -1
 		}
-		
+
 		ENG_rebuilding_navy = {
-			removal_cost=-1
-			picture=ENG_naval_arms_race
-			modifier={
-				production_factory_max_efficiency_factor=-0.10
-				industrial_capacity_dockyard=1.0
-				production_cost_dockyard_factor=-0.40
+			removal_cost = -1
+			picture = ENG_naval_arms_race
+			modifier = {
+				production_factory_max_efficiency_factor = -0.10
+				industrial_capacity_dockyard = 1.0
+				production_cost_dockyard_factor = -0.40
 			}
 		}
-		
+
 		ENG_british_blockade_1 = {
 			picture = FRA_factory_strikes
 			modifier = {
@@ -551,7 +703,7 @@ ideas={
 				local_resources_factor = -0.05
 			}
 		}
-		
+
 		ENG_imperial_conference_defense_dominion = {
 
 			allowed = {
@@ -561,7 +713,7 @@ ideas={
 			allowed_civil_war = {
 				always = yes
 			}
-			
+
 			modifier = {
 				industrial_capacity_factory = 0.1
 				industrial_capacity_dockyard = 0.1
@@ -572,11 +724,6 @@ ideas={
 			removal_cost = -1
 		}
 
-
-
-
-
-
 		ENG_imperial_conference_economy_dominion = {
 
 			allowed = {
@@ -586,7 +733,7 @@ ideas={
 			allowed_civil_war = {
 				always = yes
 			}
-			
+
 			modifier = {
 				production_speed_industrial_complex_factor = 0.1
 				production_speed_arms_factory_factor = 0.1
@@ -597,12 +744,5 @@ ideas={
 
 			removal_cost = -1
 		}
-
-
-
-
-
-
-
 	}
 }

@@ -233,3 +233,12 @@ USA_mils_from_russia_modifier = {
 
 	custom_modifier_tooltip = USA_mils_from_russia_modifier_tt
 }
+
+GER_schlieffen_offensive_modifier = {
+	enable = { always = yes }
+
+	icon = GFX_idea_German_staff_ww1
+
+	army_attack_factor = 0.30
+	breakthrough_factor = 0.30
+}

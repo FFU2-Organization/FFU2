@@ -28,14 +28,14 @@ ideas = {
 			level = 6
 
 			available = {
-				OR={
+				OR = {
 					has_war_support > 0.05
 					surrender_progress > 0.05
 				}
 			}
 
 			ai_will_do = {
-   				factor = 0
+				factor = 0
 			}
 
 			modifier = {
@@ -54,7 +54,7 @@ ideas = {
 			level = 5
 
 			available = {
-				OR={
+				OR = {
 					has_war_support > 0.10
 					surrender_progress > 0.05
 				}
@@ -65,7 +65,7 @@ ideas = {
 			}
 
 			ai_will_do = {
-   				factor = 0
+				factor = 0
 			}
 
 			cancel_if_invalid = no
@@ -74,13 +74,13 @@ ideas = {
 		extensive_conscription = {
 
 			available = {
-				OR={
+				OR = {
 					has_war_support > 0.20
 					surrender_progress > 0.05
 				}
 			}
 			ai_will_do = {
-   				factor = 0
+				factor = 0
 			}
 
 			cost = 150
@@ -98,16 +98,15 @@ ideas = {
 
 		service_by_requirement = {
 
-
 			available = {
-				OR={
+				OR = {
 					has_war_support > 0.30
 					surrender_progress > 0.05
 				}
 			}
 
 			ai_will_do = {
-   				factor = 0
+				factor = 0
 			}
 
 			cost = 150
@@ -127,15 +126,14 @@ ideas = {
 
 		all_adults_serve = {
 
-
 			available = {
-				OR={
+				OR = {
 					has_war_support > 0.40
 					surrender_progress > 0.05
 				}
 			}
 			ai_will_do = {
-   				factor = 0
+				factor = 0
 			}
 
 			cost = 150
@@ -155,16 +153,15 @@ ideas = {
 
 		scraping_the_barrel = {
 
-
 			available = {
-				OR={
+				OR = {
 					has_war_support > 0.50
 					surrender_progress > 0.05
 				}
 			}
 
 			ai_will_do = {
-   				factor = 0
+				factor = 0
 			}
 
 			cost = 150

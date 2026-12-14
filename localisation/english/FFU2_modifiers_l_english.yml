@@ -158,6 +158,8 @@
 
  SOV_east_prussia_offensive_modifier:0 "East Prussia Maneuvering"
 
+ GER_schlieffen_offensive_modifier:0 "Schlieffen Plan"
+
  SOV_RUS_bop_lost_cores_modifier:0 "Lost Cores (Balance of Power)"
  SOV_RUS_bop_lost_cores_modifier_tt:0 "Balance of Power: [GetSovBopPositionStatus]\nCaptured German cores: [GetSovBopGerCoresStatus]\nCaptured Austro-Hungarian cores: [GetSovBopAusCoresStatus]\nCaptured Turkish cores: [GetSovBopTurCoresStatus]\nLost cores (western / Russian): §Y[?SOV.SOV_bop_lost_polish_cores_count|0]§! / §Y[?SOV.SOV_bop_lost_russian_cores_count|0]§!"
  SOV_bop_cores_captured_tt:0 "§GCaptured (+0.20% weekly)§!"

@@ -1419,15 +1419,7 @@ focus_tree = {
             factor = 1
         }
         completion_reward = {
-            mio:FRA_infantry_tank_organization = {
-			    add_mio_funds = 5500
-		    }
-            mio:FRA_mobile_tank_organization = {
-			    add_mio_funds = 5500
-		    }
-            mio:FRA_heavy_tank_organization = {
-			    add_mio_funds = 5500
-		    }
+            add_ideas = renault_fra
         }
     }
     

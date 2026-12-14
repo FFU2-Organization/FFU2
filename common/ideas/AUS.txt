@@ -1,26 +1,86 @@
-ideas={
+ideas = {
 
-	naval_manufacturer={
-			designer = yes
-			stabilimento_tecnico_triestino={ allowed={ original_TAG=AUS } research_bonus={ naval_equipment=0.10 } traits={ coastal_defence_naval_manufacturer } picture=generic_naval_manufacturer_2 }
-			ganz_and_co={ allowed={ original_TAG=AUS } research_bonus={ naval_equipment=0.10 } traits={ raiding_fleet_naval_manufacturer } picture=generic_naval_manufacturer_3 }
+	naval_manufacturer = {
+		designer = yes
+		stabilimento_tecnico_triestino = {
+			allowed = {
+				original_TAG = AUS
 			}
-	aircraft_manufacturer={
-			designer = yes
-			osterreichische_aviatik={ allowed={ original_TAG=AUS } research_bonus={ air_equipment=0.10 } traits={ light_aircraft_manufacturer } picture=generic_air_manufacturer_2 }
-			#kuk_militar_aeronautischen_anstalt={ allowed={ original_TAG=AUS } research_bonus={ air_equipment=0.10 } traits={ CAS_manufacturer } picture=generic_air_manufacturer_3 }
-			kuk_fliegerarsenal_fischamend={ allowed={ original_TAG=AUS } research_bonus={ air_equipment=0.10 } traits={ medium_aircraft_manufacturer } picture=generic_air_manufacturer_1 }
+			research_bonus = {
+				naval_equipment = 0.10
 			}
-	materiel_manufacturer={
-			designer = yes
-			osterreichische_waffenfabriksgesellschaft={ allowed={ original_TAG=AUS } research_bonus={ infantry_weapons=0.10 } traits={ infantry_equipment_manufacturer } picture=generic_infantry_equipment_manufacturer_3 }
-			kuk_munitionsfabrik_wollersdorf={ allowed={ original_TAG=AUS } research_bonus={ artillery=0.10 } traits={ artillery_manufacturer } picture=generic_artillery_manufacturer_1 }
+			traits = { coastal_defence_naval_manufacturer }
+			picture = generic_naval_manufacturer_2
+		}
+		ganz_and_co = {
+			allowed = {
+				original_TAG = AUS
 			}
-	tank_manufacturer={
-			designer = yes
-			steyr_daimler_puch={ allowed={ original_TAG=AUS } research_bonus={ armor=0.10 } traits={ tank_manufacturer } }
+			research_bonus = {
+				naval_equipment = 0.10
 			}
-	industrial_concern={
+			traits = { raiding_fleet_naval_manufacturer }
+			picture = generic_naval_manufacturer_3
+		}
+	}
+	aircraft_concern = {
+		osterreichische_aviatik = {
+			allowed = {
+				original_TAG = AUS
+			}
+			research_bonus = {
+				air_equipment = 0.10
+			}
+			traits = { light_aircraft_manufacturer }
+			picture = generic_air_manufacturer_2
+		}
+		#kuk_militar_aeronautischen_anstalt={ allowed={ original_TAG=AUS } research_bonus={ air_equipment=0.10 } traits={ CAS_manufacturer } picture=generic_air_manufacturer_3 }
+		kuk_fliegerarsenal_fischamend = {
+			allowed = {
+				original_TAG = AUS
+			}
+			research_bonus = {
+				air_equipment = 0.10
+			}
+			traits = { medium_aircraft_manufacturer }
+			picture = generic_air_manufacturer_1
+		}
+	}
+	materiel_manufacturer = {
+		designer = yes
+		osterreichische_waffenfabriksgesellschaft = {
+			allowed = {
+				original_TAG = AUS
+			}
+			research_bonus = {
+				infantry_weapons = 0.10
+			}
+			traits = { infantry_equipment_manufacturer }
+			picture = generic_infantry_equipment_manufacturer_3
+		}
+		kuk_munitionsfabrik_wollersdorf = {
+			allowed = {
+				original_TAG = AUS
+			}
+			research_bonus = {
+				artillery = 0.10
+			}
+			traits = { artillery_manufacturer }
+			picture = generic_artillery_manufacturer_1
+		}
+	}
+	tank_concern = {
+		steyr_daimler_puch = {
+			allowed = {
+				original_TAG = AUS
+			}
+			research_bonus = {
+				armor = 0.10
+			}
+			traits = { infantry_tank_manufacturer }
+		}
+	}
+	industrial_concern = {
 		#Manfred Weiss
 		#csepel_works = {
 		#	allowed = { original_TAG = AUS }
@@ -29,36 +89,52 @@ ideas={
 		#}
 		#Mavag
 		HUN_mavag = {
-			allowed = { original_TAG = AUS }
-			research_bonus = { industry = 0.05 }
+			allowed = {
+				original_TAG = AUS
+			}
+			research_bonus = {
+				industry = 0.05
+			}
 			traits = { railway_company }
 			#picture = generic_industrial_concern_3
 		}
 		#Skoda
 		CZE_skoda_works_2 = {
-			allowed = { original_TAG = AUS }
-			research_bonus = { industry = 0.10 }
+			allowed = {
+				original_TAG = AUS
+			}
+			research_bonus = {
+				industry = 0.10
+			}
 			traits = { industrial_concern }
 		}
 		#Galician-Carpathian Petroleum
-		maryampole= {
-			allowed = { original_TAG = AUS }
-			research_bonus = { industry = 0.05 }
+		maryampole = {
+			allowed = {
+				original_TAG = AUS
+			}
+			research_bonus = {
+				industry = 0.05
+			}
 			traits = { refinery_concern }
 			#picture=generic_refining_concern_1
 			picture = generic_tank_manufacturer_3
 		}
 		#Tungsram
 		tungsram = {
-			allowed = { original_TAG = AUS }
-			research_bonus = { electronics = 0.10 }
+			allowed = {
+				original_TAG = AUS
+			}
+			research_bonus = {
+				electronics = 0.10
+			}
 			traits = { electronics_concern }
 			#picture = generic_tank_manufacturer_2
 			picture = generic_energy_concern
 		}
 	}
 
-	country={
+	country = {
 
 		AUS_booming = {
 			picture = AUS_aFHUqXGY-50788
@@ -71,7 +147,7 @@ ideas={
 			picture = AUS_ruthenian_opposition-50789
 			modifier = {
 				conscription_factor = -0.10
-                stability_factor = -0.05
+				stability_factor = -0.05
 			}
 		}
 
@@ -79,15 +155,15 @@ ideas={
 			picture = AUS_czech_autonomy_demands-50791
 			modifier = {
 				stability_factor = -0.05
-                conscription_factor = -0.12
+				conscription_factor = -0.12
 			}
 		}
 
 		AUS_ruthenian_support = {
 			picture = AUS_ruthenian_support-50792
 			modifier = {
-				conscription_factor= -0.10
-                winter_attrition_factor = -0.20
+				conscription_factor = -0.10
+				winter_attrition_factor = -0.20
 			}
 		}
 
@@ -95,8 +171,8 @@ ideas={
 			picture = AUS_czech_integrated-50793
 			modifier = {
 				production_factory_efficiency_gain_factor = 0.05
-                production_factory_start_efficiency_factor = 0.05
-                conscription_factor = -0.12
+				production_factory_start_efficiency_factor = 0.05
+				conscription_factor = -0.12
 			}
 		}
 
@@ -111,7 +187,7 @@ ideas={
 			picture = AUS_romanian_support-50795
 			modifier = {
 				conscription_factor = -0.10
-                production_speed_arms_factory_factor = 0.05
+				production_speed_arms_factory_factor = 0.05
 			}
 		}
 
@@ -119,11 +195,11 @@ ideas={
 			picture = AUS_serbian_aspirations-50796
 			modifier = {
 				stability_factor = -0.10
-                war_support_factor = -0.10
+				war_support_factor = -0.10
 				conscription_factor = -0.11
 			}
 		}
-		
+
 		AUS_polish_nationalism = {
 			picture = POL_looming_peasants_strike
 			#picture = POL_the_peasants_strike
@@ -131,7 +207,7 @@ ideas={
 				production_factory_max_efficiency_factor = -0.03
 			}
 		}
-		
+
 		AUS_polish_legions_raised = {
 			#picture = idea_generic_war_preparation
 			picture = air_war_plans_division_focus
@@ -158,8 +234,8 @@ ideas={
 		AUS_trialism = {
 			picture = AUS_trialism-51416
 			modifier = {
-				conscription = 0.02				
-				army_core_attack_factor = 0.04				
+				conscription = 0.02
+				army_core_attack_factor = 0.04
 				army_core_defence_factor = 0.04
 			}
 		}
@@ -167,7 +243,7 @@ ideas={
 		AUS_hungarian_political_dominance = {
 			picture = hun_hungarian_monarchy_habsburg
 			modifier = {
-				production_speed_industrial_complex_factor = 0.05             
+				production_speed_industrial_complex_factor = 0.05
 				production_speed_infrastructure_factor = 0.05
 			}
 		}
@@ -180,7 +256,7 @@ ideas={
 				max_dig_in = -5
 			}
 		}
-		
+
 		AUS_command_reshuffle = {
 			picture = AUS_austrian_military_staff-51417
 			modifier = {
@@ -190,7 +266,7 @@ ideas={
 				add_ideas = AUS_imperial_and_royal_staff
 			}
 		}
-		
+
 		AUS_imperial_and_royal_staff = {
 			picture = AUS_austrian_military_staff-51417
 			modifier = {
@@ -200,7 +276,7 @@ ideas={
 				army_org_regain = 0.03
 			}
 		}
-		
+
 		AUH_ww1_Multinational_State = {
 
 			allowed = {
@@ -214,9 +290,11 @@ ideas={
 
 			removal_cost = -1
 
-			modifier={ stability_factor=-0.10 surrender_limit=-0.15 }
+			modifier = {
+				stability_factor = -0.10
+				surrender_limit = -0.15
+			}
 		}
-
 
 		AUH_ww1_House_Habsburg_Lorraine = {
 
@@ -231,16 +309,10 @@ ideas={
 
 			removal_cost = -1
 
-			modifier={ 
+			modifier = {
 				political_power_gain = 0.1
 			}
 		}
-
-
-
-
-
-
 
 		AUH_ww1_je_creuse = {
 
@@ -268,7 +340,7 @@ ideas={
 				always = no #event or decision
 			}
 			picture = SPR_anti_fascist_crusade
-			
+
 			# FFU 1.19.3 (2026-10-17) : Kriegsfall R - general -10% malus removed, bonus vs Russia/Romania 15% -> 10%
 			targeted_modifier = {
 				TAG = SOV
@@ -280,9 +352,8 @@ ideas={
 				attack_bonus_against = 0.10
 				defense_bonus_against = 0.10
 			}
-
 		}
-		
+
 		AUS_off2 = {
 			allowed = {
 				original_tag = AUS

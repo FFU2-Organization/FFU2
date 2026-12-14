@@ -622,18 +622,13 @@ technologies = {
 	}
 
 	engine_tech_4 = {
-		
 		research_cost = 1
 		start_year = 1918
-		folder = {
-			name = nsb_armour_folder
-			position = { x = 5 y = 11 }
+
+		allow = {
+			always = no
 		}
-		on_research_complete = {
-			custom_effect_tooltip = engine_tech_4_tt
-		}
-		show_effect_as_desc = yes
-	
+
 		categories = {
 			armor
 		}
