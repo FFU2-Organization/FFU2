@@ -99,15 +99,11 @@ POL_light_aircraft_organization = {
   name = "Light Aircraft Organization"
 	include = generic_light_aircraft_organization
 	icon = GFX_idea_generic_air_manufacturer_1
-	allowed = { 
-		tag = POL
+	allowed = {
+		always = no
 	}
-	available = {
-		if = {
-			limit = {
-				has_dlc = "Death or Dishonor"
-			}
-		}
+	visible = {
+		always = no
 	}
 }
 
@@ -115,15 +111,11 @@ POL_medium_aircraft_organization = {
   name = "Medium Aircraft Organization"
 	include = generic_medium_aircraft_organization
 	icon = GFX_idea_generic_air_manufacturer_2
-	allowed = { 
-		tag = POL
+	allowed = {
+		always = no
 	}
-	available = {
-		if = {
-			limit = {
-				has_dlc = "Death or Dishonor"
-			}
-		}
+	visible = {
+		always = no
 	}
 }
 
@@ -131,15 +123,11 @@ POL_heavy_aircraft_organization = {
   name = "Heavy Aircraft Organization"
 	include = generic_heavy_aircraft_organization
 	icon = GFX_idea_generic_air_manufacturer_3
-	allowed = { 
-		tag = POL
+	allowed = {
+		always = no
 	}
-	available = {
-		if = {
-			limit = {
-				has_dlc = "Death or Dishonor"
-			}
-		}
+	visible = {
+		always = no
 	}
 }
 

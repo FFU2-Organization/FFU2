@@ -99,15 +99,11 @@ GER_light_aircraft_organization = {
   name = "Light aircraft organization"
 	include = generic_light_aircraft_organization
 	icon = GFX_idea_generic_air_manufacturer_1
-	allowed = { 
-		tag = GER
+	allowed = {
+		always = no
 	}
-	available = {
-		if = {
-			limit = {
-				has_dlc = "Death or Dishonor"
-			}
-		}
+	visible = {
+		always = no
 	}
 }
 
@@ -115,15 +111,11 @@ GER_medium_aircraft_organization = {
   name = "Medium aircraft organization"
 	include = generic_medium_aircraft_organization
 	icon = GFX_idea_generic_air_manufacturer_2
-	allowed = { 
-		tag = GER
+	allowed = {
+		always = no
 	}
-	available = {
-		if = {
-			limit = {
-				has_dlc = "Death or Dishonor"
-			}
-		}
+	visible = {
+		always = no
 	}
 }
 
@@ -131,15 +123,11 @@ GER_heavy_aircraft_organization = {
   name = "Heavy aircraft organization"
 	include = generic_heavy_aircraft_organization
 	icon = GFX_idea_generic_air_manufacturer_3
-	allowed = { 
-		tag = GER
+	allowed = {
+		always = no
 	}
-	available = {
-		if = {
-			limit = {
-				has_dlc = "Death or Dishonor"
-			}
-		}
+	visible = {
+		always = no
 	}
 }
 
