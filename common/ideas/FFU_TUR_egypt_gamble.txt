@@ -228,5 +228,15 @@ ideas = {
 				production_speed_buildings_factor = 0.10
 			}
 		}
+
+		TUR_long_war_xp = {
+			allowed = { original_tag = TUR }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = por_colonial_army
+			modifier = {
+				experience_gain_army = 1
+			}
+		}
 	}
 }
