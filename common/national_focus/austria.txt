@@ -1315,6 +1315,7 @@ focus_tree = {
 		ai_will_do = { factor = 1 }
 		completion_reward = {
 			add_ideas = AUS_conrad_doctrine
+			army_experience = 100
 		}
 	}
 
@@ -1330,6 +1331,7 @@ focus_tree = {
 		ai_will_do = { factor = 1 }
 		completion_reward = {
 			add_ideas = AUS_reformed_general_staff
+			army_experience = 100
 		}
 	}
 
