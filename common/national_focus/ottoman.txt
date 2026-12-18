@@ -1760,6 +1760,10 @@ focus = {
 			#custom_effect_tooltip = TUR_long_war_preparations_tt
 			army_experience = 100
 		
+			add_timed_idea = {
+				idea = TUR_long_war_xp
+				days = 350
+			}
 		}
 	}
 

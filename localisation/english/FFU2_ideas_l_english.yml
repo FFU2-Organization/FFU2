@@ -583,6 +583,9 @@
 
  TUR_volunteers:0 "Covert Support to Germany"
 
+ TUR_long_war_xp:0 "Long War Experience"
+ TUR_long_war_xp_desc:0 "The Ottoman Empire has been at war for a long time, and the army has gained valuable experience in combat. This experience has improved the army's effectiveness and efficiency on the battlefield."
+
 #################################################################
 #
 #   ##  ###  ###  ###  ###  ##  #  #    ### ###  ###   ##   ##
