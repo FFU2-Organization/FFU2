@@ -438,6 +438,21 @@ country_event = {
 			48 = {
 				add_dynamic_modifier = { modifier = GER_schlieffen_offensive_modifier days = 50 scope = GER }
 			}
+			52 = {
+				add_dynamic_modifier = { modifier = GER_schlieffen_offensive_modifier days = 50 scope = GER }
+			}
+			381 = {
+				add_dynamic_modifier = { modifier = GER_schlieffen_offensive_modifier days = 50 scope = GER }
+			}
+			1 = {
+				add_dynamic_modifier = { modifier = GER_schlieffen_offensive_modifier days = 50 scope = GER }
+			}
+			55 = {
+				add_dynamic_modifier = { modifier = GER_schlieffen_offensive_modifier days = 50 scope = GER }
+			}
+			60 = {
+				add_dynamic_modifier = { modifier = GER_schlieffen_offensive_modifier days = 50 scope = GER }
+			}
 			set_variable = {
 				Global.super_event=7
 				
@@ -498,6 +513,21 @@ country_event = {
 				add_dynamic_modifier = { modifier = GER_schlieffen_offensive_modifier days = 70 scope = GER }
 			}
 			48 = {
+				add_dynamic_modifier = { modifier = GER_schlieffen_offensive_modifier days = 70 scope = GER }
+			}
+			52 = {
+				add_dynamic_modifier = { modifier = GER_schlieffen_offensive_modifier days = 70 scope = GER }
+			}
+			381 = {
+				add_dynamic_modifier = { modifier = GER_schlieffen_offensive_modifier days = 70 scope = GER }
+			}
+			1 = {
+				add_dynamic_modifier = { modifier = GER_schlieffen_offensive_modifier days = 70 scope = GER }
+			}
+			55 = {
+				add_dynamic_modifier = { modifier = GER_schlieffen_offensive_modifier days = 70 scope = GER }
+			}
+			60 = {
 				add_dynamic_modifier = { modifier = GER_schlieffen_offensive_modifier days = 70 scope = GER }
 			}
 			set_variable = {
