@@ -1,10 +1,49 @@
 faq_decisions = {
 
+	decision_allow_FAQ = {
+
+		icon = GFX_decision_generic_decision
+
+		allowed = {
+			
+		}
+
+		available = { is_ai = no }
+
+		visible = {
+			NOT = { has_country_flag = FAQ_decisions_allowed_flag }
+		}
+
+		complete_effect = {
+			set_country_flag = FAQ_decisions_allowed_flag
+		}
+	}
+
+	close_FAQ = {
+
+		icon = GFX_decision_generic_decision
+
+		allowed = {
+			
+		}
+
+		available = {is_ai = no
+		}
+
+		visible = {
+			has_country_flag = FAQ_decisions_allowed_flag
+		}
+
+		complete_effect = {
+			clr_country_flag = FAQ_decisions_allowed_flag
+		}
+	}
+
 	faq_generic6 = {	#FFU Basics
 		icon = GFX_decision_generic_decision
 		allowed = { is_playable_country = yes }
 		available = {}
-		visible = { always = yes }
+		visible = { has_country_flag = FAQ_decisions_allowed_flag }
 		fire_only_once = no
 		modifier = {}
 		complete_effect = {
@@ -16,7 +55,7 @@ faq_decisions = {
 		icon = GFX_decision_generic_decision
 		allowed = { is_playable_country = yes }
 		available = {}
-		visible = { always = yes }
+		visible = { has_country_flag = FAQ_decisions_allowed_flag }
 		fire_only_once = no
 		modifier = {}
 		complete_effect = {
@@ -28,7 +67,7 @@ faq_decisions = {
 		icon = GFX_decision_generic_decision
 		allowed = { is_playable_country = yes }
 		available = { }
-		visible = { always=yes }
+		visible = { has_country_flag = FAQ_decisions_allowed_flag }
 		fire_only_once=no
 		modifier = {}
 		complete_effect = {
@@ -40,7 +79,7 @@ faq_decisions = {
 		icon = GFX_decision_generic_decision
 		allowed = { is_playable_country = yes }
 		available = {}
-		visible = { always = yes }
+		visible = { has_country_flag = FAQ_decisions_allowed_flag }
 		fire_only_once = no
 		modifier = {}
 		complete_effect = {
@@ -52,7 +91,7 @@ faq_decisions = {
 		icon = GFX_decision_generic_decision
 		allowed = { is_playable_country = yes }
 		available = {}
-		visible = { always = yes }
+		visible = { has_country_flag = FAQ_decisions_allowed_flag }
 		fire_only_once = no
 		modifier = {}
 		complete_effect = {
@@ -64,7 +103,7 @@ faq_decisions = {
 		icon = GFX_decision_generic_decision
 		allowed = { is_playable_country = yes }
 		available = {}
-		visible = { always = yes }
+		visible = { has_country_flag = FAQ_decisions_allowed_flag }
 		fire_only_once = no
 		modifier = {}
 		complete_effect = {
@@ -76,7 +115,7 @@ faq_decisions = {
 		icon = GFX_decision_generic_decision
 		allowed = { is_playable_country = yes }
 		available = {}
-		visible = {	always = yes }
+		visible = {	has_country_flag = FAQ_decisions_allowed_flag }
 		fire_only_once = no
 		modifier = {}
 		complete_effect = {
@@ -88,7 +127,7 @@ faq_decisions = {
 		icon = GFX_decision_generic_decision
 		allowed = { is_playable_country = yes }
 		available = { }
-		visible = { always=yes }
+		visible = { has_country_flag = FAQ_decisions_allowed_flag }
 		fire_only_once=no
 		modifier = {}
 		complete_effect = {
@@ -100,7 +139,7 @@ faq_decisions = {
 		icon = GFX_decision_generic_decision
 		allowed = { is_playable_country = yes }
 		available = { }
-		visible = { always=yes }
+		visible = { has_country_flag = FAQ_decisions_allowed_flag }
 		fire_only_once = no
 		modifier = { }
 		complete_effect = {
@@ -112,7 +151,7 @@ faq_decisions = {
 		icon = GFX_decision_generic_decision
 		allowed = { is_playable_country = yes }
 		available = { }
-		visible = { always=yes }
+		visible = { has_country_flag = FAQ_decisions_allowed_flag }
 		fire_only_once=no
 		modifier = {}
 		complete_effect = {
@@ -124,7 +163,7 @@ faq_decisions = {
 		icon = GFX_decision_generic_decision
 		allowed = { is_playable_country = yes }
 		available = { }
-		visible = { always=yes }
+		visible = { has_country_flag = FAQ_decisions_allowed_flag }
 		fire_only_once=no
 		modifier = {}
 		complete_effect = {
@@ -136,7 +175,7 @@ faq_decisions = {
 		icon = GFX_decision_generic_decision
 		allowed = { is_playable_country = yes }
 		available = { }
-		visible = { always=yes }
+		visible = { has_country_flag = FAQ_decisions_allowed_flag }
 		fire_only_once=no
 		modifier = {}
 		complete_effect = {

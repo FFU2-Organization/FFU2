@@ -177,6 +177,10 @@
 
  template_heavy_artillery:0 "Heavy Artillery Division"
 
+ template_heavy_tank:0 "Heavy Tank Division"
+
+ template_light_tank:0 "Light Tank Divison"
+
  template_infantry_11_3:0 "Infantry Division 12/3"
 
  template_infantry_11_4:0 "Infantry Division 11/4"

@@ -315,7 +315,7 @@ sub_units = {
 		special_forces = yes
 
 		ai_priority = 50
-		priority = 3000
+		priority = 602
 		active = no
 
 		type = {

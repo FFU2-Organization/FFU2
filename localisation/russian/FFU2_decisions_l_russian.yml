@@ -177,6 +177,10 @@
 
  template_heavy_artillery:0 "Дивизия тяжёлой артиллерии"
 
+ template_heavy_tank:0 "Дивизия тяжёлых танков"
+ 
+ template_light_tank:0 "Дивизия лёгких танков"
+
  template_infantry_11_3:0 "Пехотная дивизия 12/3"
 
  template_infantry_11_4:0 "Пехотная дивизия 11/4"
