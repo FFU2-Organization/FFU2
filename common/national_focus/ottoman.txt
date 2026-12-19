@@ -1108,6 +1108,8 @@ technology = standard_artillery }
 			}
 		}
 		completion_reward = {
+			add_research_slot = 1
+			
 			remove_ideas= TUR_outdated_army_2
 		}
 	}
