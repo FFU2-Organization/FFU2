@@ -3,17 +3,8 @@ guiTypes = {
 	containerWindowType = {
 		name = "ffu2_legacy_land_doc_btn_window"
 		position = { x = 0 y = 0 }
-		size = { width = 120 height = 120 }
+		size = { width = 0 height = 0 }
 		clipping = no
-
-		buttonType = {
-			name = "ffu2_legacy_land_doc_btn"
-			quadTextureSprite = "GFX_doctrines_officer_corps_button_land"
-			position = { x = 28 y = 45 }
-			clicksound = click_default
-			pdx_tooltip = "FFU2_OC_BTN_LAND_TT"
-			pdx_tooltip_delayed = "FFU2_OC_BTN_LAND_TT_DELAYED"
-		}
 
 		iconType = {
 			name = "ffu2_legacy_land_doc_btn_icon"
@@ -47,134 +38,13 @@ guiTypes = {
 
 	containerWindowType = {
 		name = "ffu2_legacy_doctrines_main_window"
-		position = { x = 0 y = 78 }
+		position = { x = 0 y = 0 }
 		size = { width = 100%% height = 100%% }
 		clipping = yes
-		click_to_front = yes
 
 		background = {
 			name = "Background"
 			quadTextureSprite = "GFX_tiled_plain_bg2"
-		}
-
-		buttonType = {
-			name = "ffu2_doc_hk_q"
-			position = { x = -10 y = -10 }
-			quadTextureSprite = "GFX_tiled_window_transparent"
-			size = { x = 1 y = 1 }
-			shortcut = "q"
-		}
-		buttonType = {
-			name = "ffu2_doc_hk_w"
-			position = { x = -10 y = -10 }
-			quadTextureSprite = "GFX_tiled_window_transparent"
-			size = { x = 1 y = 1 }
-			shortcut = "w"
-		}
-		buttonType = {
-			name = "ffu2_doc_hk_e"
-			position = { x = -10 y = -10 }
-			quadTextureSprite = "GFX_tiled_window_transparent"
-			size = { x = 1 y = 1 }
-			shortcut = "e"
-		}
-		buttonType = {
-			name = "ffu2_doc_hk_r"
-			position = { x = -10 y = -10 }
-			quadTextureSprite = "GFX_tiled_window_transparent"
-			size = { x = 1 y = 1 }
-			shortcut = "r"
-		}
-		buttonType = {
-			name = "ffu2_doc_hk_t"
-			position = { x = -10 y = -10 }
-			quadTextureSprite = "GFX_tiled_window_transparent"
-			size = { x = 1 y = 1 }
-			shortcut = "t"
-		}
-		buttonType = {
-			name = "ffu2_doc_hk_y"
-			position = { x = -10 y = -10 }
-			quadTextureSprite = "GFX_tiled_window_transparent"
-			size = { x = 1 y = 1 }
-			shortcut = "y"
-		}
-		buttonType = {
-			name = "ffu2_doc_hk_u"
-			position = { x = -10 y = -10 }
-			quadTextureSprite = "GFX_tiled_window_transparent"
-			size = { x = 1 y = 1 }
-			shortcut = "u"
-		}
-		buttonType = {
-			name = "ffu2_doc_hk_i"
-			position = { x = -10 y = -10 }
-			quadTextureSprite = "GFX_tiled_window_transparent"
-			size = { x = 1 y = 1 }
-			shortcut = "i"
-		}
-		buttonType = {
-			name = "ffu2_doc_hk_o"
-			position = { x = -10 y = -10 }
-			quadTextureSprite = "GFX_tiled_window_transparent"
-			size = { x = 1 y = 1 }
-			shortcut = "o"
-		}
-		buttonType = {
-			name = "ffu2_doc_hk_p"
-			position = { x = -10 y = -10 }
-			quadTextureSprite = "GFX_tiled_window_transparent"
-			size = { x = 1 y = 1 }
-			shortcut = "p"
-		}
-		buttonType = {
-			name = "ffu2_doc_hk_l"
-			position = { x = -10 y = -10 }
-			quadTextureSprite = "GFX_tiled_window_transparent"
-			size = { x = 1 y = 1 }
-			shortcut = "l"
-		}
-		buttonType = {
-			name = "ffu2_doc_hk_shift_q"
-			position = { x = -10 y = -10 }
-			quadTextureSprite = "GFX_tiled_window_transparent"
-			size = { x = 1 y = 1 }
-			shortcut = "shift+q"
-		}
-		buttonType = {
-			name = "ffu2_doc_hk_shift_w"
-			position = { x = -10 y = -10 }
-			quadTextureSprite = "GFX_tiled_window_transparent"
-			size = { x = 1 y = 1 }
-			shortcut = "shift+w"
-		}
-		buttonType = {
-			name = "ffu2_doc_hk_shift_e"
-			position = { x = -10 y = -10 }
-			quadTextureSprite = "GFX_tiled_window_transparent"
-			size = { x = 1 y = 1 }
-			shortcut = "shift+e"
-		}
-		buttonType = {
-			name = "ffu2_doc_hk_ctrl_q"
-			position = { x = -10 y = -10 }
-			quadTextureSprite = "GFX_tiled_window_transparent"
-			size = { x = 1 y = 1 }
-			shortcut = "ctrl+q"
-		}
-		buttonType = {
-			name = "ffu2_doc_hk_alt_q"
-			position = { x = -10 y = -10 }
-			quadTextureSprite = "GFX_tiled_window_transparent"
-			size = { x = 1 y = 1 }
-			shortcut = "alt+q"
-		}
-		buttonType = {
-			name = "ffu2_doc_hk_alt_w"
-			position = { x = -10 y = -10 }
-			quadTextureSprite = "GFX_tiled_window_transparent"
-			size = { x = 1 y = 1 }
-			shortcut = "alt+w"
 		}
 
 		containerWindowType = {
@@ -220,21 +90,11 @@ guiTypes = {
 			format = right
 			alwaystransparent = yes
 		}
-		buttonType = {
-			name = "ffu2_doc_main_close_btn"
-			position = { x = -50 y = 11 }
-			quadTextureSprite = "GFX_closebutton"
-			buttonFont = "Main_14_black"
-			shortcut = "ESCAPE"
-			Orientation = "UPPER_RIGHT"
-			clicksound = click_close
-			pdx_tooltip = "CLOSE"
-		}
 	}
 
 	containerWindowType = {
 		name = "ffu2_legacy_doc_land_window"
-		position = { x = 0 y = 47 }
+		position = { x = 0 y = 0 }
 		size = { width = 100%% height = 100%% }
 		margin = { top = 13 left = 13 bottom = 24 right = 25 }
 		drag_scroll = { left middle }
@@ -6601,9 +6461,9 @@ guiTypes = {
 
 	containerWindowType = {
 		name = "ffu2_legacy_doc_preview_window"
-		position = { x = 0 y = -20 }
+		position = { x = 0 y = 0 }
 		size = { width = 550 height = 550 }
-		Orientation = CENTER
+		Orientation = UPPER_LEFT
 		origo = center
 		moveable = yes
 		click_to_front = yes
@@ -6629,7 +6489,6 @@ guiTypes = {
 			quadTextureSprite = "GFX_closebutton"
 			buttonFont = "vic_18"
 			position = { x = -43 y = 10 }
-			shortcut = "ESCAPE"
 			Orientation = "UPPER_RIGHT"
 			pdx_tooltip = "CLOSE"
 			clicksound = click_close

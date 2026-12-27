@@ -5,155 +5,27 @@ scripted_gui = {
 		parent_window_name = "ffu2_legacy_land_doc_anchor"
 		ai_enabled = { always = no }
 		visible = { is_ai = no }
-
-		effects = {
-			ffu2_legacy_land_doc_btn_click = {
-				set_country_flag = ffu2_old_doc_open
-				clr_country_flag = ffu2_doc_preview_open
-				clr_country_flag = ffu2_selected_doc_done
-				clr_country_flag = ffu2_old_doc_tab_land
-				clr_country_flag = ffu2_old_doc_tab_naval
-				clr_country_flag = ffu2_old_doc_tab_air
-				clr_country_flag = ffu2_old_doc_tab_sf
-				set_country_flag = ffu2_old_doc_tab_land
-				ffu2_recalc_legacy_doctrine_costs = yes
-				add_to_variable = { ffu2_old_doc_ui_rev = 1 }
-			}
-		}
 	}
 	ffu2_legacy_doctrines_main_gui = {
 		context_type = player_context
 		window_name = "ffu2_legacy_doctrines_main_window"
+		parent_window_name = "ffu2_legacy_doctrines_anchor"
 		ai_enabled = { always = no }
 		visible = {
 			is_ai = no
-			has_country_flag = ffu2_old_doc_open
 		}
 
 		triggers = {
-			tab_land_active_visible = { has_country_flag = ffu2_old_doc_tab_land }
+			tab_land_active_visible = { always = yes }
 			ffu2_doc_bonus_banner_land_visible = {
-				has_country_flag = ffu2_old_doc_tab_land
 				check_variable = { ffu2_doc_bonus_land_uses > 0 }
 			}
 		}
 
 		effects = {
-			ffu2_doc_main_close_btn_click = {
-				clr_country_flag = ffu2_old_doc_open
-				clr_country_flag = ffu2_doc_preview_open
-				clr_country_flag = ffu2_selected_doc_done
-				add_to_variable = { ffu2_old_doc_ui_rev = 1 }
-			}
-			ffu2_doc_hk_q_click = {
-				clr_country_flag = ffu2_old_doc_open
-				clr_country_flag = ffu2_doc_preview_open
-				clr_country_flag = ffu2_selected_doc_done
-				add_to_variable = { ffu2_old_doc_ui_rev = 1 }
-			}
-			ffu2_doc_hk_w_click = {
-				clr_country_flag = ffu2_old_doc_open
-				clr_country_flag = ffu2_doc_preview_open
-				clr_country_flag = ffu2_selected_doc_done
-				add_to_variable = { ffu2_old_doc_ui_rev = 1 }
-			}
-			ffu2_doc_hk_e_click = {
-				clr_country_flag = ffu2_old_doc_open
-				clr_country_flag = ffu2_doc_preview_open
-				clr_country_flag = ffu2_selected_doc_done
-				add_to_variable = { ffu2_old_doc_ui_rev = 1 }
-			}
-			ffu2_doc_hk_r_click = {
-				clr_country_flag = ffu2_old_doc_open
-				clr_country_flag = ffu2_doc_preview_open
-				clr_country_flag = ffu2_selected_doc_done
-				add_to_variable = { ffu2_old_doc_ui_rev = 1 }
-			}
-			ffu2_doc_hk_t_click = {
-				clr_country_flag = ffu2_old_doc_open
-				clr_country_flag = ffu2_doc_preview_open
-				clr_country_flag = ffu2_selected_doc_done
-				add_to_variable = { ffu2_old_doc_ui_rev = 1 }
-			}
-			ffu2_doc_hk_y_click = {
-				clr_country_flag = ffu2_old_doc_open
-				clr_country_flag = ffu2_doc_preview_open
-				clr_country_flag = ffu2_selected_doc_done
-				add_to_variable = { ffu2_old_doc_ui_rev = 1 }
-			}
-			ffu2_doc_hk_u_click = {
-				clr_country_flag = ffu2_old_doc_open
-				clr_country_flag = ffu2_doc_preview_open
-				clr_country_flag = ffu2_selected_doc_done
-				add_to_variable = { ffu2_old_doc_ui_rev = 1 }
-			}
-			ffu2_doc_hk_i_click = {
-				clr_country_flag = ffu2_old_doc_open
-				clr_country_flag = ffu2_doc_preview_open
-				clr_country_flag = ffu2_selected_doc_done
-				add_to_variable = { ffu2_old_doc_ui_rev = 1 }
-			}
-			ffu2_doc_hk_o_click = {
-				clr_country_flag = ffu2_old_doc_open
-				clr_country_flag = ffu2_doc_preview_open
-				clr_country_flag = ffu2_selected_doc_done
-				add_to_variable = { ffu2_old_doc_ui_rev = 1 }
-			}
-			ffu2_doc_hk_p_click = {
-				clr_country_flag = ffu2_old_doc_open
-				clr_country_flag = ffu2_doc_preview_open
-				clr_country_flag = ffu2_selected_doc_done
-				add_to_variable = { ffu2_old_doc_ui_rev = 1 }
-			}
-			ffu2_doc_hk_l_click = {
-				clr_country_flag = ffu2_old_doc_open
-				clr_country_flag = ffu2_doc_preview_open
-				clr_country_flag = ffu2_selected_doc_done
-				add_to_variable = { ffu2_old_doc_ui_rev = 1 }
-			}
-			ffu2_doc_hk_shift_q_click = {
-				clr_country_flag = ffu2_old_doc_open
-				clr_country_flag = ffu2_doc_preview_open
-				clr_country_flag = ffu2_selected_doc_done
-				add_to_variable = { ffu2_old_doc_ui_rev = 1 }
-			}
-			ffu2_doc_hk_shift_w_click = {
-				clr_country_flag = ffu2_old_doc_open
-				clr_country_flag = ffu2_doc_preview_open
-				clr_country_flag = ffu2_selected_doc_done
-				add_to_variable = { ffu2_old_doc_ui_rev = 1 }
-			}
-			ffu2_doc_hk_shift_e_click = {
-				clr_country_flag = ffu2_old_doc_open
-				clr_country_flag = ffu2_doc_preview_open
-				clr_country_flag = ffu2_selected_doc_done
-				add_to_variable = { ffu2_old_doc_ui_rev = 1 }
-			}
-			ffu2_doc_hk_ctrl_q_click = {
-				clr_country_flag = ffu2_old_doc_open
-				clr_country_flag = ffu2_doc_preview_open
-				clr_country_flag = ffu2_selected_doc_done
-				add_to_variable = { ffu2_old_doc_ui_rev = 1 }
-			}
-			ffu2_doc_hk_alt_q_click = {
-				clr_country_flag = ffu2_old_doc_open
-				clr_country_flag = ffu2_doc_preview_open
-				clr_country_flag = ffu2_selected_doc_done
-				add_to_variable = { ffu2_old_doc_ui_rev = 1 }
-			}
-			ffu2_doc_hk_alt_w_click = {
-				clr_country_flag = ffu2_old_doc_open
-				clr_country_flag = ffu2_doc_preview_open
-				clr_country_flag = ffu2_selected_doc_done
-				add_to_variable = { ffu2_old_doc_ui_rev = 1 }
-			}
 			tab_land_btn_click = {
 				clr_country_flag = ffu2_doc_preview_open
 				clr_country_flag = ffu2_selected_doc_done
-				set_country_flag = ffu2_old_doc_tab_land
-				clr_country_flag = ffu2_old_doc_tab_naval
-				clr_country_flag = ffu2_old_doc_tab_air
-				clr_country_flag = ffu2_old_doc_tab_sf
 				ffu2_recalc_legacy_doctrine_costs = yes
 				add_to_variable = { ffu2_old_doc_ui_rev = 1 }
 			}
@@ -162,12 +34,10 @@ scripted_gui = {
 	ffu2_legacy_doc_land_gui = {
 		context_type = player_context
 		window_name = "ffu2_legacy_doc_land_window"
-		parent_window_name = "ffu2_legacy_doctrines_main_window"
+		parent_window_name = "ffu2_legacy_doc_land_anchor"
 		ai_enabled = { always = no }
 		visible = {
 			is_ai = no
-			has_country_flag = ffu2_old_doc_open
-			has_country_flag = ffu2_old_doc_tab_land
 		}
 
 		triggers = {
@@ -335,6 +205,7 @@ scripted_gui = {
 		effects = {
 			doc_ww1_infantry_btn_click = {
 				set_variable = { ffu2_selected_doc_id = 1 }
+				ffu2_recalc_legacy_doctrine_costs = yes
 				set_country_flag = ffu2_doc_preview_open
 				if = { limit = { has_tech = ww1_infantry } set_country_flag = ffu2_selected_doc_done }
 				else = { clr_country_flag = ffu2_selected_doc_done }
@@ -342,6 +213,7 @@ scripted_gui = {
 			}
 			doc_infantry_charge_btn_click = {
 				set_variable = { ffu2_selected_doc_id = 2 }
+				ffu2_recalc_legacy_doctrine_costs = yes
 				set_country_flag = ffu2_doc_preview_open
 				if = { limit = { has_tech = infantry_charge } set_country_flag = ffu2_selected_doc_done }
 				else = { clr_country_flag = ffu2_selected_doc_done }
@@ -349,6 +221,7 @@ scripted_gui = {
 			}
 			doc_small_unit_raids_btn_click = {
 				set_variable = { ffu2_selected_doc_id = 3 }
+				ffu2_recalc_legacy_doctrine_costs = yes
 				set_country_flag = ffu2_doc_preview_open
 				if = { limit = { has_tech = small_unit_raids } set_country_flag = ffu2_selected_doc_done }
 				else = { clr_country_flag = ffu2_selected_doc_done }
@@ -356,6 +229,7 @@ scripted_gui = {
 			}
 			doc_dispersed_infantry_attacks_btn_click = {
 				set_variable = { ffu2_selected_doc_id = 4 }
+				ffu2_recalc_legacy_doctrine_costs = yes
 				set_country_flag = ffu2_doc_preview_open
 				if = { limit = { has_tech = dispersed_infantry_attacks } set_country_flag = ffu2_selected_doc_done }
 				else = { clr_country_flag = ffu2_selected_doc_done }
@@ -363,6 +237,7 @@ scripted_gui = {
 			}
 			doc_infiltration_attacks_btn_click = {
 				set_variable = { ffu2_selected_doc_id = 5 }
+				ffu2_recalc_legacy_doctrine_costs = yes
 				set_country_flag = ffu2_doc_preview_open
 				if = { limit = { has_tech = infiltration_attacks } set_country_flag = ffu2_selected_doc_done }
 				else = { clr_country_flag = ffu2_selected_doc_done }
@@ -370,6 +245,7 @@ scripted_gui = {
 			}
 			doc_night_patrols_btn_click = {
 				set_variable = { ffu2_selected_doc_id = 6 }
+				ffu2_recalc_legacy_doctrine_costs = yes
 				set_country_flag = ffu2_doc_preview_open
 				if = { limit = { has_tech = night_patrols } set_country_flag = ffu2_selected_doc_done }
 				else = { clr_country_flag = ffu2_selected_doc_done }
@@ -377,6 +253,7 @@ scripted_gui = {
 			}
 			doc_stormtroopers_land_btn_click = {
 				set_variable = { ffu2_selected_doc_id = 7 }
+				ffu2_recalc_legacy_doctrine_costs = yes
 				set_country_flag = ffu2_doc_preview_open
 				if = { limit = { has_tech = stormtroopers_land } set_country_flag = ffu2_selected_doc_done }
 				else = { clr_country_flag = ffu2_selected_doc_done }
@@ -384,6 +261,7 @@ scripted_gui = {
 			}
 			doc_complex_trench_systems_btn_click = {
 				set_variable = { ffu2_selected_doc_id = 8 }
+				ffu2_recalc_legacy_doctrine_costs = yes
 				set_country_flag = ffu2_doc_preview_open
 				if = { limit = { has_tech = complex_trench_systems } set_country_flag = ffu2_selected_doc_done }
 				else = { clr_country_flag = ffu2_selected_doc_done }
@@ -391,6 +269,7 @@ scripted_gui = {
 			}
 			doc_offensive_trenches_btn_click = {
 				set_variable = { ffu2_selected_doc_id = 9 }
+				ffu2_recalc_legacy_doctrine_costs = yes
 				set_country_flag = ffu2_doc_preview_open
 				if = { limit = { has_tech = offensive_trenches } set_country_flag = ffu2_selected_doc_done }
 				else = { clr_country_flag = ffu2_selected_doc_done }
@@ -398,6 +277,7 @@ scripted_gui = {
 			}
 			doc_defensive_trenches_btn_click = {
 				set_variable = { ffu2_selected_doc_id = 10 }
+				ffu2_recalc_legacy_doctrine_costs = yes
 				set_country_flag = ffu2_doc_preview_open
 				if = { limit = { has_tech = defensive_trenches } set_country_flag = ffu2_selected_doc_done }
 				else = { clr_country_flag = ffu2_selected_doc_done }
@@ -405,6 +285,7 @@ scripted_gui = {
 			}
 			doc_WW1_air_power_btn_click = {
 				set_variable = { ffu2_selected_doc_id = 11 }
+				ffu2_recalc_legacy_doctrine_costs = yes
 				set_country_flag = ffu2_doc_preview_open
 				if = { limit = { has_tech = WW1_air_power } set_country_flag = ffu2_selected_doc_done }
 				else = { clr_country_flag = ffu2_selected_doc_done }
@@ -412,6 +293,7 @@ scripted_gui = {
 			}
 			doc_reserve_trenches_btn_click = {
 				set_variable = { ffu2_selected_doc_id = 12 }
+				ffu2_recalc_legacy_doctrine_costs = yes
 				set_country_flag = ffu2_doc_preview_open
 				if = { limit = { has_tech = reserve_trenches } set_country_flag = ffu2_selected_doc_done }
 				else = { clr_country_flag = ffu2_selected_doc_done }
@@ -419,6 +301,7 @@ scripted_gui = {
 			}
 			doc_communication_trenches_btn_click = {
 				set_variable = { ffu2_selected_doc_id = 13 }
+				ffu2_recalc_legacy_doctrine_costs = yes
 				set_country_flag = ffu2_doc_preview_open
 				if = { limit = { has_tech = communication_trenches } set_country_flag = ffu2_selected_doc_done }
 				else = { clr_country_flag = ffu2_selected_doc_done }
@@ -426,6 +309,7 @@ scripted_gui = {
 			}
 			doc_WW1_air_ground_btn_click = {
 				set_variable = { ffu2_selected_doc_id = 14 }
+				ffu2_recalc_legacy_doctrine_costs = yes
 				set_country_flag = ffu2_doc_preview_open
 				if = { limit = { has_tech = WW1_air_ground } set_country_flag = ffu2_selected_doc_done }
 				else = { clr_country_flag = ffu2_selected_doc_done }
@@ -433,6 +317,7 @@ scripted_gui = {
 			}
 			doc_logistics_trenches_btn_click = {
 				set_variable = { ffu2_selected_doc_id = 15 }
+				ffu2_recalc_legacy_doctrine_costs = yes
 				set_country_flag = ffu2_doc_preview_open
 				if = { limit = { has_tech = logistics_trenches } set_country_flag = ffu2_selected_doc_done }
 				else = { clr_country_flag = ffu2_selected_doc_done }
@@ -440,6 +325,7 @@ scripted_gui = {
 			}
 			doc_barbed_wire_btn_click = {
 				set_variable = { ffu2_selected_doc_id = 16 }
+				ffu2_recalc_legacy_doctrine_costs = yes
 				set_country_flag = ffu2_doc_preview_open
 				if = { limit = { has_tech = barbed_wire } set_country_flag = ffu2_selected_doc_done }
 				else = { clr_country_flag = ffu2_selected_doc_done }
@@ -447,6 +333,7 @@ scripted_gui = {
 			}
 			doc_pillboxes_btn_click = {
 				set_variable = { ffu2_selected_doc_id = 17 }
+				ffu2_recalc_legacy_doctrine_costs = yes
 				set_country_flag = ffu2_doc_preview_open
 				if = { limit = { has_tech = pillboxes } set_country_flag = ffu2_selected_doc_done }
 				else = { clr_country_flag = ffu2_selected_doc_done }
@@ -454,6 +341,7 @@ scripted_gui = {
 			}
 			doc_sniper_pits_btn_click = {
 				set_variable = { ffu2_selected_doc_id = 18 }
+				ffu2_recalc_legacy_doctrine_costs = yes
 				set_country_flag = ffu2_doc_preview_open
 				if = { limit = { has_tech = sniper_pits } set_country_flag = ffu2_selected_doc_done }
 				else = { clr_country_flag = ffu2_selected_doc_done }
@@ -461,6 +349,7 @@ scripted_gui = {
 			}
 			doc_nomans_land_saps_btn_click = {
 				set_variable = { ffu2_selected_doc_id = 19 }
+				ffu2_recalc_legacy_doctrine_costs = yes
 				set_country_flag = ffu2_doc_preview_open
 				if = { limit = { has_tech = nomans_land_saps } set_country_flag = ffu2_selected_doc_done }
 				else = { clr_country_flag = ffu2_selected_doc_done }
@@ -468,6 +357,7 @@ scripted_gui = {
 			}
 			doc_tunnel_mines_btn_click = {
 				set_variable = { ffu2_selected_doc_id = 20 }
+				ffu2_recalc_legacy_doctrine_costs = yes
 				set_country_flag = ffu2_doc_preview_open
 				if = { limit = { has_tech = tunnel_mines } set_country_flag = ffu2_selected_doc_done }
 				else = { clr_country_flag = ffu2_selected_doc_done }
@@ -475,6 +365,7 @@ scripted_gui = {
 			}
 			doc_fortress_trenches_btn_click = {
 				set_variable = { ffu2_selected_doc_id = 21 }
+				ffu2_recalc_legacy_doctrine_costs = yes
 				set_country_flag = ffu2_doc_preview_open
 				if = { limit = { has_tech = fortress_trenches } set_country_flag = ffu2_selected_doc_done }
 				else = { clr_country_flag = ffu2_selected_doc_done }
@@ -482,6 +373,7 @@ scripted_gui = {
 			}
 			doc_basic_MG_defences_btn_click = {
 				set_variable = { ffu2_selected_doc_id = 22 }
+				ffu2_recalc_legacy_doctrine_costs = yes
 				set_country_flag = ffu2_doc_preview_open
 				if = { limit = { has_tech = basic_MG_defences } set_country_flag = ffu2_selected_doc_done }
 				else = { clr_country_flag = ffu2_selected_doc_done }
@@ -489,6 +381,7 @@ scripted_gui = {
 			}
 			doc_multiple_MG_nests_btn_click = {
 				set_variable = { ffu2_selected_doc_id = 23 }
+				ffu2_recalc_legacy_doctrine_costs = yes
 				set_country_flag = ffu2_doc_preview_open
 				if = { limit = { has_tech = multiple_MG_nests } set_country_flag = ffu2_selected_doc_done }
 				else = { clr_country_flag = ffu2_selected_doc_done }
@@ -496,6 +389,7 @@ scripted_gui = {
 			}
 			doc_enfilade_MG_fire_fields_btn_click = {
 				set_variable = { ffu2_selected_doc_id = 24 }
+				ffu2_recalc_legacy_doctrine_costs = yes
 				set_country_flag = ffu2_doc_preview_open
 				if = { limit = { has_tech = enfilade_MG_fire_fields } set_country_flag = ffu2_selected_doc_done }
 				else = { clr_country_flag = ffu2_selected_doc_done }
@@ -503,6 +397,7 @@ scripted_gui = {
 			}
 			doc_infantry_MG_coordination_btn_click = {
 				set_variable = { ffu2_selected_doc_id = 25 }
+				ffu2_recalc_legacy_doctrine_costs = yes
 				set_country_flag = ffu2_doc_preview_open
 				if = { limit = { has_tech = infantry_MG_coordination } set_country_flag = ffu2_selected_doc_done }
 				else = { clr_country_flag = ffu2_selected_doc_done }
@@ -510,6 +405,7 @@ scripted_gui = {
 			}
 			doc_MG_support_infantry_doctrine_btn_click = {
 				set_variable = { ffu2_selected_doc_id = 26 }
+				ffu2_recalc_legacy_doctrine_costs = yes
 				set_country_flag = ffu2_doc_preview_open
 				if = { limit = { has_tech = MG_support_infantry_doctrine } set_country_flag = ffu2_selected_doc_done }
 				else = { clr_country_flag = ffu2_selected_doc_done }
@@ -517,6 +413,7 @@ scripted_gui = {
 			}
 			doc_Infantry_support_MG_doctrine_btn_click = {
 				set_variable = { ffu2_selected_doc_id = 27 }
+				ffu2_recalc_legacy_doctrine_costs = yes
 				set_country_flag = ffu2_doc_preview_open
 				if = { limit = { has_tech = Infantry_support_MG_doctrine } set_country_flag = ffu2_selected_doc_done }
 				else = { clr_country_flag = ffu2_selected_doc_done }
@@ -524,6 +421,7 @@ scripted_gui = {
 			}
 			doc_ww1_artillery_btn_click = {
 				set_variable = { ffu2_selected_doc_id = 28 }
+				ffu2_recalc_legacy_doctrine_costs = yes
 				set_country_flag = ffu2_doc_preview_open
 				if = { limit = { has_tech = ww1_artillery } set_country_flag = ffu2_selected_doc_done }
 				else = { clr_country_flag = ffu2_selected_doc_done }
@@ -531,6 +429,7 @@ scripted_gui = {
 			}
 			doc_artillery_concentration_btn_click = {
 				set_variable = { ffu2_selected_doc_id = 29 }
+				ffu2_recalc_legacy_doctrine_costs = yes
 				set_country_flag = ffu2_doc_preview_open
 				if = { limit = { has_tech = artillery_concentration } set_country_flag = ffu2_selected_doc_done }
 				else = { clr_country_flag = ffu2_selected_doc_done }
@@ -538,6 +437,7 @@ scripted_gui = {
 			}
 			doc_ww1_airdoctrine_btn_click = {
 				set_variable = { ffu2_selected_doc_id = 30 }
+				ffu2_recalc_legacy_doctrine_costs = yes
 				set_country_flag = ffu2_doc_preview_open
 				if = { limit = { has_tech = ww1_airdoctrine } set_country_flag = ffu2_selected_doc_done }
 				else = { clr_country_flag = ffu2_selected_doc_done }
@@ -545,6 +445,7 @@ scripted_gui = {
 			}
 			doc_offensive_prep_fire_btn_click = {
 				set_variable = { ffu2_selected_doc_id = 31 }
+				ffu2_recalc_legacy_doctrine_costs = yes
 				set_country_flag = ffu2_doc_preview_open
 				if = { limit = { has_tech = offensive_prep_fire } set_country_flag = ffu2_selected_doc_done }
 				else = { clr_country_flag = ffu2_selected_doc_done }
@@ -552,6 +453,7 @@ scripted_gui = {
 			}
 			doc_continuous_fire_btn_click = {
 				set_variable = { ffu2_selected_doc_id = 32 }
+				ffu2_recalc_legacy_doctrine_costs = yes
 				set_country_flag = ffu2_doc_preview_open
 				if = { limit = { has_tech = continuous_fire } set_country_flag = ffu2_selected_doc_done }
 				else = { clr_country_flag = ffu2_selected_doc_done }
@@ -559,6 +461,7 @@ scripted_gui = {
 			}
 			doc_harassment_fire_btn_click = {
 				set_variable = { ffu2_selected_doc_id = 33 }
+				ffu2_recalc_legacy_doctrine_costs = yes
 				set_country_flag = ffu2_doc_preview_open
 				if = { limit = { has_tech = harassment_fire } set_country_flag = ffu2_selected_doc_done }
 				else = { clr_country_flag = ffu2_selected_doc_done }
@@ -566,6 +469,7 @@ scripted_gui = {
 			}
 			doc_rear_area_bombardment_btn_click = {
 				set_variable = { ffu2_selected_doc_id = 34 }
+				ffu2_recalc_legacy_doctrine_costs = yes
 				set_country_flag = ffu2_doc_preview_open
 				if = { limit = { has_tech = rear_area_bombardment } set_country_flag = ffu2_selected_doc_done }
 				else = { clr_country_flag = ffu2_selected_doc_done }
@@ -573,6 +477,7 @@ scripted_gui = {
 			}
 			doc_dummy_barrage_btn_click = {
 				set_variable = { ffu2_selected_doc_id = 35 }
+				ffu2_recalc_legacy_doctrine_costs = yes
 				set_country_flag = ffu2_doc_preview_open
 				if = { limit = { has_tech = dummy_barrage } set_country_flag = ffu2_selected_doc_done }
 				else = { clr_country_flag = ffu2_selected_doc_done }
@@ -580,6 +485,7 @@ scripted_gui = {
 			}
 			doc_standing_barrage_btn_click = {
 				set_variable = { ffu2_selected_doc_id = 36 }
+				ffu2_recalc_legacy_doctrine_costs = yes
 				set_country_flag = ffu2_doc_preview_open
 				if = { limit = { has_tech = standing_barrage } set_country_flag = ffu2_selected_doc_done }
 				else = { clr_country_flag = ffu2_selected_doc_done }
@@ -587,6 +493,7 @@ scripted_gui = {
 			}
 			doc_box_barrage_btn_click = {
 				set_variable = { ffu2_selected_doc_id = 37 }
+				ffu2_recalc_legacy_doctrine_costs = yes
 				set_country_flag = ffu2_doc_preview_open
 				if = { limit = { has_tech = box_barrage } set_country_flag = ffu2_selected_doc_done }
 				else = { clr_country_flag = ffu2_selected_doc_done }
@@ -594,6 +501,7 @@ scripted_gui = {
 			}
 			doc_block_barrage_btn_click = {
 				set_variable = { ffu2_selected_doc_id = 38 }
+				ffu2_recalc_legacy_doctrine_costs = yes
 				set_country_flag = ffu2_doc_preview_open
 				if = { limit = { has_tech = block_barrage } set_country_flag = ffu2_selected_doc_done }
 				else = { clr_country_flag = ffu2_selected_doc_done }
@@ -601,6 +509,7 @@ scripted_gui = {
 			}
 			doc_creeping_barrage_btn_click = {
 				set_variable = { ffu2_selected_doc_id = 39 }
+				ffu2_recalc_legacy_doctrine_costs = yes
 				set_country_flag = ffu2_doc_preview_open
 				if = { limit = { has_tech = creeping_barrage } set_country_flag = ffu2_selected_doc_done }
 				else = { clr_country_flag = ffu2_selected_doc_done }
@@ -608,6 +517,7 @@ scripted_gui = {
 			}
 			doc_rolling_barrage_btn_click = {
 				set_variable = { ffu2_selected_doc_id = 40 }
+				ffu2_recalc_legacy_doctrine_costs = yes
 				set_country_flag = ffu2_doc_preview_open
 				if = { limit = { has_tech = rolling_barrage } set_country_flag = ffu2_selected_doc_done }
 				else = { clr_country_flag = ffu2_selected_doc_done }
@@ -615,6 +525,7 @@ scripted_gui = {
 			}
 			doc_artillery_observers_btn_click = {
 				set_variable = { ffu2_selected_doc_id = 41 }
+				ffu2_recalc_legacy_doctrine_costs = yes
 				set_country_flag = ffu2_doc_preview_open
 				if = { limit = { has_tech = artillery_observers } set_country_flag = ffu2_selected_doc_done }
 				else = { clr_country_flag = ffu2_selected_doc_done }
@@ -622,6 +533,7 @@ scripted_gui = {
 			}
 			doc_balloon_observers_btn_click = {
 				set_variable = { ffu2_selected_doc_id = 42 }
+				ffu2_recalc_legacy_doctrine_costs = yes
 				set_country_flag = ffu2_doc_preview_open
 				if = { limit = { has_tech = balloon_observers } set_country_flag = ffu2_selected_doc_done }
 				else = { clr_country_flag = ffu2_selected_doc_done }
@@ -629,6 +541,7 @@ scripted_gui = {
 			}
 			doc_aircraft_observers_btn_click = {
 				set_variable = { ffu2_selected_doc_id = 43 }
+				ffu2_recalc_legacy_doctrine_costs = yes
 				set_country_flag = ffu2_doc_preview_open
 				if = { limit = { has_tech = aircraft_observers } set_country_flag = ffu2_selected_doc_done }
 				else = { clr_country_flag = ffu2_selected_doc_done }
@@ -636,6 +549,7 @@ scripted_gui = {
 			}
 			doc_WW1_air_control_btn_click = {
 				set_variable = { ffu2_selected_doc_id = 44 }
+				ffu2_recalc_legacy_doctrine_costs = yes
 				set_country_flag = ffu2_doc_preview_open
 				if = { limit = { has_tech = WW1_air_control } set_country_flag = ffu2_selected_doc_done }
 				else = { clr_country_flag = ffu2_selected_doc_done }
@@ -643,6 +557,7 @@ scripted_gui = {
 			}
 			doc_foot_runners_btn_click = {
 				set_variable = { ffu2_selected_doc_id = 45 }
+				ffu2_recalc_legacy_doctrine_costs = yes
 				set_country_flag = ffu2_doc_preview_open
 				if = { limit = { has_tech = foot_runners } set_country_flag = ffu2_selected_doc_done }
 				else = { clr_country_flag = ffu2_selected_doc_done }
@@ -650,6 +565,7 @@ scripted_gui = {
 			}
 			doc_carrier_pidgeons_btn_click = {
 				set_variable = { ffu2_selected_doc_id = 46 }
+				ffu2_recalc_legacy_doctrine_costs = yes
 				set_country_flag = ffu2_doc_preview_open
 				if = { limit = { has_tech = carrier_pidgeons } set_country_flag = ffu2_selected_doc_done }
 				else = { clr_country_flag = ffu2_selected_doc_done }
@@ -657,6 +573,7 @@ scripted_gui = {
 			}
 			doc_telephone_communications_btn_click = {
 				set_variable = { ffu2_selected_doc_id = 47 }
+				ffu2_recalc_legacy_doctrine_costs = yes
 				set_country_flag = ffu2_doc_preview_open
 				if = { limit = { has_tech = telephone_communications } set_country_flag = ffu2_selected_doc_done }
 				else = { clr_country_flag = ffu2_selected_doc_done }
@@ -664,6 +581,7 @@ scripted_gui = {
 			}
 			doc_WW1_air_bomb_btn_click = {
 				set_variable = { ffu2_selected_doc_id = 48 }
+				ffu2_recalc_legacy_doctrine_costs = yes
 				set_country_flag = ffu2_doc_preview_open
 				if = { limit = { has_tech = WW1_air_bomb } set_country_flag = ffu2_selected_doc_done }
 				else = { clr_country_flag = ffu2_selected_doc_done }
@@ -671,6 +589,7 @@ scripted_gui = {
 			}
 			doc_mobile_doctrines_btn_click = {
 				set_variable = { ffu2_selected_doc_id = 49 }
+				ffu2_recalc_legacy_doctrine_costs = yes
 				set_country_flag = ffu2_doc_preview_open
 				if = { limit = { has_tech = mobile_doctrines } set_country_flag = ffu2_selected_doc_done }
 				else = { clr_country_flag = ffu2_selected_doc_done }
@@ -678,6 +597,7 @@ scripted_gui = {
 			}
 			doc_cavalry_charges_btn_click = {
 				set_variable = { ffu2_selected_doc_id = 50 }
+				ffu2_recalc_legacy_doctrine_costs = yes
 				set_country_flag = ffu2_doc_preview_open
 				if = { limit = { has_tech = cavalry_charges } set_country_flag = ffu2_selected_doc_done }
 				else = { clr_country_flag = ffu2_selected_doc_done }
@@ -685,6 +605,7 @@ scripted_gui = {
 			}
 			doc_cavalry_dismounting_btn_click = {
 				set_variable = { ffu2_selected_doc_id = 51 }
+				ffu2_recalc_legacy_doctrine_costs = yes
 				set_country_flag = ffu2_doc_preview_open
 				if = { limit = { has_tech = cavalry_dismounting } set_country_flag = ffu2_selected_doc_done }
 				else = { clr_country_flag = ffu2_selected_doc_done }
@@ -692,6 +613,7 @@ scripted_gui = {
 			}
 			doc_cavalry_exploitation_btn_click = {
 				set_variable = { ffu2_selected_doc_id = 52 }
+				ffu2_recalc_legacy_doctrine_costs = yes
 				set_country_flag = ffu2_doc_preview_open
 				if = { limit = { has_tech = cavalry_exploitation } set_country_flag = ffu2_selected_doc_done }
 				else = { clr_country_flag = ffu2_selected_doc_done }
@@ -699,6 +621,7 @@ scripted_gui = {
 			}
 			doc_armor_support_btn_click = {
 				set_variable = { ffu2_selected_doc_id = 53 }
+				ffu2_recalc_legacy_doctrine_costs = yes
 				set_country_flag = ffu2_doc_preview_open
 				if = { limit = { has_tech = armor_support } set_country_flag = ffu2_selected_doc_done }
 				else = { clr_country_flag = ffu2_selected_doc_done }
@@ -706,6 +629,7 @@ scripted_gui = {
 			}
 			doc_infantry_tank_coordination_btn_click = {
 				set_variable = { ffu2_selected_doc_id = 54 }
+				ffu2_recalc_legacy_doctrine_costs = yes
 				set_country_flag = ffu2_doc_preview_open
 				if = { limit = { has_tech = infantry_tank_coordination } set_country_flag = ffu2_selected_doc_done }
 				else = { clr_country_flag = ffu2_selected_doc_done }
@@ -713,6 +637,7 @@ scripted_gui = {
 			}
 			doc_infantry_tank_artillery_coordination_btn_click = {
 				set_variable = { ffu2_selected_doc_id = 55 }
+				ffu2_recalc_legacy_doctrine_costs = yes
 				set_country_flag = ffu2_doc_preview_open
 				if = { limit = { has_tech = infantry_tank_artillery_coordination } set_country_flag = ffu2_selected_doc_done }
 				else = { clr_country_flag = ffu2_selected_doc_done }
@@ -720,6 +645,7 @@ scripted_gui = {
 			}
 			doc_anti_tank_traps_btn_click = {
 				set_variable = { ffu2_selected_doc_id = 56 }
+				ffu2_recalc_legacy_doctrine_costs = yes
 				set_country_flag = ffu2_doc_preview_open
 				if = { limit = { has_tech = anti_tank_traps } set_country_flag = ffu2_selected_doc_done }
 				else = { clr_country_flag = ffu2_selected_doc_done }
@@ -727,6 +653,7 @@ scripted_gui = {
 			}
 			doc_infantry_AT_defences_btn_click = {
 				set_variable = { ffu2_selected_doc_id = 57 }
+				ffu2_recalc_legacy_doctrine_costs = yes
 				set_country_flag = ffu2_doc_preview_open
 				if = { limit = { has_tech = infantry_AT_defences } set_country_flag = ffu2_selected_doc_done }
 				else = { clr_country_flag = ffu2_selected_doc_done }
@@ -734,6 +661,7 @@ scripted_gui = {
 			}
 			doc_tactics_start_tech_btn_click = {
 				set_variable = { ffu2_selected_doc_id = 58 }
+				ffu2_recalc_legacy_doctrine_costs = yes
 				set_country_flag = ffu2_doc_preview_open
 				if = { limit = { has_tech = tactics_start_tech } set_country_flag = ffu2_selected_doc_done }
 				else = { clr_country_flag = ffu2_selected_doc_done }
@@ -741,6 +669,7 @@ scripted_gui = {
 			}
 			doc_offencive_tactic_1_btn_click = {
 				set_variable = { ffu2_selected_doc_id = 59 }
+				ffu2_recalc_legacy_doctrine_costs = yes
 				set_country_flag = ffu2_doc_preview_open
 				if = { limit = { has_tech = offencive_tactic_1 } set_country_flag = ffu2_selected_doc_done }
 				else = { clr_country_flag = ffu2_selected_doc_done }
@@ -748,6 +677,7 @@ scripted_gui = {
 			}
 			doc_offencive_tactic_2_btn_click = {
 				set_variable = { ffu2_selected_doc_id = 60 }
+				ffu2_recalc_legacy_doctrine_costs = yes
 				set_country_flag = ffu2_doc_preview_open
 				if = { limit = { has_tech = offencive_tactic_2 } set_country_flag = ffu2_selected_doc_done }
 				else = { clr_country_flag = ffu2_selected_doc_done }
@@ -755,6 +685,7 @@ scripted_gui = {
 			}
 			doc_offencive_tactic_3_btn_click = {
 				set_variable = { ffu2_selected_doc_id = 61 }
+				ffu2_recalc_legacy_doctrine_costs = yes
 				set_country_flag = ffu2_doc_preview_open
 				if = { limit = { has_tech = offencive_tactic_3 } set_country_flag = ffu2_selected_doc_done }
 				else = { clr_country_flag = ffu2_selected_doc_done }
@@ -762,6 +693,7 @@ scripted_gui = {
 			}
 			doc_offencive_tactic_4_btn_click = {
 				set_variable = { ffu2_selected_doc_id = 62 }
+				ffu2_recalc_legacy_doctrine_costs = yes
 				set_country_flag = ffu2_doc_preview_open
 				if = { limit = { has_tech = offencive_tactic_4 } set_country_flag = ffu2_selected_doc_done }
 				else = { clr_country_flag = ffu2_selected_doc_done }
@@ -769,6 +701,7 @@ scripted_gui = {
 			}
 			doc_defencive_tactic_1_btn_click = {
 				set_variable = { ffu2_selected_doc_id = 63 }
+				ffu2_recalc_legacy_doctrine_costs = yes
 				set_country_flag = ffu2_doc_preview_open
 				if = { limit = { has_tech = defencive_tactic_1 } set_country_flag = ffu2_selected_doc_done }
 				else = { clr_country_flag = ffu2_selected_doc_done }
@@ -776,6 +709,7 @@ scripted_gui = {
 			}
 			doc_defencive_tactic_2_btn_click = {
 				set_variable = { ffu2_selected_doc_id = 64 }
+				ffu2_recalc_legacy_doctrine_costs = yes
 				set_country_flag = ffu2_doc_preview_open
 				if = { limit = { has_tech = defencive_tactic_2 } set_country_flag = ffu2_selected_doc_done }
 				else = { clr_country_flag = ffu2_selected_doc_done }
@@ -783,6 +717,7 @@ scripted_gui = {
 			}
 			doc_defencive_tactic_3_btn_click = {
 				set_variable = { ffu2_selected_doc_id = 65 }
+				ffu2_recalc_legacy_doctrine_costs = yes
 				set_country_flag = ffu2_doc_preview_open
 				if = { limit = { has_tech = defencive_tactic_3 } set_country_flag = ffu2_selected_doc_done }
 				else = { clr_country_flag = ffu2_selected_doc_done }
@@ -790,6 +725,7 @@ scripted_gui = {
 			}
 			doc_defencive_tactic_4_btn_click = {
 				set_variable = { ffu2_selected_doc_id = 66 }
+				ffu2_recalc_legacy_doctrine_costs = yes
 				set_country_flag = ffu2_doc_preview_open
 				if = { limit = { has_tech = defencive_tactic_4 } set_country_flag = ffu2_selected_doc_done }
 				else = { clr_country_flag = ffu2_selected_doc_done }
@@ -797,6 +733,7 @@ scripted_gui = {
 			}
 			doc_ultimate_tactic_btn_click = {
 				set_variable = { ffu2_selected_doc_id = 67 }
+				ffu2_recalc_legacy_doctrine_costs = yes
 				set_country_flag = ffu2_doc_preview_open
 				if = { limit = { has_tech = ultimate_tactic } set_country_flag = ffu2_selected_doc_done }
 				else = { clr_country_flag = ffu2_selected_doc_done }
@@ -804,6 +741,7 @@ scripted_gui = {
 			}
 			doc_armored_car_recon_btn_click = {
 				set_variable = { ffu2_selected_doc_id = 68 }
+				ffu2_recalc_legacy_doctrine_costs = yes
 				set_country_flag = ffu2_doc_preview_open
 				if = { limit = { has_tech = armored_car_recon } set_country_flag = ffu2_selected_doc_done }
 				else = { clr_country_flag = ffu2_selected_doc_done }
@@ -811,6 +749,7 @@ scripted_gui = {
 			}
 			doc_motorcycle_liaison_btn_click = {
 				set_variable = { ffu2_selected_doc_id = 69 }
+				ffu2_recalc_legacy_doctrine_costs = yes
 				set_country_flag = ffu2_doc_preview_open
 				if = { limit = { has_tech = motorcycle_liaison } set_country_flag = ffu2_selected_doc_done }
 				else = { clr_country_flag = ffu2_selected_doc_done }
@@ -818,6 +757,7 @@ scripted_gui = {
 			}
 			doc_staff_officer_vehicles_btn_click = {
 				set_variable = { ffu2_selected_doc_id = 70 }
+				ffu2_recalc_legacy_doctrine_costs = yes
 				set_country_flag = ffu2_doc_preview_open
 				if = { limit = { has_tech = staff_officer_vehicles } set_country_flag = ffu2_selected_doc_done }
 				else = { clr_country_flag = ffu2_selected_doc_done }
@@ -825,6 +765,7 @@ scripted_gui = {
 			}
 			doc_ww1_battlefield_support_btn_click = {
 				set_variable = { ffu2_selected_doc_id = 71 }
+				ffu2_recalc_legacy_doctrine_costs = yes
 				set_country_flag = ffu2_doc_preview_open
 				if = { limit = { has_tech = ww1_battlefield_support } set_country_flag = ffu2_selected_doc_done }
 				else = { clr_country_flag = ffu2_selected_doc_done }
@@ -832,6 +773,7 @@ scripted_gui = {
 			}
 			doc_battlefield_commissions_btn_click = {
 				set_variable = { ffu2_selected_doc_id = 72 }
+				ffu2_recalc_legacy_doctrine_costs = yes
 				set_country_flag = ffu2_doc_preview_open
 				if = { limit = { has_tech = battlefield_commissions } set_country_flag = ffu2_selected_doc_done }
 				else = { clr_country_flag = ffu2_selected_doc_done }
@@ -839,6 +781,7 @@ scripted_gui = {
 			}
 			doc_weather_reporting_btn_click = {
 				set_variable = { ffu2_selected_doc_id = 73 }
+				ffu2_recalc_legacy_doctrine_costs = yes
 				set_country_flag = ffu2_doc_preview_open
 				if = { limit = { has_tech = weather_reporting } set_country_flag = ffu2_selected_doc_done }
 				else = { clr_country_flag = ffu2_selected_doc_done }
@@ -846,6 +789,7 @@ scripted_gui = {
 			}
 			doc_WW1_air_naval_btn_click = {
 				set_variable = { ffu2_selected_doc_id = 74 }
+				ffu2_recalc_legacy_doctrine_costs = yes
 				set_country_flag = ffu2_doc_preview_open
 				if = { limit = { has_tech = WW1_air_naval } set_country_flag = ffu2_selected_doc_done }
 				else = { clr_country_flag = ffu2_selected_doc_done }
@@ -853,6 +797,7 @@ scripted_gui = {
 			}
 			doc_terrain_mapping_btn_click = {
 				set_variable = { ffu2_selected_doc_id = 75 }
+				ffu2_recalc_legacy_doctrine_costs = yes
 				set_country_flag = ffu2_doc_preview_open
 				if = { limit = { has_tech = terrain_mapping } set_country_flag = ffu2_selected_doc_done }
 				else = { clr_country_flag = ffu2_selected_doc_done }
@@ -860,6 +805,7 @@ scripted_gui = {
 			}
 			doc_WW1_air_survey_btn_click = {
 				set_variable = { ffu2_selected_doc_id = 76 }
+				ffu2_recalc_legacy_doctrine_costs = yes
 				set_country_flag = ffu2_doc_preview_open
 				if = { limit = { has_tech = WW1_air_survey } set_country_flag = ffu2_selected_doc_done }
 				else = { clr_country_flag = ffu2_selected_doc_done }
@@ -867,6 +813,7 @@ scripted_gui = {
 			}
 			doc_ww1_airdoctrine_6_btn_click = {
 				set_variable = { ffu2_selected_doc_id = 77 }
+				ffu2_recalc_legacy_doctrine_costs = yes
 				set_country_flag = ffu2_doc_preview_open
 				if = { limit = { has_tech = ww1_airdoctrine_6 } set_country_flag = ffu2_selected_doc_done }
 				else = { clr_country_flag = ffu2_selected_doc_done }
@@ -874,6 +821,7 @@ scripted_gui = {
 			}
 			doc_camouflage_positions_btn_click = {
 				set_variable = { ffu2_selected_doc_id = 78 }
+				ffu2_recalc_legacy_doctrine_costs = yes
 				set_country_flag = ffu2_doc_preview_open
 				if = { limit = { has_tech = camouflage_positions } set_country_flag = ffu2_selected_doc_done }
 				else = { clr_country_flag = ffu2_selected_doc_done }
@@ -881,6 +829,7 @@ scripted_gui = {
 			}
 			doc_AA_positions_btn_click = {
 				set_variable = { ffu2_selected_doc_id = 79 }
+				ffu2_recalc_legacy_doctrine_costs = yes
 				set_country_flag = ffu2_doc_preview_open
 				if = { limit = { has_tech = AA_positions } set_country_flag = ffu2_selected_doc_done }
 				else = { clr_country_flag = ffu2_selected_doc_done }
@@ -888,6 +837,7 @@ scripted_gui = {
 			}
 			doc_first_aid_stations_btn_click = {
 				set_variable = { ffu2_selected_doc_id = 80 }
+				ffu2_recalc_legacy_doctrine_costs = yes
 				set_country_flag = ffu2_doc_preview_open
 				if = { limit = { has_tech = first_aid_stations } set_country_flag = ffu2_selected_doc_done }
 				else = { clr_country_flag = ffu2_selected_doc_done }
@@ -898,11 +848,10 @@ scripted_gui = {
 	ffu2_legacy_doc_preview_gui = {
 		context_type = player_context
 		window_name = "ffu2_legacy_doc_preview_window"
-		parent_window_name = "ffu2_legacy_doctrines_main_window"
+		parent_window_name = "ffu2_legacy_doc_preview_anchor"
 		ai_enabled = { always = no }
 		visible = {
 			is_ai = no
-			has_country_flag = ffu2_old_doc_open
 			has_country_flag = ffu2_doc_preview_open
 		}
 

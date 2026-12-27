@@ -5,12 +5,12 @@ guiTypes = {
 	containerWindowType = {
 		name = "country_doctrine_view"
 		size = { width = 100%% height = 100%% }
-		position = { x = 0 y = 82 }
+		position = { x = 0 y = 78 }
 
 		containerWindowType = {
 			name = "doctrine_folder_view"
-			size = { width = 100%% height = 100%% }
-			position = { x = 0 y = 40 }
+			size = { width = 10 height = 10 }
+			position = { x = -10000 y = -10000 }
 			verticalScrollbar = "right_vertical_slider"
 			horizontalScrollbar = "bottom_horizontal_slider"
 			margin = { top = 15 left = 15 bottom = 15 right = 15 }
@@ -155,22 +155,42 @@ guiTypes = {
 			}
 		}
 
+		gridBoxType = {
+			# Will be filled with *doctrine_folder_tab*
+			name = "folders_grid"
+			position = { x = -10000 y = -10000 }
+			slotsize = { width = 256 height = 62 }
+			max_slots_vertical = 1
+		}
+
+		containerWindowType = {
+			name = "ffu2_legacy_doctrines_anchor"
+			position = { x = 0 y = 0 }
+			size = { width = 100%% height = 100%% }
+		}
+
+		containerWindowType = {
+			name = "ffu2_legacy_doc_land_anchor"
+			position = { x = 0 y = 47 }
+			size = { width = 100%% height = 100%% }
+		}
+
+		containerWindowType = {
+			name = "ffu2_legacy_doc_preview_anchor"
+			position = { x = 0 y = -20 }
+			size = { width = 0 height = 0 }
+			Orientation = CENTER
+			clipping = no
+		}
+
 		buttonType = {
 			name = "close_button"
-			position = { x = -44 y = 50 }
+			position = { x = -50 y = 11 }
 			quadTextureSprite ="GFX_closebutton"
 			shortcut = "ESCAPE"
 			Orientation = UPPER_RIGHT
 			clicksound = click_close
 			pdx_tooltip = "CLOSE"
-		}
-
-		gridBoxType = {
-			# Will be filled with *doctrine_folder_tab*
-			name = "folders_grid"
-			position = { x = 128 y = 1 }
-			slotsize = { width = 256 height = 62 }
-			max_slots_vertical = 1
 		}
 	}
 
