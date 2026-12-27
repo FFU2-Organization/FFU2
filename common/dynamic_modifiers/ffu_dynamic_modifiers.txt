@@ -239,6 +239,32 @@ GER_schlieffen_offensive_modifier = {
 
 	icon = GFX_idea_German_staff_ww1
 
-	army_attack_factor = 0.30
-	breakthrough_factor = 0.30
+	army_attack_factor = GER.GER_schlieffen_attack
+	breakthrough_factor = GER.GER_schlieffen_breakthrough
+}
+
+GER_bop_home_front_modifier = {
+	enable = {
+		has_power_balance = { id = GER_home_front_bop }
+	}
+
+	icon = GFX_idea_German_staff_ww1
+
+	custom_modifier_tooltip = GER_bop_home_front_modifier_tt
+	power_balance_weekly = GER_bop_weekly_change
+}
+
+ENTENTE_german_invasion_momentum_modifier = {
+	enable = {
+		has_war_with = GER
+		check_variable = { ENTENTE_held_ger_cores > 0 }
+	}
+
+	icon = GFX_idea_generic_war_preparation
+
+	custom_modifier_tooltip = ENTENTE_german_invasion_momentum_modifier_tt
+	army_speed_factor = ENTENTE_invasion_speed
+	supply_consumption_factor = ENTENTE_invasion_supply
+	planning_speed = ENTENTE_invasion_planning
+	army_attack_factor = ENTENTE_invasion_attack
 }

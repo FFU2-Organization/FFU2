@@ -10,10 +10,6 @@ country_event = {
     major = yes
     is_triggered_only = yes
 
-    immediate = {
-        GER = { add_ideas = GER_konigsberg_lost }
-    }
-
     option = {
         name = ww1_germany.1.a
     }
@@ -27,10 +23,6 @@ country_event = {
 
     major = yes
     is_triggered_only = yes
-
-    immediate = {
-        GER = { remove_ideas = GER_konigsberg_lost }
-    }
 
     option = {
         name = ww1_germany.2.a

@@ -192,6 +192,11 @@ SOV_RUS_balance_of_powers_decisions = {
     allowed = { TAG = SOV }
 }
 
+GER_home_front_bop_decisions = {
+	icon = generic_crisis
+	allowed = { original_tag = GER }
+}
+
 SOV_shell_hunger_category = {
 	icon = generic_crisis
 	priority = 95

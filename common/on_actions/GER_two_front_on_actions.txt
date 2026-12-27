@@ -1,0 +1,63 @@
+on_actions = {
+	on_startup = {
+		effect = {
+			GER_init_two_front_vars_effect = yes
+			GER_check_two_front_bop_activation_effect = yes
+		}
+	}
+
+	on_war_relation_added = {
+		effect = {
+			if = {
+				limit = {
+					OR = {
+						ROOT = { original_tag = GER }
+						FROM = { original_tag = GER }
+						ROOT = { original_tag = FRA }
+						FROM = { original_tag = FRA }
+						ROOT = { original_tag = SOV }
+						FROM = { original_tag = SOV }
+					}
+				}
+				GER_check_two_front_bop_activation_effect = yes
+				GER_recalculate_two_front_state_effect = yes
+			}
+		}
+	}
+
+	on_daily_GER = {
+		effect = {
+			GER_check_two_front_bop_activation_effect = yes
+		}
+	}
+
+	on_state_control_changed = {
+		effect = {
+			if = {
+				limit = {
+					FROM.FROM = {
+						is_core_of = GER
+						NOT = { state = 46 }
+					}
+				}
+				GER_check_two_front_bop_activation_effect = yes
+				GER_recalculate_two_front_state_effect = yes
+			}
+		}
+	}
+
+	on_capitulation = {
+		effect = {
+			if = {
+				limit = {
+					OR = {
+						ROOT = { original_tag = FRA }
+						ROOT = { original_tag = SOV }
+					}
+				}
+				GER_check_two_front_bop_activation_effect = yes
+				GER_recalculate_two_front_state_effect = yes
+			}
+		}
+	}
+}

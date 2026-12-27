@@ -1,0 +1,79 @@
+GER_home_front_bop = {
+	initial_value = 0.20
+	left_side = GER_home_front_crisis_side
+	right_side = GER_ohl_control_side
+	decision_category = GER_home_front_bop_decisions
+
+	### Border Strain (neutral warning zone)
+	range = {
+		id = GER_bop_border_strain_range
+		min = -0.15
+		max = 0.05
+		modifier = {
+		}
+	}
+
+	### Left Side - Home Front Crisis
+	side = {
+		id = GER_home_front_crisis_side
+		icon = "GFX_bop_ETH_decentralisation_side"
+
+		range = {
+			id = GER_bop_berlin_alarm_range
+			min = -0.40
+			max = -0.15
+			modifier = {
+				political_power_gain = -0.10
+				war_support_factor = -0.05
+				supply_consumption_factor = 0.05
+				army_org_regain = -0.05
+			}
+		}
+
+		range = {
+			id = GER_bop_rear_panic_range
+			min = -0.70
+			max = -0.40
+			modifier = {
+				political_power_gain = -0.20
+				stability_factor = -0.05
+				war_support_factor = -0.10
+				supply_consumption_factor = 0.10
+				army_org_regain = -0.10
+				industrial_capacity_factory = -0.05
+				army_attack_factor = -0.05
+			}
+		}
+
+		range = {
+			id = GER_bop_strategic_crisis_range
+			min = -1.00
+			max = -0.70
+			modifier = {
+				political_power_gain = -0.30
+				stability_factor = -0.10
+				war_support_factor = -0.20
+				supply_consumption_factor = 0.15
+				army_org_regain = -0.15
+				industrial_capacity_factory = -0.10
+				army_attack_factor = -0.10
+				army_defence_factor = -0.05
+			}
+		}
+	}
+
+	### Right Side - OHL Control
+	side = {
+		id = GER_ohl_control_side
+		icon = "GFX_bop_DEN_warfare_side"
+
+		range = {
+			id = GER_bop_ohl_control_range
+			min = 0.05
+			max = 1.00
+			modifier = {
+				political_power_gain = 0.05
+			}
+		}
+	}
+}

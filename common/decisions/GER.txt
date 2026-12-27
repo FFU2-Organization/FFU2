@@ -4,3 +4,33 @@ war_measures = {
 
 GER_war_effort = {
 }
+
+GER_home_front_bop_decisions = {
+	GER_mobilize_landsturm_rear = {
+		icon = generic_prepare_civil_war
+
+		visible = {
+			has_power_balance = { id = GER_home_front_bop }
+		}
+
+		available = {
+			check_variable = { GER_lost_cores_total > 0 }
+			command_power > 14.99
+		}
+
+		cost = 50
+		days_re_enable = 90
+
+		complete_effect = {
+			add_command_power = -15
+			add_power_balance_value = {
+				id = GER_home_front_bop
+				value = 0.10
+			}
+		}
+
+		ai_will_do = {
+			base = 5
+		}
+	}
+}

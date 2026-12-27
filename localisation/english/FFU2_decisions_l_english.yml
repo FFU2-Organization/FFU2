@@ -65,6 +65,12 @@
 
  GER_annex_POL:0 "Annex Poland"
 
+ GER_home_front_bop_decisions:0 "Two-Front War Stability"
+ GER_home_front_bop_decisions_desc:0 "While the German Empire fights simultaneously on the Western and Eastern fronts, abandoning either border allows enemy forces to occupy German soil, undermining the Schlieffen Plan and destabilizing the home front."
+
+ GER_mobilize_landsturm_rear:0 "Mobilize Landsturm for Rear Defense"
+ GER_mobilize_landsturm_rear_desc:0 "Call up territorial Landsturm reserves and tighten military administration behind the lines to calm public panic and stabilize the home front."
+
  GER_no_player_POL:0 "No Poland player"
  GER_no_player_POL_tt:0 "Grants 540 Heavy Artillery 2 upon its research."
 
