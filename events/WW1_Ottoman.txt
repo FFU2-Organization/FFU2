@@ -246,10 +246,10 @@ country_event = {
 		ai_chance = { factor = 1}
 		hidden_effect = {
 			TUR = {
-			country_event = { id = ffuottoman.7 days = 10 }
+				country_event = { id = ffuottoman.7 days = 10 }
 			}
 			TUR = {
-			country_event = { id = ffuottoman.9 days = 60 }
+				country_event = { id = ffuottoman.9 days = 60 }
 			}
 		}
 	}
@@ -266,5 +266,5 @@ country_event = {
 	option = {
 		name = ffuottoman.9.a
 		ai_chance = { factor = 1}
-          }
+	}
  }
