@@ -659,14 +659,14 @@ guiTypes = {
 					max_slots_vertical = 1
 				}
 			}
-			
+
 			containerWindowType = {
 				name = "ffu2_legacy_land_doc_anchor"
 				position = { x=260 y=-11 }
 				size = { width=0 height=0 }
 				clipping = no
 			}
-
+			
 			buttonType = {
 				name = "commander_roster_army"
 				quadTextureSprite = "GFX_diplo_filter_entry"
@@ -824,7 +824,6 @@ guiTypes = {
 				}
 			}
 			
-
 			buttonType = {
 				name = "commander_roster_navy"
 				quadTextureSprite = "GFX_diplo_filter_entry"

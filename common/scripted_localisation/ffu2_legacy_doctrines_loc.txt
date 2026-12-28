@@ -1,103 +1,8 @@
-# Auto-generated scripted localisation for FFU2 legacy doctrines preview popup.
+# Auto-generated from common/technologies/land_doctrine.txt — do not edit manually.
+# Run: python C:\Users\ilkae\.hoi4_mcp\mod_data\ffu2\build_legacy_doctrines.py
 
 defined_text = {
 	name = GetFfu2SelectedDocTitle
-	text = {
-		trigger = {
-			check_variable = { ffu2_selected_doc_id > 0 }
-			check_variable = { ffu2_selected_doc_id < 81 }
-		}
-		localization_key = "[GetFfu2Title_land]"
-	}
-	text = {
-		trigger = {
-			check_variable = { ffu2_selected_doc_id > 80 }
-			check_variable = { ffu2_selected_doc_id < 126 }
-		}
-		localization_key = "[GetFfu2Title_naval]"
-	}
-	text = {
-		trigger = {
-			check_variable = { ffu2_selected_doc_id > 125 }
-			check_variable = { ffu2_selected_doc_id < 166 }
-		}
-		localization_key = "[GetFfu2Title_air]"
-	}
-	text = {
-		trigger = {
-			check_variable = { ffu2_selected_doc_id > 165 }
-			check_variable = { ffu2_selected_doc_id < 204 }
-		}
-		localization_key = "[GetFfu2Title_sf]"
-	}
-}
-
-defined_text = {
-	name = GetFfu2SelectedDocDesc
-	text = {
-		trigger = {
-			check_variable = { ffu2_selected_doc_id > 0 }
-			check_variable = { ffu2_selected_doc_id < 81 }
-		}
-		localization_key = "[GetFfu2Desc_land]"
-	}
-	text = {
-		trigger = {
-			check_variable = { ffu2_selected_doc_id > 80 }
-			check_variable = { ffu2_selected_doc_id < 126 }
-		}
-		localization_key = "[GetFfu2Desc_naval]"
-	}
-	text = {
-		trigger = {
-			check_variable = { ffu2_selected_doc_id > 125 }
-			check_variable = { ffu2_selected_doc_id < 166 }
-		}
-		localization_key = "[GetFfu2Desc_air]"
-	}
-	text = {
-		trigger = {
-			check_variable = { ffu2_selected_doc_id > 165 }
-			check_variable = { ffu2_selected_doc_id < 204 }
-		}
-		localization_key = "[GetFfu2Desc_sf]"
-	}
-}
-
-defined_text = {
-	name = GetFfu2SelectedDocStats
-	text = {
-		trigger = {
-			check_variable = { ffu2_selected_doc_id > 0 }
-			check_variable = { ffu2_selected_doc_id < 81 }
-		}
-		localization_key = "[GetFfu2Stats_land]"
-	}
-	text = {
-		trigger = {
-			check_variable = { ffu2_selected_doc_id > 80 }
-			check_variable = { ffu2_selected_doc_id < 126 }
-		}
-		localization_key = "[GetFfu2Stats_naval]"
-	}
-	text = {
-		trigger = {
-			check_variable = { ffu2_selected_doc_id > 125 }
-			check_variable = { ffu2_selected_doc_id < 166 }
-		}
-		localization_key = "[GetFfu2Stats_air]"
-	}
-	text = {
-		trigger = {
-			check_variable = { ffu2_selected_doc_id > 165 }
-			check_variable = { ffu2_selected_doc_id < 204 }
-		}
-		localization_key = "[GetFfu2Stats_sf]"
-	}
-}
-
-defined_text = {
-	name = GetFfu2Title_land
 	text = {
 		trigger = { check_variable = { ffu2_selected_doc_id = 1 } }
 		localization_key = "ww1_infantry"
@@ -421,7 +326,7 @@ defined_text = {
 }
 
 defined_text = {
-	name = GetFfu2Desc_land
+	name = GetFfu2SelectedDocDesc
 	text = {
 		trigger = { check_variable = { ffu2_selected_doc_id = 1 } }
 		localization_key = "ww1_infantry_desc"
@@ -745,325 +650,4279 @@ defined_text = {
 }
 
 defined_text = {
-	name = GetFfu2Stats_land
+	name = GetFfu2SelectedDocIcon
 	text = {
 		trigger = { check_variable = { ffu2_selected_doc_id = 1 } }
-		localization_key = "ffu2_doc_stats_ww1_infantry"
+		localization_key = "GFX_ww1_infantry_medium"
 	}
 	text = {
 		trigger = { check_variable = { ffu2_selected_doc_id = 2 } }
-		localization_key = "ffu2_doc_stats_infantry_charge"
+		localization_key = "GFX_infantry_charge_medium"
 	}
 	text = {
 		trigger = { check_variable = { ffu2_selected_doc_id = 3 } }
-		localization_key = "ffu2_doc_stats_small_unit_raids"
+		localization_key = "GFX_small_unit_raids_medium"
 	}
 	text = {
 		trigger = { check_variable = { ffu2_selected_doc_id = 4 } }
-		localization_key = "ffu2_doc_stats_dispersed_infantry_attacks"
+		localization_key = "GFX_dispersed_infantry_attacks_medium"
 	}
 	text = {
 		trigger = { check_variable = { ffu2_selected_doc_id = 5 } }
-		localization_key = "ffu2_doc_stats_infiltration_attacks"
+		localization_key = "GFX_infiltration_attacks_medium"
 	}
 	text = {
 		trigger = { check_variable = { ffu2_selected_doc_id = 6 } }
-		localization_key = "ffu2_doc_stats_night_patrols"
+		localization_key = "GFX_night_patrols_medium"
 	}
 	text = {
 		trigger = { check_variable = { ffu2_selected_doc_id = 7 } }
-		localization_key = "ffu2_doc_stats_stormtroopers_land"
+		localization_key = "GFX_stormtroopers_land_medium"
 	}
 	text = {
 		trigger = { check_variable = { ffu2_selected_doc_id = 8 } }
-		localization_key = "ffu2_doc_stats_complex_trench_systems"
+		localization_key = "GFX_complex_trench_systems_medium"
 	}
 	text = {
 		trigger = { check_variable = { ffu2_selected_doc_id = 9 } }
-		localization_key = "ffu2_doc_stats_offensive_trenches"
+		localization_key = "GFX_offensive_trenches_medium"
 	}
 	text = {
 		trigger = { check_variable = { ffu2_selected_doc_id = 10 } }
-		localization_key = "ffu2_doc_stats_defensive_trenches"
+		localization_key = "GFX_defensive_trenches_medium"
 	}
 	text = {
 		trigger = { check_variable = { ffu2_selected_doc_id = 11 } }
-		localization_key = "ffu2_doc_stats_WW1_air_power"
+		localization_key = "GFX_WW1_air_power_medium"
 	}
 	text = {
 		trigger = { check_variable = { ffu2_selected_doc_id = 12 } }
-		localization_key = "ffu2_doc_stats_reserve_trenches"
+		localization_key = "GFX_reserve_trenches_medium"
 	}
 	text = {
 		trigger = { check_variable = { ffu2_selected_doc_id = 13 } }
-		localization_key = "ffu2_doc_stats_communication_trenches"
+		localization_key = "GFX_communication_trenches_medium"
 	}
 	text = {
 		trigger = { check_variable = { ffu2_selected_doc_id = 14 } }
-		localization_key = "ffu2_doc_stats_WW1_air_ground"
+		localization_key = "GFX_WW1_air_ground_medium"
 	}
 	text = {
 		trigger = { check_variable = { ffu2_selected_doc_id = 15 } }
-		localization_key = "ffu2_doc_stats_logistics_trenches"
+		localization_key = "GFX_logistics_trenches_medium"
 	}
 	text = {
 		trigger = { check_variable = { ffu2_selected_doc_id = 16 } }
-		localization_key = "ffu2_doc_stats_barbed_wire"
+		localization_key = "GFX_barbed_wire_medium"
 	}
 	text = {
 		trigger = { check_variable = { ffu2_selected_doc_id = 17 } }
-		localization_key = "ffu2_doc_stats_pillboxes"
+		localization_key = "GFX_pillboxes_medium"
 	}
 	text = {
 		trigger = { check_variable = { ffu2_selected_doc_id = 18 } }
-		localization_key = "ffu2_doc_stats_sniper_pits"
+		localization_key = "GFX_sniper_pits_medium"
 	}
 	text = {
 		trigger = { check_variable = { ffu2_selected_doc_id = 19 } }
-		localization_key = "ffu2_doc_stats_nomans_land_saps"
+		localization_key = "GFX_nomans_land_saps_medium"
 	}
 	text = {
 		trigger = { check_variable = { ffu2_selected_doc_id = 20 } }
-		localization_key = "ffu2_doc_stats_tunnel_mines"
+		localization_key = "GFX_tunnel_mines_medium"
 	}
 	text = {
 		trigger = { check_variable = { ffu2_selected_doc_id = 21 } }
-		localization_key = "ffu2_doc_stats_fortress_trenches"
+		localization_key = "GFX_fortress_trenches_medium"
 	}
 	text = {
 		trigger = { check_variable = { ffu2_selected_doc_id = 22 } }
-		localization_key = "ffu2_doc_stats_basic_MG_defences"
+		localization_key = "GFX_basic_MG_defences_medium"
 	}
 	text = {
 		trigger = { check_variable = { ffu2_selected_doc_id = 23 } }
-		localization_key = "ffu2_doc_stats_multiple_MG_nests"
+		localization_key = "GFX_multiple_MG_nests_medium"
 	}
 	text = {
 		trigger = { check_variable = { ffu2_selected_doc_id = 24 } }
-		localization_key = "ffu2_doc_stats_enfilade_MG_fire_fields"
+		localization_key = "GFX_enfilade_MG_fire_fields_medium"
 	}
 	text = {
 		trigger = { check_variable = { ffu2_selected_doc_id = 25 } }
-		localization_key = "ffu2_doc_stats_infantry_MG_coordination"
+		localization_key = "GFX_infantry_MG_coordination_medium"
 	}
 	text = {
 		trigger = { check_variable = { ffu2_selected_doc_id = 26 } }
-		localization_key = "ffu2_doc_stats_MG_support_infantry_doctrine"
+		localization_key = "GFX_MG_support_infantry_doctrine_medium"
 	}
 	text = {
 		trigger = { check_variable = { ffu2_selected_doc_id = 27 } }
-		localization_key = "ffu2_doc_stats_Infantry_support_MG_doctrine"
+		localization_key = "GFX_Infantry_support_MG_doctrine_medium"
 	}
 	text = {
 		trigger = { check_variable = { ffu2_selected_doc_id = 28 } }
-		localization_key = "ffu2_doc_stats_ww1_artillery"
+		localization_key = "GFX_ww1_artillery_medium"
 	}
 	text = {
 		trigger = { check_variable = { ffu2_selected_doc_id = 29 } }
-		localization_key = "ffu2_doc_stats_artillery_concentration"
+		localization_key = "GFX_artillery_concentration_medium"
 	}
 	text = {
 		trigger = { check_variable = { ffu2_selected_doc_id = 30 } }
-		localization_key = "ffu2_doc_stats_ww1_airdoctrine"
+		localization_key = "GFX_ww1_airdoctrine_medium"
 	}
 	text = {
 		trigger = { check_variable = { ffu2_selected_doc_id = 31 } }
-		localization_key = "ffu2_doc_stats_offensive_prep_fire"
+		localization_key = "GFX_offensive_prep_fire_medium"
 	}
 	text = {
 		trigger = { check_variable = { ffu2_selected_doc_id = 32 } }
-		localization_key = "ffu2_doc_stats_continuous_fire"
+		localization_key = "GFX_continuous_fire_medium"
 	}
 	text = {
 		trigger = { check_variable = { ffu2_selected_doc_id = 33 } }
-		localization_key = "ffu2_doc_stats_harassment_fire"
+		localization_key = "GFX_harassment_fire_medium"
 	}
 	text = {
 		trigger = { check_variable = { ffu2_selected_doc_id = 34 } }
-		localization_key = "ffu2_doc_stats_rear_area_bombardment"
+		localization_key = "GFX_rear_area_bombardment_medium"
 	}
 	text = {
 		trigger = { check_variable = { ffu2_selected_doc_id = 35 } }
-		localization_key = "ffu2_doc_stats_dummy_barrage"
+		localization_key = "GFX_dummy_barrage_medium"
 	}
 	text = {
 		trigger = { check_variable = { ffu2_selected_doc_id = 36 } }
-		localization_key = "ffu2_doc_stats_standing_barrage"
+		localization_key = "GFX_standing_barrage_medium"
 	}
 	text = {
 		trigger = { check_variable = { ffu2_selected_doc_id = 37 } }
-		localization_key = "ffu2_doc_stats_box_barrage"
+		localization_key = "GFX_box_barrage_medium"
 	}
 	text = {
 		trigger = { check_variable = { ffu2_selected_doc_id = 38 } }
-		localization_key = "ffu2_doc_stats_block_barrage"
+		localization_key = "GFX_block_barrage_medium"
 	}
 	text = {
 		trigger = { check_variable = { ffu2_selected_doc_id = 39 } }
-		localization_key = "ffu2_doc_stats_creeping_barrage"
+		localization_key = "GFX_creeping_barrage_medium"
 	}
 	text = {
 		trigger = { check_variable = { ffu2_selected_doc_id = 40 } }
-		localization_key = "ffu2_doc_stats_rolling_barrage"
+		localization_key = "GFX_rolling_barrage_medium"
 	}
 	text = {
 		trigger = { check_variable = { ffu2_selected_doc_id = 41 } }
-		localization_key = "ffu2_doc_stats_artillery_observers"
+		localization_key = "GFX_artillery_observers_medium"
 	}
 	text = {
 		trigger = { check_variable = { ffu2_selected_doc_id = 42 } }
-		localization_key = "ffu2_doc_stats_balloon_observers"
+		localization_key = "GFX_balloon_observers_medium"
 	}
 	text = {
 		trigger = { check_variable = { ffu2_selected_doc_id = 43 } }
-		localization_key = "ffu2_doc_stats_aircraft_observers"
+		localization_key = "GFX_aircraft_observers_medium"
 	}
 	text = {
 		trigger = { check_variable = { ffu2_selected_doc_id = 44 } }
-		localization_key = "ffu2_doc_stats_WW1_air_control"
+		localization_key = "GFX_WW1_air_control_medium"
 	}
 	text = {
 		trigger = { check_variable = { ffu2_selected_doc_id = 45 } }
-		localization_key = "ffu2_doc_stats_foot_runners"
+		localization_key = "GFX_foot_runners_medium"
 	}
 	text = {
 		trigger = { check_variable = { ffu2_selected_doc_id = 46 } }
-		localization_key = "ffu2_doc_stats_carrier_pidgeons"
+		localization_key = "GFX_carrier_pidgeons_medium"
 	}
 	text = {
 		trigger = { check_variable = { ffu2_selected_doc_id = 47 } }
-		localization_key = "ffu2_doc_stats_telephone_communications"
+		localization_key = "GFX_telephone_communications_medium"
 	}
 	text = {
 		trigger = { check_variable = { ffu2_selected_doc_id = 48 } }
-		localization_key = "ffu2_doc_stats_WW1_air_bomb"
+		localization_key = "GFX_WW1_air_bomb_medium"
 	}
 	text = {
 		trigger = { check_variable = { ffu2_selected_doc_id = 49 } }
-		localization_key = "ffu2_doc_stats_mobile_doctrines"
+		localization_key = "GFX_mobile_doctrines_medium"
 	}
 	text = {
 		trigger = { check_variable = { ffu2_selected_doc_id = 50 } }
-		localization_key = "ffu2_doc_stats_cavalry_charges"
+		localization_key = "GFX_cavalry_charges_medium"
 	}
 	text = {
 		trigger = { check_variable = { ffu2_selected_doc_id = 51 } }
-		localization_key = "ffu2_doc_stats_cavalry_dismounting"
+		localization_key = "GFX_cavalry_dismounting_medium"
 	}
 	text = {
 		trigger = { check_variable = { ffu2_selected_doc_id = 52 } }
-		localization_key = "ffu2_doc_stats_cavalry_exploitation"
+		localization_key = "GFX_cavalry_exploitation_medium"
 	}
 	text = {
 		trigger = { check_variable = { ffu2_selected_doc_id = 53 } }
-		localization_key = "ffu2_doc_stats_armor_support"
+		localization_key = "GFX_armor_support_medium"
 	}
 	text = {
 		trigger = { check_variable = { ffu2_selected_doc_id = 54 } }
-		localization_key = "ffu2_doc_stats_infantry_tank_coordination"
+		localization_key = "GFX_infantry_tank_coordination_medium"
 	}
 	text = {
 		trigger = { check_variable = { ffu2_selected_doc_id = 55 } }
-		localization_key = "ffu2_doc_stats_infantry_tank_artillery_coordination"
+		localization_key = "GFX_infantry_tank_artillery_coordination_medium"
 	}
 	text = {
 		trigger = { check_variable = { ffu2_selected_doc_id = 56 } }
-		localization_key = "ffu2_doc_stats_anti_tank_traps"
+		localization_key = "GFX_anti_tank_traps_medium"
 	}
 	text = {
 		trigger = { check_variable = { ffu2_selected_doc_id = 57 } }
-		localization_key = "ffu2_doc_stats_infantry_AT_defences"
+		localization_key = "GFX_infantry_AT_defences_medium"
 	}
 	text = {
 		trigger = { check_variable = { ffu2_selected_doc_id = 58 } }
-		localization_key = "ffu2_doc_stats_tactics_start_tech"
+		localization_key = "GFX_tactics_start_tech_medium"
 	}
 	text = {
 		trigger = { check_variable = { ffu2_selected_doc_id = 59 } }
-		localization_key = "ffu2_doc_stats_offencive_tactic_1"
+		localization_key = "GFX_offencive_tactic_1_medium"
 	}
 	text = {
 		trigger = { check_variable = { ffu2_selected_doc_id = 60 } }
-		localization_key = "ffu2_doc_stats_offencive_tactic_2"
+		localization_key = "GFX_offencive_tactic_2_medium"
 	}
 	text = {
 		trigger = { check_variable = { ffu2_selected_doc_id = 61 } }
-		localization_key = "ffu2_doc_stats_offencive_tactic_3"
+		localization_key = "GFX_offencive_tactic_3_medium"
 	}
 	text = {
 		trigger = { check_variable = { ffu2_selected_doc_id = 62 } }
-		localization_key = "ffu2_doc_stats_offencive_tactic_4"
+		localization_key = "GFX_offencive_tactic_4_medium"
 	}
 	text = {
 		trigger = { check_variable = { ffu2_selected_doc_id = 63 } }
-		localization_key = "ffu2_doc_stats_defencive_tactic_1"
+		localization_key = "GFX_defencive_tactic_1_medium"
 	}
 	text = {
 		trigger = { check_variable = { ffu2_selected_doc_id = 64 } }
-		localization_key = "ffu2_doc_stats_defencive_tactic_2"
+		localization_key = "GFX_defencive_tactic_2_medium"
 	}
 	text = {
 		trigger = { check_variable = { ffu2_selected_doc_id = 65 } }
-		localization_key = "ffu2_doc_stats_defencive_tactic_3"
+		localization_key = "GFX_defencive_tactic_3_medium"
 	}
 	text = {
 		trigger = { check_variable = { ffu2_selected_doc_id = 66 } }
-		localization_key = "ffu2_doc_stats_defencive_tactic_4"
+		localization_key = "GFX_defencive_tactic_4_medium"
 	}
 	text = {
 		trigger = { check_variable = { ffu2_selected_doc_id = 67 } }
-		localization_key = "ffu2_doc_stats_ultimate_tactic"
+		localization_key = "GFX_ultimate_tactic_medium"
 	}
 	text = {
 		trigger = { check_variable = { ffu2_selected_doc_id = 68 } }
-		localization_key = "ffu2_doc_stats_armored_car_recon"
+		localization_key = "GFX_armored_car_recon_medium"
 	}
 	text = {
 		trigger = { check_variable = { ffu2_selected_doc_id = 69 } }
-		localization_key = "ffu2_doc_stats_motorcycle_liaison"
+		localization_key = "GFX_motorcycle_liaison_medium"
 	}
 	text = {
 		trigger = { check_variable = { ffu2_selected_doc_id = 70 } }
-		localization_key = "ffu2_doc_stats_staff_officer_vehicles"
+		localization_key = "GFX_staff_officer_vehicles_medium"
 	}
 	text = {
 		trigger = { check_variable = { ffu2_selected_doc_id = 71 } }
-		localization_key = "ffu2_doc_stats_ww1_battlefield_support"
+		localization_key = "GFX_ww1_battlefield_support_medium"
 	}
 	text = {
 		trigger = { check_variable = { ffu2_selected_doc_id = 72 } }
-		localization_key = "ffu2_doc_stats_battlefield_commissions"
+		localization_key = "GFX_battlefield_commissions_medium"
 	}
 	text = {
 		trigger = { check_variable = { ffu2_selected_doc_id = 73 } }
-		localization_key = "ffu2_doc_stats_weather_reporting"
+		localization_key = "GFX_weather_reporting_medium"
 	}
 	text = {
 		trigger = { check_variable = { ffu2_selected_doc_id = 74 } }
-		localization_key = "ffu2_doc_stats_WW1_air_naval"
+		localization_key = "GFX_WW1_air_naval_medium"
 	}
 	text = {
 		trigger = { check_variable = { ffu2_selected_doc_id = 75 } }
-		localization_key = "ffu2_doc_stats_terrain_mapping"
+		localization_key = "GFX_terrain_mapping_medium"
 	}
 	text = {
 		trigger = { check_variable = { ffu2_selected_doc_id = 76 } }
-		localization_key = "ffu2_doc_stats_WW1_air_survey"
+		localization_key = "GFX_WW1_air_survey_medium"
 	}
 	text = {
 		trigger = { check_variable = { ffu2_selected_doc_id = 77 } }
-		localization_key = "ffu2_doc_stats_ww1_airdoctrine_6"
+		localization_key = "GFX_ww1_airdoctrine_6_medium"
 	}
 	text = {
 		trigger = { check_variable = { ffu2_selected_doc_id = 78 } }
-		localization_key = "ffu2_doc_stats_camouflage_positions"
+		localization_key = "GFX_camouflage_positions_medium"
 	}
 	text = {
 		trigger = { check_variable = { ffu2_selected_doc_id = 79 } }
-		localization_key = "ffu2_doc_stats_AA_positions"
+		localization_key = "GFX_AA_positions_medium"
 	}
 	text = {
 		trigger = { check_variable = { ffu2_selected_doc_id = 80 } }
-		localization_key = "ffu2_doc_stats_first_aid_stations"
+		localization_key = "GFX_first_aid_stations_medium"
 	}
-}
+}
+
+defined_text = {
+	name = GetFfu2PreviewRowContainer
+	text = {
+		trigger = { check_variable = { v = 1 } }
+		localization_key = "ffu2_doc_row_spacer"
+	}
+	text = {
+		trigger = { check_variable = { v = 2 } }
+		localization_key = "ffu2_doc_row_cat_category_all_armor"
+	}
+	text = {
+		trigger = { check_variable = { v = 3 } }
+		localization_key = "ffu2_doc_row_cat_category_all_infantry"
+	}
+	text = {
+		trigger = { check_variable = { v = 4 } }
+		localization_key = "ffu2_doc_row_cat_category_army"
+	}
+	text = {
+		trigger = { check_variable = { v = 5 } }
+		localization_key = "ffu2_doc_row_cat_category_artillery"
+	}
+	text = {
+		trigger = { check_variable = { v = 6 } }
+		localization_key = "ffu2_doc_row_cat_category_light_infantry"
+	}
+	text = {
+		trigger = { check_variable = { v = 7 } }
+		localization_key = "ffu2_doc_row_cat_category_support_battalions"
+	}
+	text = {
+		trigger = { check_variable = { v = 8 } }
+		localization_key = "ffu2_doc_row_cat_category_tanks"
+	}
+	text = {
+		trigger = { check_variable = { v = 9 } }
+		localization_key = "ffu2_doc_row_subcat_category_all_armor"
+	}
+	text = {
+		trigger = { check_variable = { v = 10 } }
+		localization_key = "ffu2_doc_row_subcat_category_all_infantry"
+	}
+	text = {
+		trigger = { check_variable = { v = 11 } }
+		localization_key = "ffu2_doc_row_subcat_category_army"
+	}
+	text = {
+		trigger = { check_variable = { v = 12 } }
+		localization_key = "ffu2_doc_row_subcat_category_artillery"
+	}
+	text = {
+		trigger = { check_variable = { v = 13 } }
+		localization_key = "ffu2_doc_row_subcat_category_light_infantry"
+	}
+	text = {
+		trigger = { check_variable = { v = 14 } }
+		localization_key = "ffu2_doc_row_subcat_category_support_battalions"
+	}
+	text = {
+		trigger = { check_variable = { v = 15 } }
+		localization_key = "ffu2_doc_row_subcat_category_tanks"
+	}
+	text = {
+		trigger = { check_variable = { v < 18 } }
+		localization_key = "ffu2_doc_row_section"
+	}
+	text = {
+		trigger = { check_variable = { v < 54 } }
+		localization_key = "ffu2_doc_row_unit"
+	}
+	text = {
+		localization_key = "ffu2_doc_row_stat"
+	}
+}
+
+defined_text = {
+	name = GetFfu2PreviewRowLeft
+	text = {
+		trigger = { check_variable = { v = 16 } }
+		localization_key = "ffu2_prow_l_16"
+	}
+	text = {
+		trigger = { check_variable = { v = 17 } }
+		localization_key = "ffu2_prow_l_17"
+	}
+	text = {
+		trigger = { check_variable = { v = 18 } }
+		localization_key = "ffu2_prow_l_18"
+	}
+	text = {
+		trigger = { check_variable = { v = 19 } }
+		localization_key = "ffu2_prow_l_19"
+	}
+	text = {
+		trigger = { check_variable = { v = 20 } }
+		localization_key = "ffu2_prow_l_20"
+	}
+	text = {
+		trigger = { check_variable = { v = 21 } }
+		localization_key = "ffu2_prow_l_21"
+	}
+	text = {
+		trigger = { check_variable = { v = 22 } }
+		localization_key = "ffu2_prow_l_22"
+	}
+	text = {
+		trigger = { check_variable = { v = 23 } }
+		localization_key = "ffu2_prow_l_23"
+	}
+	text = {
+		trigger = { check_variable = { v = 24 } }
+		localization_key = "ffu2_prow_l_24"
+	}
+	text = {
+		trigger = { check_variable = { v = 25 } }
+		localization_key = "ffu2_prow_l_25"
+	}
+	text = {
+		trigger = { check_variable = { v = 26 } }
+		localization_key = "ffu2_prow_l_26"
+	}
+	text = {
+		trigger = { check_variable = { v = 27 } }
+		localization_key = "ffu2_prow_l_27"
+	}
+	text = {
+		trigger = { check_variable = { v = 28 } }
+		localization_key = "ffu2_prow_l_28"
+	}
+	text = {
+		trigger = { check_variable = { v = 29 } }
+		localization_key = "ffu2_prow_l_29"
+	}
+	text = {
+		trigger = { check_variable = { v = 30 } }
+		localization_key = "ffu2_prow_l_30"
+	}
+	text = {
+		trigger = { check_variable = { v = 31 } }
+		localization_key = "ffu2_prow_l_31"
+	}
+	text = {
+		trigger = { check_variable = { v = 32 } }
+		localization_key = "ffu2_prow_l_32"
+	}
+	text = {
+		trigger = { check_variable = { v = 33 } }
+		localization_key = "ffu2_prow_l_33"
+	}
+	text = {
+		trigger = { check_variable = { v = 34 } }
+		localization_key = "ffu2_prow_l_34"
+	}
+	text = {
+		trigger = { check_variable = { v = 35 } }
+		localization_key = "ffu2_prow_l_35"
+	}
+	text = {
+		trigger = { check_variable = { v = 36 } }
+		localization_key = "ffu2_prow_l_36"
+	}
+	text = {
+		trigger = { check_variable = { v = 37 } }
+		localization_key = "ffu2_prow_l_37"
+	}
+	text = {
+		trigger = { check_variable = { v = 38 } }
+		localization_key = "ffu2_prow_l_38"
+	}
+	text = {
+		trigger = { check_variable = { v = 39 } }
+		localization_key = "ffu2_prow_l_39"
+	}
+	text = {
+		trigger = { check_variable = { v = 40 } }
+		localization_key = "ffu2_prow_l_40"
+	}
+	text = {
+		trigger = { check_variable = { v = 41 } }
+		localization_key = "ffu2_prow_l_41"
+	}
+	text = {
+		trigger = { check_variable = { v = 42 } }
+		localization_key = "ffu2_prow_l_42"
+	}
+	text = {
+		trigger = { check_variable = { v = 43 } }
+		localization_key = "ffu2_prow_l_43"
+	}
+	text = {
+		trigger = { check_variable = { v = 44 } }
+		localization_key = "ffu2_prow_l_44"
+	}
+	text = {
+		trigger = { check_variable = { v = 45 } }
+		localization_key = "ffu2_prow_l_45"
+	}
+	text = {
+		trigger = { check_variable = { v = 46 } }
+		localization_key = "ffu2_prow_l_46"
+	}
+	text = {
+		trigger = { check_variable = { v = 47 } }
+		localization_key = "ffu2_prow_l_47"
+	}
+	text = {
+		trigger = { check_variable = { v = 48 } }
+		localization_key = "ffu2_prow_l_48"
+	}
+	text = {
+		trigger = { check_variable = { v = 49 } }
+		localization_key = "ffu2_prow_l_49"
+	}
+	text = {
+		trigger = { check_variable = { v = 50 } }
+		localization_key = "ffu2_prow_l_50"
+	}
+	text = {
+		trigger = { check_variable = { v = 51 } }
+		localization_key = "ffu2_prow_l_51"
+	}
+	text = {
+		trigger = { check_variable = { v = 52 } }
+		localization_key = "ffu2_prow_l_52"
+	}
+	text = {
+		trigger = { check_variable = { v = 53 } }
+		localization_key = "ffu2_prow_l_53"
+	}
+	text = {
+		trigger = { check_variable = { v = 54 } }
+		localization_key = "ffu2_prow_l_54"
+	}
+	text = {
+		trigger = { check_variable = { v = 55 } }
+		localization_key = "ffu2_prow_l_55"
+	}
+	text = {
+		trigger = { check_variable = { v = 56 } }
+		localization_key = "ffu2_prow_l_56"
+	}
+	text = {
+		trigger = { check_variable = { v = 57 } }
+		localization_key = "ffu2_prow_l_57"
+	}
+	text = {
+		trigger = { check_variable = { v = 58 } }
+		localization_key = "ffu2_prow_l_58"
+	}
+	text = {
+		trigger = { check_variable = { v = 59 } }
+		localization_key = "ffu2_prow_l_59"
+	}
+	text = {
+		trigger = { check_variable = { v = 60 } }
+		localization_key = "ffu2_prow_l_60"
+	}
+	text = {
+		trigger = { check_variable = { v = 61 } }
+		localization_key = "ffu2_prow_l_61"
+	}
+	text = {
+		trigger = { check_variable = { v = 62 } }
+		localization_key = "ffu2_prow_l_62"
+	}
+	text = {
+		trigger = { check_variable = { v = 63 } }
+		localization_key = "ffu2_prow_l_63"
+	}
+	text = {
+		trigger = { check_variable = { v = 64 } }
+		localization_key = "ffu2_prow_l_64"
+	}
+	text = {
+		trigger = { check_variable = { v = 65 } }
+		localization_key = "ffu2_prow_l_65"
+	}
+	text = {
+		trigger = { check_variable = { v = 66 } }
+		localization_key = "ffu2_prow_l_66"
+	}
+	text = {
+		trigger = { check_variable = { v = 67 } }
+		localization_key = "ffu2_prow_l_67"
+	}
+	text = {
+		trigger = { check_variable = { v = 68 } }
+		localization_key = "ffu2_prow_l_68"
+	}
+	text = {
+		trigger = { check_variable = { v = 69 } }
+		localization_key = "ffu2_prow_l_69"
+	}
+	text = {
+		trigger = { check_variable = { v = 70 } }
+		localization_key = "ffu2_prow_l_70"
+	}
+	text = {
+		trigger = { check_variable = { v = 71 } }
+		localization_key = "ffu2_prow_l_71"
+	}
+	text = {
+		trigger = { check_variable = { v = 72 } }
+		localization_key = "ffu2_prow_l_72"
+	}
+	text = {
+		trigger = { check_variable = { v = 73 } }
+		localization_key = "ffu2_prow_l_73"
+	}
+	text = {
+		trigger = { check_variable = { v = 74 } }
+		localization_key = "ffu2_prow_l_74"
+	}
+	text = {
+		trigger = { check_variable = { v = 75 } }
+		localization_key = "ffu2_prow_l_75"
+	}
+	text = {
+		trigger = { check_variable = { v = 76 } }
+		localization_key = "ffu2_prow_l_76"
+	}
+	text = {
+		trigger = { check_variable = { v = 77 } }
+		localization_key = "ffu2_prow_l_77"
+	}
+	text = {
+		trigger = { check_variable = { v = 78 } }
+		localization_key = "ffu2_prow_l_78"
+	}
+	text = {
+		trigger = { check_variable = { v = 79 } }
+		localization_key = "ffu2_prow_l_79"
+	}
+	text = {
+		trigger = { check_variable = { v = 80 } }
+		localization_key = "ffu2_prow_l_80"
+	}
+	text = {
+		trigger = { check_variable = { v = 81 } }
+		localization_key = "ffu2_prow_l_81"
+	}
+	text = {
+		trigger = { check_variable = { v = 82 } }
+		localization_key = "ffu2_prow_l_82"
+	}
+	text = {
+		trigger = { check_variable = { v = 83 } }
+		localization_key = "ffu2_prow_l_83"
+	}
+	text = {
+		trigger = { check_variable = { v = 84 } }
+		localization_key = "ffu2_prow_l_84"
+	}
+	text = {
+		trigger = { check_variable = { v = 85 } }
+		localization_key = "ffu2_prow_l_85"
+	}
+	text = {
+		trigger = { check_variable = { v = 86 } }
+		localization_key = "ffu2_prow_l_86"
+	}
+	text = {
+		trigger = { check_variable = { v = 87 } }
+		localization_key = "ffu2_prow_l_87"
+	}
+	text = {
+		trigger = { check_variable = { v = 88 } }
+		localization_key = "ffu2_prow_l_88"
+	}
+	text = {
+		trigger = { check_variable = { v = 89 } }
+		localization_key = "ffu2_prow_l_89"
+	}
+	text = {
+		trigger = { check_variable = { v = 90 } }
+		localization_key = "ffu2_prow_l_90"
+	}
+	text = {
+		trigger = { check_variable = { v = 91 } }
+		localization_key = "ffu2_prow_l_91"
+	}
+	text = {
+		trigger = { check_variable = { v = 92 } }
+		localization_key = "ffu2_prow_l_92"
+	}
+	text = {
+		trigger = { check_variable = { v = 93 } }
+		localization_key = "ffu2_prow_l_93"
+	}
+	text = {
+		trigger = { check_variable = { v = 94 } }
+		localization_key = "ffu2_prow_l_94"
+	}
+	text = {
+		trigger = { check_variable = { v = 95 } }
+		localization_key = "ffu2_prow_l_95"
+	}
+	text = {
+		trigger = { check_variable = { v = 96 } }
+		localization_key = "ffu2_prow_l_96"
+	}
+	text = {
+		trigger = { check_variable = { v = 97 } }
+		localization_key = "ffu2_prow_l_97"
+	}
+	text = {
+		trigger = { check_variable = { v = 98 } }
+		localization_key = "ffu2_prow_l_98"
+	}
+	text = {
+		trigger = { check_variable = { v = 99 } }
+		localization_key = "ffu2_prow_l_99"
+	}
+	text = {
+		trigger = { check_variable = { v = 100 } }
+		localization_key = "ffu2_prow_l_100"
+	}
+	text = {
+		trigger = { check_variable = { v = 101 } }
+		localization_key = "ffu2_prow_l_101"
+	}
+	text = {
+		trigger = { check_variable = { v = 102 } }
+		localization_key = "ffu2_prow_l_102"
+	}
+	text = {
+		trigger = { check_variable = { v = 103 } }
+		localization_key = "ffu2_prow_l_103"
+	}
+	text = {
+		trigger = { check_variable = { v = 104 } }
+		localization_key = "ffu2_prow_l_104"
+	}
+	text = {
+		trigger = { check_variable = { v = 105 } }
+		localization_key = "ffu2_prow_l_105"
+	}
+	text = {
+		trigger = { check_variable = { v = 106 } }
+		localization_key = "ffu2_prow_l_106"
+	}
+	text = {
+		trigger = { check_variable = { v = 107 } }
+		localization_key = "ffu2_prow_l_107"
+	}
+	text = {
+		trigger = { check_variable = { v = 108 } }
+		localization_key = "ffu2_prow_l_108"
+	}
+	text = {
+		trigger = { check_variable = { v = 109 } }
+		localization_key = "ffu2_prow_l_109"
+	}
+	text = {
+		trigger = { check_variable = { v = 110 } }
+		localization_key = "ffu2_prow_l_110"
+	}
+	text = {
+		trigger = { check_variable = { v = 111 } }
+		localization_key = "ffu2_prow_l_111"
+	}
+	text = {
+		trigger = { check_variable = { v = 112 } }
+		localization_key = "ffu2_prow_l_112"
+	}
+	text = {
+		trigger = { check_variable = { v = 113 } }
+		localization_key = "ffu2_prow_l_113"
+	}
+	text = {
+		trigger = { check_variable = { v = 114 } }
+		localization_key = "ffu2_prow_l_114"
+	}
+	text = {
+		trigger = { check_variable = { v = 115 } }
+		localization_key = "ffu2_prow_l_115"
+	}
+	text = {
+		trigger = { check_variable = { v = 116 } }
+		localization_key = "ffu2_prow_l_116"
+	}
+	text = {
+		trigger = { check_variable = { v = 117 } }
+		localization_key = "ffu2_prow_l_117"
+	}
+	text = {
+		trigger = { check_variable = { v = 118 } }
+		localization_key = "ffu2_prow_l_118"
+	}
+	text = {
+		trigger = { check_variable = { v = 119 } }
+		localization_key = "ffu2_prow_l_119"
+	}
+	text = {
+		trigger = { check_variable = { v = 120 } }
+		localization_key = "ffu2_prow_l_120"
+	}
+	text = {
+		trigger = { check_variable = { v = 121 } }
+		localization_key = "ffu2_prow_l_121"
+	}
+	text = {
+		trigger = { check_variable = { v = 122 } }
+		localization_key = "ffu2_prow_l_122"
+	}
+	text = {
+		trigger = { check_variable = { v = 123 } }
+		localization_key = "ffu2_prow_l_123"
+	}
+	text = {
+		trigger = { check_variable = { v = 124 } }
+		localization_key = "ffu2_prow_l_124"
+	}
+	text = {
+		trigger = { check_variable = { v = 125 } }
+		localization_key = "ffu2_prow_l_125"
+	}
+	text = {
+		trigger = { check_variable = { v = 126 } }
+		localization_key = "ffu2_prow_l_126"
+	}
+	text = {
+		trigger = { check_variable = { v = 127 } }
+		localization_key = "ffu2_prow_l_127"
+	}
+	text = {
+		trigger = { check_variable = { v = 128 } }
+		localization_key = "ffu2_prow_l_128"
+	}
+	text = {
+		trigger = { check_variable = { v = 129 } }
+		localization_key = "ffu2_prow_l_129"
+	}
+	text = {
+		trigger = { check_variable = { v = 130 } }
+		localization_key = "ffu2_prow_l_130"
+	}
+	text = {
+		trigger = { check_variable = { v = 131 } }
+		localization_key = "ffu2_prow_l_131"
+	}
+	text = {
+		trigger = { check_variable = { v = 132 } }
+		localization_key = "ffu2_prow_l_132"
+	}
+	text = {
+		trigger = { check_variable = { v = 133 } }
+		localization_key = "ffu2_prow_l_133"
+	}
+	text = {
+		trigger = { check_variable = { v = 134 } }
+		localization_key = "ffu2_prow_l_134"
+	}
+	text = {
+		trigger = { check_variable = { v = 135 } }
+		localization_key = "ffu2_prow_l_135"
+	}
+	text = {
+		trigger = { check_variable = { v = 136 } }
+		localization_key = "ffu2_prow_l_136"
+	}
+	text = {
+		trigger = { check_variable = { v = 137 } }
+		localization_key = "ffu2_prow_l_137"
+	}
+	text = {
+		trigger = { check_variable = { v = 138 } }
+		localization_key = "ffu2_prow_l_138"
+	}
+	text = {
+		trigger = { check_variable = { v = 139 } }
+		localization_key = "ffu2_prow_l_139"
+	}
+	text = {
+		trigger = { check_variable = { v = 140 } }
+		localization_key = "ffu2_prow_l_140"
+	}
+	text = {
+		trigger = { check_variable = { v = 141 } }
+		localization_key = "ffu2_prow_l_141"
+	}
+	text = {
+		trigger = { check_variable = { v = 142 } }
+		localization_key = "ffu2_prow_l_142"
+	}
+}
+
+defined_text = {
+	name = GetFfu2PreviewRowRight
+	text = {
+		trigger = { check_variable = { v = 54 } }
+		localization_key = "ffu2_prow_r_54"
+	}
+	text = {
+		trigger = { check_variable = { v = 55 } }
+		localization_key = "ffu2_prow_r_55"
+	}
+	text = {
+		trigger = { check_variable = { v = 56 } }
+		localization_key = "ffu2_prow_r_56"
+	}
+	text = {
+		trigger = { check_variable = { v = 57 } }
+		localization_key = "ffu2_prow_r_57"
+	}
+	text = {
+		trigger = { check_variable = { v = 58 } }
+		localization_key = "ffu2_prow_r_58"
+	}
+	text = {
+		trigger = { check_variable = { v = 59 } }
+		localization_key = "ffu2_prow_r_59"
+	}
+	text = {
+		trigger = { check_variable = { v = 60 } }
+		localization_key = "ffu2_prow_r_60"
+	}
+	text = {
+		trigger = { check_variable = { v = 61 } }
+		localization_key = "ffu2_prow_r_61"
+	}
+	text = {
+		trigger = { check_variable = { v = 62 } }
+		localization_key = "ffu2_prow_r_62"
+	}
+	text = {
+		trigger = { check_variable = { v = 63 } }
+		localization_key = "ffu2_prow_r_63"
+	}
+	text = {
+		trigger = { check_variable = { v = 64 } }
+		localization_key = "ffu2_prow_r_64"
+	}
+	text = {
+		trigger = { check_variable = { v = 65 } }
+		localization_key = "ffu2_prow_r_65"
+	}
+	text = {
+		trigger = { check_variable = { v = 66 } }
+		localization_key = "ffu2_prow_r_66"
+	}
+	text = {
+		trigger = { check_variable = { v = 67 } }
+		localization_key = "ffu2_prow_r_67"
+	}
+	text = {
+		trigger = { check_variable = { v = 68 } }
+		localization_key = "ffu2_prow_r_68"
+	}
+	text = {
+		trigger = { check_variable = { v = 69 } }
+		localization_key = "ffu2_prow_r_69"
+	}
+	text = {
+		trigger = { check_variable = { v = 70 } }
+		localization_key = "ffu2_prow_r_70"
+	}
+	text = {
+		trigger = { check_variable = { v = 71 } }
+		localization_key = "ffu2_prow_r_71"
+	}
+	text = {
+		trigger = { check_variable = { v = 72 } }
+		localization_key = "ffu2_prow_r_72"
+	}
+	text = {
+		trigger = { check_variable = { v = 73 } }
+		localization_key = "ffu2_prow_r_73"
+	}
+	text = {
+		trigger = { check_variable = { v = 74 } }
+		localization_key = "ffu2_prow_r_74"
+	}
+	text = {
+		trigger = { check_variable = { v = 75 } }
+		localization_key = "ffu2_prow_r_75"
+	}
+	text = {
+		trigger = { check_variable = { v = 76 } }
+		localization_key = "ffu2_prow_r_76"
+	}
+	text = {
+		trigger = { check_variable = { v = 77 } }
+		localization_key = "ffu2_prow_r_77"
+	}
+	text = {
+		trigger = { check_variable = { v = 78 } }
+		localization_key = "ffu2_prow_r_78"
+	}
+	text = {
+		trigger = { check_variable = { v = 79 } }
+		localization_key = "ffu2_prow_r_79"
+	}
+	text = {
+		trigger = { check_variable = { v = 80 } }
+		localization_key = "ffu2_prow_r_80"
+	}
+	text = {
+		trigger = { check_variable = { v = 81 } }
+		localization_key = "ffu2_prow_r_81"
+	}
+	text = {
+		trigger = { check_variable = { v = 82 } }
+		localization_key = "ffu2_prow_r_82"
+	}
+	text = {
+		trigger = { check_variable = { v = 83 } }
+		localization_key = "ffu2_prow_r_83"
+	}
+	text = {
+		trigger = { check_variable = { v = 84 } }
+		localization_key = "ffu2_prow_r_84"
+	}
+	text = {
+		trigger = { check_variable = { v = 85 } }
+		localization_key = "ffu2_prow_r_85"
+	}
+	text = {
+		trigger = { check_variable = { v = 86 } }
+		localization_key = "ffu2_prow_r_86"
+	}
+	text = {
+		trigger = { check_variable = { v = 87 } }
+		localization_key = "ffu2_prow_r_87"
+	}
+	text = {
+		trigger = { check_variable = { v = 88 } }
+		localization_key = "ffu2_prow_r_88"
+	}
+	text = {
+		trigger = { check_variable = { v = 89 } }
+		localization_key = "ffu2_prow_r_89"
+	}
+	text = {
+		trigger = { check_variable = { v = 90 } }
+		localization_key = "ffu2_prow_r_90"
+	}
+	text = {
+		trigger = { check_variable = { v = 91 } }
+		localization_key = "ffu2_prow_r_91"
+	}
+	text = {
+		trigger = { check_variable = { v = 92 } }
+		localization_key = "ffu2_prow_r_92"
+	}
+	text = {
+		trigger = { check_variable = { v = 93 } }
+		localization_key = "ffu2_prow_r_93"
+	}
+	text = {
+		trigger = { check_variable = { v = 94 } }
+		localization_key = "ffu2_prow_r_94"
+	}
+	text = {
+		trigger = { check_variable = { v = 95 } }
+		localization_key = "ffu2_prow_r_95"
+	}
+	text = {
+		trigger = { check_variable = { v = 96 } }
+		localization_key = "ffu2_prow_r_96"
+	}
+	text = {
+		trigger = { check_variable = { v = 97 } }
+		localization_key = "ffu2_prow_r_97"
+	}
+	text = {
+		trigger = { check_variable = { v = 98 } }
+		localization_key = "ffu2_prow_r_98"
+	}
+	text = {
+		trigger = { check_variable = { v = 99 } }
+		localization_key = "ffu2_prow_r_99"
+	}
+	text = {
+		trigger = { check_variable = { v = 100 } }
+		localization_key = "ffu2_prow_r_100"
+	}
+	text = {
+		trigger = { check_variable = { v = 101 } }
+		localization_key = "ffu2_prow_r_101"
+	}
+	text = {
+		trigger = { check_variable = { v = 102 } }
+		localization_key = "ffu2_prow_r_102"
+	}
+	text = {
+		trigger = { check_variable = { v = 103 } }
+		localization_key = "ffu2_prow_r_103"
+	}
+	text = {
+		trigger = { check_variable = { v = 104 } }
+		localization_key = "ffu2_prow_r_104"
+	}
+	text = {
+		trigger = { check_variable = { v = 105 } }
+		localization_key = "ffu2_prow_r_105"
+	}
+	text = {
+		trigger = { check_variable = { v = 106 } }
+		localization_key = "ffu2_prow_r_106"
+	}
+	text = {
+		trigger = { check_variable = { v = 107 } }
+		localization_key = "ffu2_prow_r_107"
+	}
+	text = {
+		trigger = { check_variable = { v = 108 } }
+		localization_key = "ffu2_prow_r_108"
+	}
+	text = {
+		trigger = { check_variable = { v = 109 } }
+		localization_key = "ffu2_prow_r_109"
+	}
+	text = {
+		trigger = { check_variable = { v = 110 } }
+		localization_key = "ffu2_prow_r_110"
+	}
+	text = {
+		trigger = { check_variable = { v = 111 } }
+		localization_key = "ffu2_prow_r_111"
+	}
+	text = {
+		trigger = { check_variable = { v = 112 } }
+		localization_key = "ffu2_prow_r_112"
+	}
+	text = {
+		trigger = { check_variable = { v = 113 } }
+		localization_key = "ffu2_prow_r_113"
+	}
+	text = {
+		trigger = { check_variable = { v = 114 } }
+		localization_key = "ffu2_prow_r_114"
+	}
+	text = {
+		trigger = { check_variable = { v = 115 } }
+		localization_key = "ffu2_prow_r_115"
+	}
+	text = {
+		trigger = { check_variable = { v = 116 } }
+		localization_key = "ffu2_prow_r_116"
+	}
+	text = {
+		trigger = { check_variable = { v = 117 } }
+		localization_key = "ffu2_prow_r_117"
+	}
+	text = {
+		trigger = { check_variable = { v = 118 } }
+		localization_key = "ffu2_prow_r_118"
+	}
+	text = {
+		trigger = { check_variable = { v = 119 } }
+		localization_key = "ffu2_prow_r_119"
+	}
+	text = {
+		trigger = { check_variable = { v = 120 } }
+		localization_key = "ffu2_prow_r_120"
+	}
+	text = {
+		trigger = { check_variable = { v = 121 } }
+		localization_key = "ffu2_prow_r_121"
+	}
+	text = {
+		trigger = { check_variable = { v = 122 } }
+		localization_key = "ffu2_prow_r_122"
+	}
+	text = {
+		trigger = { check_variable = { v = 123 } }
+		localization_key = "ffu2_prow_r_123"
+	}
+	text = {
+		trigger = { check_variable = { v = 124 } }
+		localization_key = "ffu2_prow_r_124"
+	}
+	text = {
+		trigger = { check_variable = { v = 125 } }
+		localization_key = "ffu2_prow_r_125"
+	}
+	text = {
+		trigger = { check_variable = { v = 126 } }
+		localization_key = "ffu2_prow_r_126"
+	}
+	text = {
+		trigger = { check_variable = { v = 127 } }
+		localization_key = "ffu2_prow_r_127"
+	}
+	text = {
+		trigger = { check_variable = { v = 128 } }
+		localization_key = "ffu2_prow_r_128"
+	}
+	text = {
+		trigger = { check_variable = { v = 129 } }
+		localization_key = "ffu2_prow_r_129"
+	}
+	text = {
+		trigger = { check_variable = { v = 130 } }
+		localization_key = "ffu2_prow_r_130"
+	}
+	text = {
+		trigger = { check_variable = { v = 131 } }
+		localization_key = "ffu2_prow_r_131"
+	}
+	text = {
+		trigger = { check_variable = { v = 132 } }
+		localization_key = "ffu2_prow_r_132"
+	}
+	text = {
+		trigger = { check_variable = { v = 133 } }
+		localization_key = "ffu2_prow_r_133"
+	}
+	text = {
+		trigger = { check_variable = { v = 134 } }
+		localization_key = "ffu2_prow_r_134"
+	}
+	text = {
+		trigger = { check_variable = { v = 135 } }
+		localization_key = "ffu2_prow_r_135"
+	}
+	text = {
+		trigger = { check_variable = { v = 136 } }
+		localization_key = "ffu2_prow_r_136"
+	}
+	text = {
+		trigger = { check_variable = { v = 137 } }
+		localization_key = "ffu2_prow_r_137"
+	}
+	text = {
+		trigger = { check_variable = { v = 138 } }
+		localization_key = "ffu2_prow_r_138"
+	}
+	text = {
+		trigger = { check_variable = { v = 139 } }
+		localization_key = "ffu2_prow_r_139"
+	}
+	text = {
+		trigger = { check_variable = { v = 140 } }
+		localization_key = "ffu2_prow_r_140"
+	}
+	text = {
+		trigger = { check_variable = { v = 141 } }
+		localization_key = "ffu2_prow_r_141"
+	}
+	text = {
+		trigger = { check_variable = { v = 142 } }
+		localization_key = "ffu2_prow_r_142"
+	}
+}
+
+defined_text = {
+	name = GetFfu2SelectedDocBtnText
+	text = {
+		trigger = { check_variable = { ffu2_selected_doc_cost < 1 } }
+		localization_key = "FFU2_UNLOCK_BTN_FREE"
+	}
+	text = {
+		localization_key = "FFU2_UNLOCK_BTN_XP"
+	}
+}
+
+defined_text = {
+	name = GetFfu2SelectedDocUnlockTt
+	text = {
+		trigger = { check_variable = { ffu2_selected_doc_id = 1 } }
+		localization_key = "[GetFfu2DocBtnTt_ww1_infantry]"
+	}
+	text = {
+		trigger = { check_variable = { ffu2_selected_doc_id = 2 } }
+		localization_key = "[GetFfu2DocBtnTt_infantry_charge]"
+	}
+	text = {
+		trigger = { check_variable = { ffu2_selected_doc_id = 3 } }
+		localization_key = "[GetFfu2DocBtnTt_small_unit_raids]"
+	}
+	text = {
+		trigger = { check_variable = { ffu2_selected_doc_id = 4 } }
+		localization_key = "[GetFfu2DocBtnTt_dispersed_infantry_attacks]"
+	}
+	text = {
+		trigger = { check_variable = { ffu2_selected_doc_id = 5 } }
+		localization_key = "[GetFfu2DocBtnTt_infiltration_attacks]"
+	}
+	text = {
+		trigger = { check_variable = { ffu2_selected_doc_id = 6 } }
+		localization_key = "[GetFfu2DocBtnTt_night_patrols]"
+	}
+	text = {
+		trigger = { check_variable = { ffu2_selected_doc_id = 7 } }
+		localization_key = "[GetFfu2DocBtnTt_stormtroopers_land]"
+	}
+	text = {
+		trigger = { check_variable = { ffu2_selected_doc_id = 8 } }
+		localization_key = "[GetFfu2DocBtnTt_complex_trench_systems]"
+	}
+	text = {
+		trigger = { check_variable = { ffu2_selected_doc_id = 9 } }
+		localization_key = "[GetFfu2DocBtnTt_offensive_trenches]"
+	}
+	text = {
+		trigger = { check_variable = { ffu2_selected_doc_id = 10 } }
+		localization_key = "[GetFfu2DocBtnTt_defensive_trenches]"
+	}
+	text = {
+		trigger = { check_variable = { ffu2_selected_doc_id = 11 } }
+		localization_key = "[GetFfu2DocBtnTt_WW1_air_power]"
+	}
+	text = {
+		trigger = { check_variable = { ffu2_selected_doc_id = 12 } }
+		localization_key = "[GetFfu2DocBtnTt_reserve_trenches]"
+	}
+	text = {
+		trigger = { check_variable = { ffu2_selected_doc_id = 13 } }
+		localization_key = "[GetFfu2DocBtnTt_communication_trenches]"
+	}
+	text = {
+		trigger = { check_variable = { ffu2_selected_doc_id = 14 } }
+		localization_key = "[GetFfu2DocBtnTt_WW1_air_ground]"
+	}
+	text = {
+		trigger = { check_variable = { ffu2_selected_doc_id = 15 } }
+		localization_key = "[GetFfu2DocBtnTt_logistics_trenches]"
+	}
+	text = {
+		trigger = { check_variable = { ffu2_selected_doc_id = 16 } }
+		localization_key = "[GetFfu2DocBtnTt_barbed_wire]"
+	}
+	text = {
+		trigger = { check_variable = { ffu2_selected_doc_id = 17 } }
+		localization_key = "[GetFfu2DocBtnTt_pillboxes]"
+	}
+	text = {
+		trigger = { check_variable = { ffu2_selected_doc_id = 18 } }
+		localization_key = "[GetFfu2DocBtnTt_sniper_pits]"
+	}
+	text = {
+		trigger = { check_variable = { ffu2_selected_doc_id = 19 } }
+		localization_key = "[GetFfu2DocBtnTt_nomans_land_saps]"
+	}
+	text = {
+		trigger = { check_variable = { ffu2_selected_doc_id = 20 } }
+		localization_key = "[GetFfu2DocBtnTt_tunnel_mines]"
+	}
+	text = {
+		trigger = { check_variable = { ffu2_selected_doc_id = 21 } }
+		localization_key = "[GetFfu2DocBtnTt_fortress_trenches]"
+	}
+	text = {
+		trigger = { check_variable = { ffu2_selected_doc_id = 22 } }
+		localization_key = "[GetFfu2DocBtnTt_basic_MG_defences]"
+	}
+	text = {
+		trigger = { check_variable = { ffu2_selected_doc_id = 23 } }
+		localization_key = "[GetFfu2DocBtnTt_multiple_MG_nests]"
+	}
+	text = {
+		trigger = { check_variable = { ffu2_selected_doc_id = 24 } }
+		localization_key = "[GetFfu2DocBtnTt_enfilade_MG_fire_fields]"
+	}
+	text = {
+		trigger = { check_variable = { ffu2_selected_doc_id = 25 } }
+		localization_key = "[GetFfu2DocBtnTt_infantry_MG_coordination]"
+	}
+	text = {
+		trigger = { check_variable = { ffu2_selected_doc_id = 26 } }
+		localization_key = "[GetFfu2DocBtnTt_MG_support_infantry_doctrine]"
+	}
+	text = {
+		trigger = { check_variable = { ffu2_selected_doc_id = 27 } }
+		localization_key = "[GetFfu2DocBtnTt_Infantry_support_MG_doctrine]"
+	}
+	text = {
+		trigger = { check_variable = { ffu2_selected_doc_id = 28 } }
+		localization_key = "[GetFfu2DocBtnTt_ww1_artillery]"
+	}
+	text = {
+		trigger = { check_variable = { ffu2_selected_doc_id = 29 } }
+		localization_key = "[GetFfu2DocBtnTt_artillery_concentration]"
+	}
+	text = {
+		trigger = { check_variable = { ffu2_selected_doc_id = 30 } }
+		localization_key = "[GetFfu2DocBtnTt_ww1_airdoctrine]"
+	}
+	text = {
+		trigger = { check_variable = { ffu2_selected_doc_id = 31 } }
+		localization_key = "[GetFfu2DocBtnTt_offensive_prep_fire]"
+	}
+	text = {
+		trigger = { check_variable = { ffu2_selected_doc_id = 32 } }
+		localization_key = "[GetFfu2DocBtnTt_continuous_fire]"
+	}
+	text = {
+		trigger = { check_variable = { ffu2_selected_doc_id = 33 } }
+		localization_key = "[GetFfu2DocBtnTt_harassment_fire]"
+	}
+	text = {
+		trigger = { check_variable = { ffu2_selected_doc_id = 34 } }
+		localization_key = "[GetFfu2DocBtnTt_rear_area_bombardment]"
+	}
+	text = {
+		trigger = { check_variable = { ffu2_selected_doc_id = 35 } }
+		localization_key = "[GetFfu2DocBtnTt_dummy_barrage]"
+	}
+	text = {
+		trigger = { check_variable = { ffu2_selected_doc_id = 36 } }
+		localization_key = "[GetFfu2DocBtnTt_standing_barrage]"
+	}
+	text = {
+		trigger = { check_variable = { ffu2_selected_doc_id = 37 } }
+		localization_key = "[GetFfu2DocBtnTt_box_barrage]"
+	}
+	text = {
+		trigger = { check_variable = { ffu2_selected_doc_id = 38 } }
+		localization_key = "[GetFfu2DocBtnTt_block_barrage]"
+	}
+	text = {
+		trigger = { check_variable = { ffu2_selected_doc_id = 39 } }
+		localization_key = "[GetFfu2DocBtnTt_creeping_barrage]"
+	}
+	text = {
+		trigger = { check_variable = { ffu2_selected_doc_id = 40 } }
+		localization_key = "[GetFfu2DocBtnTt_rolling_barrage]"
+	}
+	text = {
+		trigger = { check_variable = { ffu2_selected_doc_id = 41 } }
+		localization_key = "[GetFfu2DocBtnTt_artillery_observers]"
+	}
+	text = {
+		trigger = { check_variable = { ffu2_selected_doc_id = 42 } }
+		localization_key = "[GetFfu2DocBtnTt_balloon_observers]"
+	}
+	text = {
+		trigger = { check_variable = { ffu2_selected_doc_id = 43 } }
+		localization_key = "[GetFfu2DocBtnTt_aircraft_observers]"
+	}
+	text = {
+		trigger = { check_variable = { ffu2_selected_doc_id = 44 } }
+		localization_key = "[GetFfu2DocBtnTt_WW1_air_control]"
+	}
+	text = {
+		trigger = { check_variable = { ffu2_selected_doc_id = 45 } }
+		localization_key = "[GetFfu2DocBtnTt_foot_runners]"
+	}
+	text = {
+		trigger = { check_variable = { ffu2_selected_doc_id = 46 } }
+		localization_key = "[GetFfu2DocBtnTt_carrier_pidgeons]"
+	}
+	text = {
+		trigger = { check_variable = { ffu2_selected_doc_id = 47 } }
+		localization_key = "[GetFfu2DocBtnTt_telephone_communications]"
+	}
+	text = {
+		trigger = { check_variable = { ffu2_selected_doc_id = 48 } }
+		localization_key = "[GetFfu2DocBtnTt_WW1_air_bomb]"
+	}
+	text = {
+		trigger = { check_variable = { ffu2_selected_doc_id = 49 } }
+		localization_key = "[GetFfu2DocBtnTt_mobile_doctrines]"
+	}
+	text = {
+		trigger = { check_variable = { ffu2_selected_doc_id = 50 } }
+		localization_key = "[GetFfu2DocBtnTt_cavalry_charges]"
+	}
+	text = {
+		trigger = { check_variable = { ffu2_selected_doc_id = 51 } }
+		localization_key = "[GetFfu2DocBtnTt_cavalry_dismounting]"
+	}
+	text = {
+		trigger = { check_variable = { ffu2_selected_doc_id = 52 } }
+		localization_key = "[GetFfu2DocBtnTt_cavalry_exploitation]"
+	}
+	text = {
+		trigger = { check_variable = { ffu2_selected_doc_id = 53 } }
+		localization_key = "[GetFfu2DocBtnTt_armor_support]"
+	}
+	text = {
+		trigger = { check_variable = { ffu2_selected_doc_id = 54 } }
+		localization_key = "[GetFfu2DocBtnTt_infantry_tank_coordination]"
+	}
+	text = {
+		trigger = { check_variable = { ffu2_selected_doc_id = 55 } }
+		localization_key = "[GetFfu2DocBtnTt_infantry_tank_artillery_coordination]"
+	}
+	text = {
+		trigger = { check_variable = { ffu2_selected_doc_id = 56 } }
+		localization_key = "[GetFfu2DocBtnTt_anti_tank_traps]"
+	}
+	text = {
+		trigger = { check_variable = { ffu2_selected_doc_id = 57 } }
+		localization_key = "[GetFfu2DocBtnTt_infantry_AT_defences]"
+	}
+	text = {
+		trigger = { check_variable = { ffu2_selected_doc_id = 58 } }
+		localization_key = "[GetFfu2DocBtnTt_tactics_start_tech]"
+	}
+	text = {
+		trigger = { check_variable = { ffu2_selected_doc_id = 59 } }
+		localization_key = "[GetFfu2DocBtnTt_offencive_tactic_1]"
+	}
+	text = {
+		trigger = { check_variable = { ffu2_selected_doc_id = 60 } }
+		localization_key = "[GetFfu2DocBtnTt_offencive_tactic_2]"
+	}
+	text = {
+		trigger = { check_variable = { ffu2_selected_doc_id = 61 } }
+		localization_key = "[GetFfu2DocBtnTt_offencive_tactic_3]"
+	}
+	text = {
+		trigger = { check_variable = { ffu2_selected_doc_id = 62 } }
+		localization_key = "[GetFfu2DocBtnTt_offencive_tactic_4]"
+	}
+	text = {
+		trigger = { check_variable = { ffu2_selected_doc_id = 63 } }
+		localization_key = "[GetFfu2DocBtnTt_defencive_tactic_1]"
+	}
+	text = {
+		trigger = { check_variable = { ffu2_selected_doc_id = 64 } }
+		localization_key = "[GetFfu2DocBtnTt_defencive_tactic_2]"
+	}
+	text = {
+		trigger = { check_variable = { ffu2_selected_doc_id = 65 } }
+		localization_key = "[GetFfu2DocBtnTt_defencive_tactic_3]"
+	}
+	text = {
+		trigger = { check_variable = { ffu2_selected_doc_id = 66 } }
+		localization_key = "[GetFfu2DocBtnTt_defencive_tactic_4]"
+	}
+	text = {
+		trigger = { check_variable = { ffu2_selected_doc_id = 67 } }
+		localization_key = "[GetFfu2DocBtnTt_ultimate_tactic]"
+	}
+	text = {
+		trigger = { check_variable = { ffu2_selected_doc_id = 68 } }
+		localization_key = "[GetFfu2DocBtnTt_armored_car_recon]"
+	}
+	text = {
+		trigger = { check_variable = { ffu2_selected_doc_id = 69 } }
+		localization_key = "[GetFfu2DocBtnTt_motorcycle_liaison]"
+	}
+	text = {
+		trigger = { check_variable = { ffu2_selected_doc_id = 70 } }
+		localization_key = "[GetFfu2DocBtnTt_staff_officer_vehicles]"
+	}
+	text = {
+		trigger = { check_variable = { ffu2_selected_doc_id = 71 } }
+		localization_key = "[GetFfu2DocBtnTt_ww1_battlefield_support]"
+	}
+	text = {
+		trigger = { check_variable = { ffu2_selected_doc_id = 72 } }
+		localization_key = "[GetFfu2DocBtnTt_battlefield_commissions]"
+	}
+	text = {
+		trigger = { check_variable = { ffu2_selected_doc_id = 73 } }
+		localization_key = "[GetFfu2DocBtnTt_weather_reporting]"
+	}
+	text = {
+		trigger = { check_variable = { ffu2_selected_doc_id = 74 } }
+		localization_key = "[GetFfu2DocBtnTt_WW1_air_naval]"
+	}
+	text = {
+		trigger = { check_variable = { ffu2_selected_doc_id = 75 } }
+		localization_key = "[GetFfu2DocBtnTt_terrain_mapping]"
+	}
+	text = {
+		trigger = { check_variable = { ffu2_selected_doc_id = 76 } }
+		localization_key = "[GetFfu2DocBtnTt_WW1_air_survey]"
+	}
+	text = {
+		trigger = { check_variable = { ffu2_selected_doc_id = 77 } }
+		localization_key = "[GetFfu2DocBtnTt_ww1_airdoctrine_6]"
+	}
+	text = {
+		trigger = { check_variable = { ffu2_selected_doc_id = 78 } }
+		localization_key = "[GetFfu2DocBtnTt_camouflage_positions]"
+	}
+	text = {
+		trigger = { check_variable = { ffu2_selected_doc_id = 79 } }
+		localization_key = "[GetFfu2DocBtnTt_AA_positions]"
+	}
+	text = {
+		trigger = { check_variable = { ffu2_selected_doc_id = 80 } }
+		localization_key = "[GetFfu2DocBtnTt_first_aid_stations]"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocStatus_ww1_infantry
+	text = {
+		trigger = { has_tech = ww1_infantry }
+		localization_key = "FFU2_DOC_STATUS_RESEARCHED"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "ffu2_doc_st_noxp_50"
+	}
+	text = {
+		localization_key = "ffu2_doc_st_ready_50"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocBtnTt_ww1_infantry
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "RESEARCH_NOT_ENOUGH_XP_TO_UNLOCK"
+	}
+	text = {
+		localization_key = "ffu2_doc_btn_ok_ww1_infantry"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocStatus_infantry_charge
+	text = {
+		trigger = { has_tech = infantry_charge }
+		localization_key = "FFU2_DOC_STATUS_RESEARCHED"
+	}
+	text = {
+		trigger = { NOT = { has_tech = ww1_infantry } }
+		localization_key = "ffu2_doc_st_req_infantry_charge"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "ffu2_doc_st_noxp_50"
+	}
+	text = {
+		localization_key = "ffu2_doc_st_ready_50"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocBtnTt_infantry_charge
+	text = {
+		trigger = { NOT = { has_tech = ww1_infantry } }
+		localization_key = "ffu2_doc_btn_req_infantry_charge"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "RESEARCH_NOT_ENOUGH_XP_TO_UNLOCK"
+	}
+	text = {
+		localization_key = "ffu2_doc_btn_ok_infantry_charge"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocStatus_small_unit_raids
+	text = {
+		trigger = { has_tech = small_unit_raids }
+		localization_key = "FFU2_DOC_STATUS_RESEARCHED"
+	}
+	text = {
+		trigger = { NOT = { has_tech = infantry_charge } }
+		localization_key = "ffu2_doc_st_req_small_unit_raids"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "ffu2_doc_st_noxp_50"
+	}
+	text = {
+		localization_key = "ffu2_doc_st_ready_50"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocBtnTt_small_unit_raids
+	text = {
+		trigger = { NOT = { has_tech = infantry_charge } }
+		localization_key = "ffu2_doc_btn_req_small_unit_raids"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "RESEARCH_NOT_ENOUGH_XP_TO_UNLOCK"
+	}
+	text = {
+		localization_key = "ffu2_doc_btn_ok_small_unit_raids"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocStatus_dispersed_infantry_attacks
+	text = {
+		trigger = { has_tech = dispersed_infantry_attacks }
+		localization_key = "FFU2_DOC_STATUS_RESEARCHED"
+	}
+	text = {
+		trigger = { NOT = { has_tech = infantry_charge } }
+		localization_key = "ffu2_doc_st_req_dispersed_infantry_attacks"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "ffu2_doc_st_noxp_50"
+	}
+	text = {
+		localization_key = "ffu2_doc_st_ready_50"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocBtnTt_dispersed_infantry_attacks
+	text = {
+		trigger = { NOT = { has_tech = infantry_charge } }
+		localization_key = "ffu2_doc_btn_req_dispersed_infantry_attacks"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "RESEARCH_NOT_ENOUGH_XP_TO_UNLOCK"
+	}
+	text = {
+		localization_key = "ffu2_doc_btn_ok_dispersed_infantry_attacks"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocStatus_infiltration_attacks
+	text = {
+		trigger = { has_tech = infiltration_attacks }
+		localization_key = "FFU2_DOC_STATUS_RESEARCHED"
+	}
+	text = {
+		trigger = { NOT = { has_tech = dispersed_infantry_attacks } }
+		localization_key = "ffu2_doc_st_req_infiltration_attacks"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "ffu2_doc_st_noxp_50"
+	}
+	text = {
+		localization_key = "ffu2_doc_st_ready_50"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocBtnTt_infiltration_attacks
+	text = {
+		trigger = { NOT = { has_tech = dispersed_infantry_attacks } }
+		localization_key = "ffu2_doc_btn_req_infiltration_attacks"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "RESEARCH_NOT_ENOUGH_XP_TO_UNLOCK"
+	}
+	text = {
+		localization_key = "ffu2_doc_btn_ok_infiltration_attacks"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocStatus_night_patrols
+	text = {
+		trigger = { has_tech = night_patrols }
+		localization_key = "FFU2_DOC_STATUS_RESEARCHED"
+	}
+	text = {
+		trigger = { NOT = { has_tech = infiltration_attacks } }
+		localization_key = "ffu2_doc_st_req_night_patrols"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "ffu2_doc_st_noxp_50"
+	}
+	text = {
+		localization_key = "ffu2_doc_st_ready_50"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocBtnTt_night_patrols
+	text = {
+		trigger = { NOT = { has_tech = infiltration_attacks } }
+		localization_key = "ffu2_doc_btn_req_night_patrols"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "RESEARCH_NOT_ENOUGH_XP_TO_UNLOCK"
+	}
+	text = {
+		localization_key = "ffu2_doc_btn_ok_night_patrols"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocStatus_stormtroopers_land
+	text = {
+		trigger = { has_tech = stormtroopers_land }
+		localization_key = "FFU2_DOC_STATUS_RESEARCHED"
+	}
+	text = {
+		trigger = { NOT = { has_tech = night_patrols } }
+		localization_key = "ffu2_doc_st_req_stormtroopers_land"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "ffu2_doc_st_noxp_50"
+	}
+	text = {
+		localization_key = "ffu2_doc_st_ready_50"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocBtnTt_stormtroopers_land
+	text = {
+		trigger = { NOT = { has_tech = night_patrols } }
+		localization_key = "ffu2_doc_btn_req_stormtroopers_land"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "RESEARCH_NOT_ENOUGH_XP_TO_UNLOCK"
+	}
+	text = {
+		localization_key = "ffu2_doc_btn_ok_stormtroopers_land"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocStatus_complex_trench_systems
+	text = {
+		trigger = { has_tech = complex_trench_systems }
+		localization_key = "FFU2_DOC_STATUS_RESEARCHED"
+	}
+	text = {
+		trigger = { NOT = { date > 1914.12.1 } }
+		localization_key = "ffu2_doc_st_date_complex_trench_systems"
+	}
+	text = {
+		localization_key = "ffu2_doc_st_ready_0"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocBtnTt_complex_trench_systems
+	text = {
+		trigger = { NOT = { date > 1914.12.1 } }
+		localization_key = "ffu2_doc_btn_date_complex_trench_systems"
+	}
+	text = {
+		localization_key = "ffu2_doc_btn_ok_complex_trench_systems"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocStatus_offensive_trenches
+	text = {
+		trigger = { has_tech = offensive_trenches }
+		localization_key = "FFU2_DOC_STATUS_RESEARCHED"
+	}
+	text = {
+		trigger = { NOT = { has_tech = complex_trench_systems } }
+		localization_key = "ffu2_doc_st_req_offensive_trenches"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "ffu2_doc_st_noxp_50"
+	}
+	text = {
+		localization_key = "ffu2_doc_st_ready_50"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocBtnTt_offensive_trenches
+	text = {
+		trigger = { NOT = { has_tech = complex_trench_systems } }
+		localization_key = "ffu2_doc_btn_req_offensive_trenches"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "RESEARCH_NOT_ENOUGH_XP_TO_UNLOCK"
+	}
+	text = {
+		localization_key = "ffu2_doc_btn_ok_offensive_trenches"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocStatus_defensive_trenches
+	text = {
+		trigger = { has_tech = defensive_trenches }
+		localization_key = "FFU2_DOC_STATUS_RESEARCHED"
+	}
+	text = {
+		trigger = { NOT = { has_tech = complex_trench_systems } }
+		localization_key = "ffu2_doc_st_req_defensive_trenches"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "ffu2_doc_st_noxp_50"
+	}
+	text = {
+		localization_key = "ffu2_doc_st_ready_50"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocBtnTt_defensive_trenches
+	text = {
+		trigger = { NOT = { has_tech = complex_trench_systems } }
+		localization_key = "ffu2_doc_btn_req_defensive_trenches"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "RESEARCH_NOT_ENOUGH_XP_TO_UNLOCK"
+	}
+	text = {
+		localization_key = "ffu2_doc_btn_ok_defensive_trenches"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocStatus_WW1_air_power
+	text = {
+		trigger = { has_tech = WW1_air_power }
+		localization_key = "FFU2_DOC_STATUS_RESEARCHED"
+	}
+	text = {
+		trigger = { NOT = { has_tech = defensive_trenches } }
+		localization_key = "ffu2_doc_st_req_WW1_air_power"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "ffu2_doc_st_noxp_50"
+	}
+	text = {
+		localization_key = "ffu2_doc_st_ready_50"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocBtnTt_WW1_air_power
+	text = {
+		trigger = { NOT = { has_tech = defensive_trenches } }
+		localization_key = "ffu2_doc_btn_req_WW1_air_power"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "RESEARCH_NOT_ENOUGH_XP_TO_UNLOCK"
+	}
+	text = {
+		localization_key = "ffu2_doc_btn_ok_WW1_air_power"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocStatus_reserve_trenches
+	text = {
+		trigger = { has_tech = reserve_trenches }
+		localization_key = "FFU2_DOC_STATUS_RESEARCHED"
+	}
+	text = {
+		trigger = { NOT = { has_tech = complex_trench_systems } }
+		localization_key = "ffu2_doc_st_req_reserve_trenches"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "ffu2_doc_st_noxp_50"
+	}
+	text = {
+		localization_key = "ffu2_doc_st_ready_50"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocBtnTt_reserve_trenches
+	text = {
+		trigger = { NOT = { has_tech = complex_trench_systems } }
+		localization_key = "ffu2_doc_btn_req_reserve_trenches"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "RESEARCH_NOT_ENOUGH_XP_TO_UNLOCK"
+	}
+	text = {
+		localization_key = "ffu2_doc_btn_ok_reserve_trenches"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocStatus_communication_trenches
+	text = {
+		trigger = { has_tech = communication_trenches }
+		localization_key = "FFU2_DOC_STATUS_RESEARCHED"
+	}
+	text = {
+		trigger = { NOT = { has_tech = complex_trench_systems } }
+		localization_key = "ffu2_doc_st_req_communication_trenches"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "ffu2_doc_st_noxp_50"
+	}
+	text = {
+		localization_key = "ffu2_doc_st_ready_50"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocBtnTt_communication_trenches
+	text = {
+		trigger = { NOT = { has_tech = complex_trench_systems } }
+		localization_key = "ffu2_doc_btn_req_communication_trenches"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "RESEARCH_NOT_ENOUGH_XP_TO_UNLOCK"
+	}
+	text = {
+		localization_key = "ffu2_doc_btn_ok_communication_trenches"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocStatus_WW1_air_ground
+	text = {
+		trigger = { has_tech = WW1_air_ground }
+		localization_key = "FFU2_DOC_STATUS_RESEARCHED"
+	}
+	text = {
+		trigger = { NOT = { has_tech = communication_trenches } }
+		localization_key = "ffu2_doc_st_req_WW1_air_ground"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "ffu2_doc_st_noxp_50"
+	}
+	text = {
+		localization_key = "ffu2_doc_st_ready_50"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocBtnTt_WW1_air_ground
+	text = {
+		trigger = { NOT = { has_tech = communication_trenches } }
+		localization_key = "ffu2_doc_btn_req_WW1_air_ground"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "RESEARCH_NOT_ENOUGH_XP_TO_UNLOCK"
+	}
+	text = {
+		localization_key = "ffu2_doc_btn_ok_WW1_air_ground"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocStatus_logistics_trenches
+	text = {
+		trigger = { has_tech = logistics_trenches }
+		localization_key = "FFU2_DOC_STATUS_RESEARCHED"
+	}
+	text = {
+		trigger = { NOT = { has_tech = complex_trench_systems } }
+		localization_key = "ffu2_doc_st_req_logistics_trenches"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "ffu2_doc_st_noxp_50"
+	}
+	text = {
+		localization_key = "ffu2_doc_st_ready_50"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocBtnTt_logistics_trenches
+	text = {
+		trigger = { NOT = { has_tech = complex_trench_systems } }
+		localization_key = "ffu2_doc_btn_req_logistics_trenches"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "RESEARCH_NOT_ENOUGH_XP_TO_UNLOCK"
+	}
+	text = {
+		localization_key = "ffu2_doc_btn_ok_logistics_trenches"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocStatus_barbed_wire
+	text = {
+		trigger = { has_tech = barbed_wire }
+		localization_key = "FFU2_DOC_STATUS_RESEARCHED"
+	}
+	text = {
+		trigger = { NOT = { has_tech = WW1_air_power } }
+		localization_key = "ffu2_doc_st_req_barbed_wire"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "ffu2_doc_st_noxp_50"
+	}
+	text = {
+		localization_key = "ffu2_doc_st_ready_50"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocBtnTt_barbed_wire
+	text = {
+		trigger = { NOT = { has_tech = WW1_air_power } }
+		localization_key = "ffu2_doc_btn_req_barbed_wire"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "RESEARCH_NOT_ENOUGH_XP_TO_UNLOCK"
+	}
+	text = {
+		localization_key = "ffu2_doc_btn_ok_barbed_wire"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocStatus_pillboxes
+	text = {
+		trigger = { has_tech = pillboxes }
+		localization_key = "FFU2_DOC_STATUS_RESEARCHED"
+	}
+	text = {
+		trigger = { NOT = { has_tech = barbed_wire } }
+		localization_key = "ffu2_doc_st_req_pillboxes"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "ffu2_doc_st_noxp_50"
+	}
+	text = {
+		localization_key = "ffu2_doc_st_ready_50"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocBtnTt_pillboxes
+	text = {
+		trigger = { NOT = { has_tech = barbed_wire } }
+		localization_key = "ffu2_doc_btn_req_pillboxes"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "RESEARCH_NOT_ENOUGH_XP_TO_UNLOCK"
+	}
+	text = {
+		localization_key = "ffu2_doc_btn_ok_pillboxes"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocStatus_sniper_pits
+	text = {
+		trigger = { has_tech = sniper_pits }
+		localization_key = "FFU2_DOC_STATUS_RESEARCHED"
+	}
+	text = {
+		trigger = { NOT = { has_tech = WW1_air_power } }
+		localization_key = "ffu2_doc_st_req_sniper_pits"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "ffu2_doc_st_noxp_50"
+	}
+	text = {
+		localization_key = "ffu2_doc_st_ready_50"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocBtnTt_sniper_pits
+	text = {
+		trigger = { NOT = { has_tech = WW1_air_power } }
+		localization_key = "ffu2_doc_btn_req_sniper_pits"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "RESEARCH_NOT_ENOUGH_XP_TO_UNLOCK"
+	}
+	text = {
+		localization_key = "ffu2_doc_btn_ok_sniper_pits"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocStatus_nomans_land_saps
+	text = {
+		trigger = { has_tech = nomans_land_saps }
+		localization_key = "FFU2_DOC_STATUS_RESEARCHED"
+	}
+	text = {
+		trigger = { NOT = { has_tech = offensive_trenches } }
+		localization_key = "ffu2_doc_st_req_nomans_land_saps"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "ffu2_doc_st_noxp_50"
+	}
+	text = {
+		localization_key = "ffu2_doc_st_ready_50"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocBtnTt_nomans_land_saps
+	text = {
+		trigger = { NOT = { has_tech = offensive_trenches } }
+		localization_key = "ffu2_doc_btn_req_nomans_land_saps"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "RESEARCH_NOT_ENOUGH_XP_TO_UNLOCK"
+	}
+	text = {
+		localization_key = "ffu2_doc_btn_ok_nomans_land_saps"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocStatus_tunnel_mines
+	text = {
+		trigger = { has_tech = tunnel_mines }
+		localization_key = "FFU2_DOC_STATUS_RESEARCHED"
+	}
+	text = {
+		trigger = { NOT = { has_tech = nomans_land_saps } }
+		localization_key = "ffu2_doc_st_req_tunnel_mines"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "ffu2_doc_st_noxp_50"
+	}
+	text = {
+		localization_key = "ffu2_doc_st_ready_50"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocBtnTt_tunnel_mines
+	text = {
+		trigger = { NOT = { has_tech = nomans_land_saps } }
+		localization_key = "ffu2_doc_btn_req_tunnel_mines"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "RESEARCH_NOT_ENOUGH_XP_TO_UNLOCK"
+	}
+	text = {
+		localization_key = "ffu2_doc_btn_ok_tunnel_mines"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocStatus_fortress_trenches
+	text = {
+		trigger = { has_tech = fortress_trenches }
+		localization_key = "FFU2_DOC_STATUS_RESEARCHED"
+	}
+	text = {
+		trigger = { NOT = { has_tech = pillboxes } }
+		localization_key = "ffu2_doc_st_req_fortress_trenches"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "ffu2_doc_st_noxp_50"
+	}
+	text = {
+		localization_key = "ffu2_doc_st_ready_50"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocBtnTt_fortress_trenches
+	text = {
+		trigger = { NOT = { has_tech = pillboxes } }
+		localization_key = "ffu2_doc_btn_req_fortress_trenches"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "RESEARCH_NOT_ENOUGH_XP_TO_UNLOCK"
+	}
+	text = {
+		localization_key = "ffu2_doc_btn_ok_fortress_trenches"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocStatus_basic_MG_defences
+	text = {
+		trigger = { has_tech = basic_MG_defences }
+		localization_key = "FFU2_DOC_STATUS_RESEARCHED"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "ffu2_doc_st_noxp_50"
+	}
+	text = {
+		localization_key = "ffu2_doc_st_ready_50"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocBtnTt_basic_MG_defences
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "RESEARCH_NOT_ENOUGH_XP_TO_UNLOCK"
+	}
+	text = {
+		localization_key = "ffu2_doc_btn_ok_basic_MG_defences"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocStatus_multiple_MG_nests
+	text = {
+		trigger = { has_tech = multiple_MG_nests }
+		localization_key = "FFU2_DOC_STATUS_RESEARCHED"
+	}
+	text = {
+		trigger = { NOT = { has_tech = basic_MG_defences } }
+		localization_key = "ffu2_doc_st_req_multiple_MG_nests"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "ffu2_doc_st_noxp_50"
+	}
+	text = {
+		localization_key = "ffu2_doc_st_ready_50"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocBtnTt_multiple_MG_nests
+	text = {
+		trigger = { NOT = { has_tech = basic_MG_defences } }
+		localization_key = "ffu2_doc_btn_req_multiple_MG_nests"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "RESEARCH_NOT_ENOUGH_XP_TO_UNLOCK"
+	}
+	text = {
+		localization_key = "ffu2_doc_btn_ok_multiple_MG_nests"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocStatus_enfilade_MG_fire_fields
+	text = {
+		trigger = { has_tech = enfilade_MG_fire_fields }
+		localization_key = "FFU2_DOC_STATUS_RESEARCHED"
+	}
+	text = {
+		trigger = { NOT = { has_tech = multiple_MG_nests } }
+		localization_key = "ffu2_doc_st_req_enfilade_MG_fire_fields"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "ffu2_doc_st_noxp_50"
+	}
+	text = {
+		localization_key = "ffu2_doc_st_ready_50"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocBtnTt_enfilade_MG_fire_fields
+	text = {
+		trigger = { NOT = { has_tech = multiple_MG_nests } }
+		localization_key = "ffu2_doc_btn_req_enfilade_MG_fire_fields"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "RESEARCH_NOT_ENOUGH_XP_TO_UNLOCK"
+	}
+	text = {
+		localization_key = "ffu2_doc_btn_ok_enfilade_MG_fire_fields"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocStatus_infantry_MG_coordination
+	text = {
+		trigger = { has_tech = infantry_MG_coordination }
+		localization_key = "FFU2_DOC_STATUS_RESEARCHED"
+	}
+	text = {
+		trigger = { NOT = { has_tech = enfilade_MG_fire_fields } }
+		localization_key = "ffu2_doc_st_req_infantry_MG_coordination"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "ffu2_doc_st_noxp_50"
+	}
+	text = {
+		localization_key = "ffu2_doc_st_ready_50"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocBtnTt_infantry_MG_coordination
+	text = {
+		trigger = { NOT = { has_tech = enfilade_MG_fire_fields } }
+		localization_key = "ffu2_doc_btn_req_infantry_MG_coordination"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "RESEARCH_NOT_ENOUGH_XP_TO_UNLOCK"
+	}
+	text = {
+		localization_key = "ffu2_doc_btn_ok_infantry_MG_coordination"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocStatus_MG_support_infantry_doctrine
+	text = {
+		trigger = { has_tech = MG_support_infantry_doctrine }
+		localization_key = "FFU2_DOC_STATUS_RESEARCHED"
+	}
+	text = {
+		trigger = { has_tech = Infantry_support_MG_doctrine }
+		localization_key = "ffu2_doc_st_xor_MG_support_infantry_doctrine_Infantry_support_MG_doctrine"
+	}
+	text = {
+		trigger = { NOT = { has_tech = infantry_MG_coordination } }
+		localization_key = "ffu2_doc_st_req_MG_support_infantry_doctrine"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "ffu2_doc_st_noxp_50"
+	}
+	text = {
+		localization_key = "ffu2_doc_st_ready_50"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocBtnTt_MG_support_infantry_doctrine
+	text = {
+		trigger = { has_tech = Infantry_support_MG_doctrine }
+		localization_key = "ffu2_doc_st_xor_MG_support_infantry_doctrine_Infantry_support_MG_doctrine"
+	}
+	text = {
+		trigger = { NOT = { has_tech = infantry_MG_coordination } }
+		localization_key = "ffu2_doc_btn_req_MG_support_infantry_doctrine"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "RESEARCH_NOT_ENOUGH_XP_TO_UNLOCK"
+	}
+	text = {
+		localization_key = "ffu2_doc_btn_ok_MG_support_infantry_doctrine"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocStatus_Infantry_support_MG_doctrine
+	text = {
+		trigger = { has_tech = Infantry_support_MG_doctrine }
+		localization_key = "FFU2_DOC_STATUS_RESEARCHED"
+	}
+	text = {
+		trigger = { has_tech = MG_support_infantry_doctrine }
+		localization_key = "ffu2_doc_st_xor_Infantry_support_MG_doctrine_MG_support_infantry_doctrine"
+	}
+	text = {
+		trigger = { NOT = { has_tech = infantry_MG_coordination } }
+		localization_key = "ffu2_doc_st_req_Infantry_support_MG_doctrine"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "ffu2_doc_st_noxp_50"
+	}
+	text = {
+		localization_key = "ffu2_doc_st_ready_50"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocBtnTt_Infantry_support_MG_doctrine
+	text = {
+		trigger = { has_tech = MG_support_infantry_doctrine }
+		localization_key = "ffu2_doc_st_xor_Infantry_support_MG_doctrine_MG_support_infantry_doctrine"
+	}
+	text = {
+		trigger = { NOT = { has_tech = infantry_MG_coordination } }
+		localization_key = "ffu2_doc_btn_req_Infantry_support_MG_doctrine"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "RESEARCH_NOT_ENOUGH_XP_TO_UNLOCK"
+	}
+	text = {
+		localization_key = "ffu2_doc_btn_ok_Infantry_support_MG_doctrine"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocStatus_ww1_artillery
+	text = {
+		trigger = { has_tech = ww1_artillery }
+		localization_key = "FFU2_DOC_STATUS_RESEARCHED"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "ffu2_doc_st_noxp_50"
+	}
+	text = {
+		localization_key = "ffu2_doc_st_ready_50"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocBtnTt_ww1_artillery
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "RESEARCH_NOT_ENOUGH_XP_TO_UNLOCK"
+	}
+	text = {
+		localization_key = "ffu2_doc_btn_ok_ww1_artillery"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocStatus_artillery_concentration
+	text = {
+		trigger = { has_tech = artillery_concentration }
+		localization_key = "FFU2_DOC_STATUS_RESEARCHED"
+	}
+	text = {
+		trigger = { NOT = { has_tech = ww1_artillery } }
+		localization_key = "ffu2_doc_st_req_artillery_concentration"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "ffu2_doc_st_noxp_50"
+	}
+	text = {
+		localization_key = "ffu2_doc_st_ready_50"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocBtnTt_artillery_concentration
+	text = {
+		trigger = { NOT = { has_tech = ww1_artillery } }
+		localization_key = "ffu2_doc_btn_req_artillery_concentration"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "RESEARCH_NOT_ENOUGH_XP_TO_UNLOCK"
+	}
+	text = {
+		localization_key = "ffu2_doc_btn_ok_artillery_concentration"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocStatus_ww1_airdoctrine
+	text = {
+		trigger = { has_tech = ww1_airdoctrine }
+		localization_key = "FFU2_DOC_STATUS_RESEARCHED"
+	}
+	text = {
+		trigger = { NOT = { has_tech = artillery_concentration } }
+		localization_key = "ffu2_doc_st_req_ww1_airdoctrine"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "ffu2_doc_st_noxp_50"
+	}
+	text = {
+		localization_key = "ffu2_doc_st_ready_50"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocBtnTt_ww1_airdoctrine
+	text = {
+		trigger = { NOT = { has_tech = artillery_concentration } }
+		localization_key = "ffu2_doc_btn_req_ww1_airdoctrine"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "RESEARCH_NOT_ENOUGH_XP_TO_UNLOCK"
+	}
+	text = {
+		localization_key = "ffu2_doc_btn_ok_ww1_airdoctrine"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocStatus_offensive_prep_fire
+	text = {
+		trigger = { has_tech = offensive_prep_fire }
+		localization_key = "FFU2_DOC_STATUS_RESEARCHED"
+	}
+	text = {
+		trigger = { NOT = { has_tech = ww1_airdoctrine } }
+		localization_key = "ffu2_doc_st_req_offensive_prep_fire"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "ffu2_doc_st_noxp_50"
+	}
+	text = {
+		localization_key = "ffu2_doc_st_ready_50"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocBtnTt_offensive_prep_fire
+	text = {
+		trigger = { NOT = { has_tech = ww1_airdoctrine } }
+		localization_key = "ffu2_doc_btn_req_offensive_prep_fire"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "RESEARCH_NOT_ENOUGH_XP_TO_UNLOCK"
+	}
+	text = {
+		localization_key = "ffu2_doc_btn_ok_offensive_prep_fire"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocStatus_continuous_fire
+	text = {
+		trigger = { has_tech = continuous_fire }
+		localization_key = "FFU2_DOC_STATUS_RESEARCHED"
+	}
+	text = {
+		trigger = { NOT = { has_tech = offensive_prep_fire } }
+		localization_key = "ffu2_doc_st_req_continuous_fire"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "ffu2_doc_st_noxp_50"
+	}
+	text = {
+		localization_key = "ffu2_doc_st_ready_50"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocBtnTt_continuous_fire
+	text = {
+		trigger = { NOT = { has_tech = offensive_prep_fire } }
+		localization_key = "ffu2_doc_btn_req_continuous_fire"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "RESEARCH_NOT_ENOUGH_XP_TO_UNLOCK"
+	}
+	text = {
+		localization_key = "ffu2_doc_btn_ok_continuous_fire"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocStatus_harassment_fire
+	text = {
+		trigger = { has_tech = harassment_fire }
+		localization_key = "FFU2_DOC_STATUS_RESEARCHED"
+	}
+	text = {
+		trigger = { NOT = { has_tech = offensive_prep_fire } }
+		localization_key = "ffu2_doc_st_req_harassment_fire"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "ffu2_doc_st_noxp_50"
+	}
+	text = {
+		localization_key = "ffu2_doc_st_ready_50"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocBtnTt_harassment_fire
+	text = {
+		trigger = { NOT = { has_tech = offensive_prep_fire } }
+		localization_key = "ffu2_doc_btn_req_harassment_fire"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "RESEARCH_NOT_ENOUGH_XP_TO_UNLOCK"
+	}
+	text = {
+		localization_key = "ffu2_doc_btn_ok_harassment_fire"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocStatus_rear_area_bombardment
+	text = {
+		trigger = { has_tech = rear_area_bombardment }
+		localization_key = "FFU2_DOC_STATUS_RESEARCHED"
+	}
+	text = {
+		trigger = { NOT = { has_tech = continuous_fire } NOT = { has_tech = harassment_fire } }
+		localization_key = "ffu2_doc_st_req_rear_area_bombardment"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "ffu2_doc_st_noxp_50"
+	}
+	text = {
+		localization_key = "ffu2_doc_st_ready_50"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocBtnTt_rear_area_bombardment
+	text = {
+		trigger = { NOT = { has_tech = continuous_fire } NOT = { has_tech = harassment_fire } }
+		localization_key = "ffu2_doc_btn_req_rear_area_bombardment"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "RESEARCH_NOT_ENOUGH_XP_TO_UNLOCK"
+	}
+	text = {
+		localization_key = "ffu2_doc_btn_ok_rear_area_bombardment"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocStatus_dummy_barrage
+	text = {
+		trigger = { has_tech = dummy_barrage }
+		localization_key = "FFU2_DOC_STATUS_RESEARCHED"
+	}
+	text = {
+		trigger = { NOT = { has_tech = rear_area_bombardment } }
+		localization_key = "ffu2_doc_st_req_dummy_barrage"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "ffu2_doc_st_noxp_50"
+	}
+	text = {
+		localization_key = "ffu2_doc_st_ready_50"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocBtnTt_dummy_barrage
+	text = {
+		trigger = { NOT = { has_tech = rear_area_bombardment } }
+		localization_key = "ffu2_doc_btn_req_dummy_barrage"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "RESEARCH_NOT_ENOUGH_XP_TO_UNLOCK"
+	}
+	text = {
+		localization_key = "ffu2_doc_btn_ok_dummy_barrage"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocStatus_standing_barrage
+	text = {
+		trigger = { has_tech = standing_barrage }
+		localization_key = "FFU2_DOC_STATUS_RESEARCHED"
+	}
+	text = {
+		trigger = { NOT = { has_tech = continuous_fire } }
+		localization_key = "ffu2_doc_st_req_standing_barrage"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "ffu2_doc_st_noxp_50"
+	}
+	text = {
+		localization_key = "ffu2_doc_st_ready_50"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocBtnTt_standing_barrage
+	text = {
+		trigger = { NOT = { has_tech = continuous_fire } }
+		localization_key = "ffu2_doc_btn_req_standing_barrage"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "RESEARCH_NOT_ENOUGH_XP_TO_UNLOCK"
+	}
+	text = {
+		localization_key = "ffu2_doc_btn_ok_standing_barrage"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocStatus_box_barrage
+	text = {
+		trigger = { has_tech = box_barrage }
+		localization_key = "FFU2_DOC_STATUS_RESEARCHED"
+	}
+	text = {
+		trigger = { NOT = { has_tech = standing_barrage } }
+		localization_key = "ffu2_doc_st_req_box_barrage"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "ffu2_doc_st_noxp_50"
+	}
+	text = {
+		localization_key = "ffu2_doc_st_ready_50"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocBtnTt_box_barrage
+	text = {
+		trigger = { NOT = { has_tech = standing_barrage } }
+		localization_key = "ffu2_doc_btn_req_box_barrage"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "RESEARCH_NOT_ENOUGH_XP_TO_UNLOCK"
+	}
+	text = {
+		localization_key = "ffu2_doc_btn_ok_box_barrage"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocStatus_block_barrage
+	text = {
+		trigger = { has_tech = block_barrage }
+		localization_key = "FFU2_DOC_STATUS_RESEARCHED"
+	}
+	text = {
+		trigger = { NOT = { has_tech = box_barrage } }
+		localization_key = "ffu2_doc_st_req_block_barrage"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "ffu2_doc_st_noxp_50"
+	}
+	text = {
+		localization_key = "ffu2_doc_st_ready_50"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocBtnTt_block_barrage
+	text = {
+		trigger = { NOT = { has_tech = box_barrage } }
+		localization_key = "ffu2_doc_btn_req_block_barrage"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "RESEARCH_NOT_ENOUGH_XP_TO_UNLOCK"
+	}
+	text = {
+		localization_key = "ffu2_doc_btn_ok_block_barrage"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocStatus_creeping_barrage
+	text = {
+		trigger = { has_tech = creeping_barrage }
+		localization_key = "FFU2_DOC_STATUS_RESEARCHED"
+	}
+	text = {
+		trigger = { NOT = { has_tech = box_barrage } }
+		localization_key = "ffu2_doc_st_req_creeping_barrage"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "ffu2_doc_st_noxp_50"
+	}
+	text = {
+		localization_key = "ffu2_doc_st_ready_50"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocBtnTt_creeping_barrage
+	text = {
+		trigger = { NOT = { has_tech = box_barrage } }
+		localization_key = "ffu2_doc_btn_req_creeping_barrage"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "RESEARCH_NOT_ENOUGH_XP_TO_UNLOCK"
+	}
+	text = {
+		localization_key = "ffu2_doc_btn_ok_creeping_barrage"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocStatus_rolling_barrage
+	text = {
+		trigger = { has_tech = rolling_barrage }
+		localization_key = "FFU2_DOC_STATUS_RESEARCHED"
+	}
+	text = {
+		trigger = { NOT = { has_tech = box_barrage } }
+		localization_key = "ffu2_doc_st_req_rolling_barrage"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "ffu2_doc_st_noxp_50"
+	}
+	text = {
+		localization_key = "ffu2_doc_st_ready_50"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocBtnTt_rolling_barrage
+	text = {
+		trigger = { NOT = { has_tech = box_barrage } }
+		localization_key = "ffu2_doc_btn_req_rolling_barrage"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "RESEARCH_NOT_ENOUGH_XP_TO_UNLOCK"
+	}
+	text = {
+		localization_key = "ffu2_doc_btn_ok_rolling_barrage"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocStatus_artillery_observers
+	text = {
+		trigger = { has_tech = artillery_observers }
+		localization_key = "FFU2_DOC_STATUS_RESEARCHED"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "ffu2_doc_st_noxp_50"
+	}
+	text = {
+		localization_key = "ffu2_doc_st_ready_50"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocBtnTt_artillery_observers
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "RESEARCH_NOT_ENOUGH_XP_TO_UNLOCK"
+	}
+	text = {
+		localization_key = "ffu2_doc_btn_ok_artillery_observers"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocStatus_balloon_observers
+	text = {
+		trigger = { has_tech = balloon_observers }
+		localization_key = "FFU2_DOC_STATUS_RESEARCHED"
+	}
+	text = {
+		trigger = { NOT = { has_tech = artillery_observers } }
+		localization_key = "ffu2_doc_st_req_balloon_observers"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "ffu2_doc_st_noxp_50"
+	}
+	text = {
+		localization_key = "ffu2_doc_st_ready_50"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocBtnTt_balloon_observers
+	text = {
+		trigger = { NOT = { has_tech = artillery_observers } }
+		localization_key = "ffu2_doc_btn_req_balloon_observers"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "RESEARCH_NOT_ENOUGH_XP_TO_UNLOCK"
+	}
+	text = {
+		localization_key = "ffu2_doc_btn_ok_balloon_observers"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocStatus_aircraft_observers
+	text = {
+		trigger = { has_tech = aircraft_observers }
+		localization_key = "FFU2_DOC_STATUS_RESEARCHED"
+	}
+	text = {
+		trigger = { NOT = { has_tech = balloon_observers } }
+		localization_key = "ffu2_doc_st_req_aircraft_observers"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "ffu2_doc_st_noxp_50"
+	}
+	text = {
+		localization_key = "ffu2_doc_st_ready_50"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocBtnTt_aircraft_observers
+	text = {
+		trigger = { NOT = { has_tech = balloon_observers } }
+		localization_key = "ffu2_doc_btn_req_aircraft_observers"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "RESEARCH_NOT_ENOUGH_XP_TO_UNLOCK"
+	}
+	text = {
+		localization_key = "ffu2_doc_btn_ok_aircraft_observers"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocStatus_WW1_air_control
+	text = {
+		trigger = { has_tech = WW1_air_control }
+		localization_key = "FFU2_DOC_STATUS_RESEARCHED"
+	}
+	text = {
+		trigger = { NOT = { has_tech = aircraft_observers } }
+		localization_key = "ffu2_doc_st_req_WW1_air_control"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "ffu2_doc_st_noxp_50"
+	}
+	text = {
+		localization_key = "ffu2_doc_st_ready_50"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocBtnTt_WW1_air_control
+	text = {
+		trigger = { NOT = { has_tech = aircraft_observers } }
+		localization_key = "ffu2_doc_btn_req_WW1_air_control"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "RESEARCH_NOT_ENOUGH_XP_TO_UNLOCK"
+	}
+	text = {
+		localization_key = "ffu2_doc_btn_ok_WW1_air_control"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocStatus_foot_runners
+	text = {
+		trigger = { has_tech = foot_runners }
+		localization_key = "FFU2_DOC_STATUS_RESEARCHED"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "ffu2_doc_st_noxp_50"
+	}
+	text = {
+		localization_key = "ffu2_doc_st_ready_50"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocBtnTt_foot_runners
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "RESEARCH_NOT_ENOUGH_XP_TO_UNLOCK"
+	}
+	text = {
+		localization_key = "ffu2_doc_btn_ok_foot_runners"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocStatus_carrier_pidgeons
+	text = {
+		trigger = { has_tech = carrier_pidgeons }
+		localization_key = "FFU2_DOC_STATUS_RESEARCHED"
+	}
+	text = {
+		trigger = { NOT = { has_tech = foot_runners } }
+		localization_key = "ffu2_doc_st_req_carrier_pidgeons"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "ffu2_doc_st_noxp_50"
+	}
+	text = {
+		localization_key = "ffu2_doc_st_ready_50"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocBtnTt_carrier_pidgeons
+	text = {
+		trigger = { NOT = { has_tech = foot_runners } }
+		localization_key = "ffu2_doc_btn_req_carrier_pidgeons"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "RESEARCH_NOT_ENOUGH_XP_TO_UNLOCK"
+	}
+	text = {
+		localization_key = "ffu2_doc_btn_ok_carrier_pidgeons"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocStatus_telephone_communications
+	text = {
+		trigger = { has_tech = telephone_communications }
+		localization_key = "FFU2_DOC_STATUS_RESEARCHED"
+	}
+	text = {
+		trigger = { NOT = { has_tech = carrier_pidgeons } }
+		localization_key = "ffu2_doc_st_req_telephone_communications"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "ffu2_doc_st_noxp_50"
+	}
+	text = {
+		localization_key = "ffu2_doc_st_ready_50"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocBtnTt_telephone_communications
+	text = {
+		trigger = { NOT = { has_tech = carrier_pidgeons } }
+		localization_key = "ffu2_doc_btn_req_telephone_communications"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "RESEARCH_NOT_ENOUGH_XP_TO_UNLOCK"
+	}
+	text = {
+		localization_key = "ffu2_doc_btn_ok_telephone_communications"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocStatus_WW1_air_bomb
+	text = {
+		trigger = { has_tech = WW1_air_bomb }
+		localization_key = "FFU2_DOC_STATUS_RESEARCHED"
+	}
+	text = {
+		trigger = { NOT = { has_tech = telephone_communications } }
+		localization_key = "ffu2_doc_st_req_WW1_air_bomb"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "ffu2_doc_st_noxp_50"
+	}
+	text = {
+		localization_key = "ffu2_doc_st_ready_50"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocBtnTt_WW1_air_bomb
+	text = {
+		trigger = { NOT = { has_tech = telephone_communications } }
+		localization_key = "ffu2_doc_btn_req_WW1_air_bomb"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "RESEARCH_NOT_ENOUGH_XP_TO_UNLOCK"
+	}
+	text = {
+		localization_key = "ffu2_doc_btn_ok_WW1_air_bomb"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocStatus_mobile_doctrines
+	text = {
+		trigger = { has_tech = mobile_doctrines }
+		localization_key = "FFU2_DOC_STATUS_RESEARCHED"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "ffu2_doc_st_noxp_50"
+	}
+	text = {
+		localization_key = "ffu2_doc_st_ready_50"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocBtnTt_mobile_doctrines
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "RESEARCH_NOT_ENOUGH_XP_TO_UNLOCK"
+	}
+	text = {
+		localization_key = "ffu2_doc_btn_ok_mobile_doctrines"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocStatus_cavalry_charges
+	text = {
+		trigger = { has_tech = cavalry_charges }
+		localization_key = "FFU2_DOC_STATUS_RESEARCHED"
+	}
+	text = {
+		trigger = { NOT = { has_tech = mobile_doctrines } }
+		localization_key = "ffu2_doc_st_req_cavalry_charges"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "ffu2_doc_st_noxp_50"
+	}
+	text = {
+		localization_key = "ffu2_doc_st_ready_50"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocBtnTt_cavalry_charges
+	text = {
+		trigger = { NOT = { has_tech = mobile_doctrines } }
+		localization_key = "ffu2_doc_btn_req_cavalry_charges"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "RESEARCH_NOT_ENOUGH_XP_TO_UNLOCK"
+	}
+	text = {
+		localization_key = "ffu2_doc_btn_ok_cavalry_charges"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocStatus_cavalry_dismounting
+	text = {
+		trigger = { has_tech = cavalry_dismounting }
+		localization_key = "FFU2_DOC_STATUS_RESEARCHED"
+	}
+	text = {
+		trigger = { NOT = { has_tech = cavalry_charges } }
+		localization_key = "ffu2_doc_st_req_cavalry_dismounting"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "ffu2_doc_st_noxp_50"
+	}
+	text = {
+		localization_key = "ffu2_doc_st_ready_50"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocBtnTt_cavalry_dismounting
+	text = {
+		trigger = { NOT = { has_tech = cavalry_charges } }
+		localization_key = "ffu2_doc_btn_req_cavalry_dismounting"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "RESEARCH_NOT_ENOUGH_XP_TO_UNLOCK"
+	}
+	text = {
+		localization_key = "ffu2_doc_btn_ok_cavalry_dismounting"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocStatus_cavalry_exploitation
+	text = {
+		trigger = { has_tech = cavalry_exploitation }
+		localization_key = "FFU2_DOC_STATUS_RESEARCHED"
+	}
+	text = {
+		trigger = { NOT = { has_tech = cavalry_dismounting } }
+		localization_key = "ffu2_doc_st_req_cavalry_exploitation"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "ffu2_doc_st_noxp_50"
+	}
+	text = {
+		localization_key = "ffu2_doc_st_ready_50"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocBtnTt_cavalry_exploitation
+	text = {
+		trigger = { NOT = { has_tech = cavalry_dismounting } }
+		localization_key = "ffu2_doc_btn_req_cavalry_exploitation"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "RESEARCH_NOT_ENOUGH_XP_TO_UNLOCK"
+	}
+	text = {
+		localization_key = "ffu2_doc_btn_ok_cavalry_exploitation"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocStatus_armor_support
+	text = {
+		trigger = { has_tech = armor_support }
+		localization_key = "FFU2_DOC_STATUS_RESEARCHED"
+	}
+	text = {
+		trigger = { NOT = { has_tech = mobile_doctrines } }
+		localization_key = "ffu2_doc_st_req_armor_support"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "ffu2_doc_st_noxp_50"
+	}
+	text = {
+		localization_key = "ffu2_doc_st_ready_50"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocBtnTt_armor_support
+	text = {
+		trigger = { NOT = { has_tech = mobile_doctrines } }
+		localization_key = "ffu2_doc_btn_req_armor_support"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "RESEARCH_NOT_ENOUGH_XP_TO_UNLOCK"
+	}
+	text = {
+		localization_key = "ffu2_doc_btn_ok_armor_support"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocStatus_infantry_tank_coordination
+	text = {
+		trigger = { has_tech = infantry_tank_coordination }
+		localization_key = "FFU2_DOC_STATUS_RESEARCHED"
+	}
+	text = {
+		trigger = { NOT = { has_tech = armor_support } }
+		localization_key = "ffu2_doc_st_req_infantry_tank_coordination"
+	}
+	text = {
+		trigger = { NOT = { date > 1915.6.1 } }
+		localization_key = "ffu2_doc_st_date_infantry_tank_coordination"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "ffu2_doc_st_noxp_50"
+	}
+	text = {
+		localization_key = "ffu2_doc_st_ready_50"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocBtnTt_infantry_tank_coordination
+	text = {
+		trigger = { NOT = { has_tech = armor_support } }
+		localization_key = "ffu2_doc_btn_req_infantry_tank_coordination"
+	}
+	text = {
+		trigger = { NOT = { date > 1915.6.1 } }
+		localization_key = "ffu2_doc_btn_date_infantry_tank_coordination"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "RESEARCH_NOT_ENOUGH_XP_TO_UNLOCK"
+	}
+	text = {
+		localization_key = "ffu2_doc_btn_ok_infantry_tank_coordination"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocStatus_infantry_tank_artillery_coordination
+	text = {
+		trigger = { has_tech = infantry_tank_artillery_coordination }
+		localization_key = "FFU2_DOC_STATUS_RESEARCHED"
+	}
+	text = {
+		trigger = { NOT = { has_tech = infantry_tank_coordination } }
+		localization_key = "ffu2_doc_st_req_infantry_tank_artillery_coordination"
+	}
+	text = {
+		trigger = { NOT = { date > 1916.1.1 } }
+		localization_key = "ffu2_doc_st_date_infantry_tank_artillery_coordination"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "ffu2_doc_st_noxp_50"
+	}
+	text = {
+		localization_key = "ffu2_doc_st_ready_50"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocBtnTt_infantry_tank_artillery_coordination
+	text = {
+		trigger = { NOT = { has_tech = infantry_tank_coordination } }
+		localization_key = "ffu2_doc_btn_req_infantry_tank_artillery_coordination"
+	}
+	text = {
+		trigger = { NOT = { date > 1916.1.1 } }
+		localization_key = "ffu2_doc_btn_date_infantry_tank_artillery_coordination"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "RESEARCH_NOT_ENOUGH_XP_TO_UNLOCK"
+	}
+	text = {
+		localization_key = "ffu2_doc_btn_ok_infantry_tank_artillery_coordination"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocStatus_anti_tank_traps
+	text = {
+		trigger = { has_tech = anti_tank_traps }
+		localization_key = "FFU2_DOC_STATUS_RESEARCHED"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "ffu2_doc_st_noxp_50"
+	}
+	text = {
+		localization_key = "ffu2_doc_st_ready_50"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocBtnTt_anti_tank_traps
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "RESEARCH_NOT_ENOUGH_XP_TO_UNLOCK"
+	}
+	text = {
+		localization_key = "ffu2_doc_btn_ok_anti_tank_traps"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocStatus_infantry_AT_defences
+	text = {
+		trigger = { has_tech = infantry_AT_defences }
+		localization_key = "FFU2_DOC_STATUS_RESEARCHED"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "ffu2_doc_st_noxp_50"
+	}
+	text = {
+		localization_key = "ffu2_doc_st_ready_50"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocBtnTt_infantry_AT_defences
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "RESEARCH_NOT_ENOUGH_XP_TO_UNLOCK"
+	}
+	text = {
+		localization_key = "ffu2_doc_btn_ok_infantry_AT_defences"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocStatus_tactics_start_tech
+	text = {
+		trigger = { has_tech = tactics_start_tech }
+		localization_key = "FFU2_DOC_STATUS_RESEARCHED"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_25_trig } }
+		localization_key = "ffu2_doc_st_noxp_25"
+	}
+	text = {
+		localization_key = "ffu2_doc_st_ready_25"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocBtnTt_tactics_start_tech
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_25_trig } }
+		localization_key = "RESEARCH_NOT_ENOUGH_XP_TO_UNLOCK"
+	}
+	text = {
+		localization_key = "ffu2_doc_btn_ok_tactics_start_tech"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocStatus_offencive_tactic_1
+	text = {
+		trigger = { has_tech = offencive_tactic_1 }
+		localization_key = "FFU2_DOC_STATUS_RESEARCHED"
+	}
+	text = {
+		trigger = { NOT = { has_tech = tactics_start_tech } }
+		localization_key = "ffu2_doc_st_req_offencive_tactic_1"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_25_trig } }
+		localization_key = "ffu2_doc_st_noxp_25"
+	}
+	text = {
+		localization_key = "ffu2_doc_st_ready_25"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocBtnTt_offencive_tactic_1
+	text = {
+		trigger = { NOT = { has_tech = tactics_start_tech } }
+		localization_key = "ffu2_doc_btn_req_offencive_tactic_1"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_25_trig } }
+		localization_key = "RESEARCH_NOT_ENOUGH_XP_TO_UNLOCK"
+	}
+	text = {
+		localization_key = "ffu2_doc_btn_ok_offencive_tactic_1"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocStatus_offencive_tactic_2
+	text = {
+		trigger = { has_tech = offencive_tactic_2 }
+		localization_key = "FFU2_DOC_STATUS_RESEARCHED"
+	}
+	text = {
+		trigger = { NOT = { has_tech = offencive_tactic_1 } }
+		localization_key = "ffu2_doc_st_req_offencive_tactic_2"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_25_trig } }
+		localization_key = "ffu2_doc_st_noxp_25"
+	}
+	text = {
+		localization_key = "ffu2_doc_st_ready_25"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocBtnTt_offencive_tactic_2
+	text = {
+		trigger = { NOT = { has_tech = offencive_tactic_1 } }
+		localization_key = "ffu2_doc_btn_req_offencive_tactic_2"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_25_trig } }
+		localization_key = "RESEARCH_NOT_ENOUGH_XP_TO_UNLOCK"
+	}
+	text = {
+		localization_key = "ffu2_doc_btn_ok_offencive_tactic_2"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocStatus_offencive_tactic_3
+	text = {
+		trigger = { has_tech = offencive_tactic_3 }
+		localization_key = "FFU2_DOC_STATUS_RESEARCHED"
+	}
+	text = {
+		trigger = { NOT = { has_tech = offencive_tactic_2 } }
+		localization_key = "ffu2_doc_st_req_offencive_tactic_3"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_25_trig } }
+		localization_key = "ffu2_doc_st_noxp_25"
+	}
+	text = {
+		localization_key = "ffu2_doc_st_ready_25"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocBtnTt_offencive_tactic_3
+	text = {
+		trigger = { NOT = { has_tech = offencive_tactic_2 } }
+		localization_key = "ffu2_doc_btn_req_offencive_tactic_3"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_25_trig } }
+		localization_key = "RESEARCH_NOT_ENOUGH_XP_TO_UNLOCK"
+	}
+	text = {
+		localization_key = "ffu2_doc_btn_ok_offencive_tactic_3"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocStatus_offencive_tactic_4
+	text = {
+		trigger = { has_tech = offencive_tactic_4 }
+		localization_key = "FFU2_DOC_STATUS_RESEARCHED"
+	}
+	text = {
+		trigger = { NOT = { has_tech = offencive_tactic_3 } }
+		localization_key = "ffu2_doc_st_req_offencive_tactic_4"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_25_trig } }
+		localization_key = "ffu2_doc_st_noxp_25"
+	}
+	text = {
+		localization_key = "ffu2_doc_st_ready_25"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocBtnTt_offencive_tactic_4
+	text = {
+		trigger = { NOT = { has_tech = offencive_tactic_3 } }
+		localization_key = "ffu2_doc_btn_req_offencive_tactic_4"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_25_trig } }
+		localization_key = "RESEARCH_NOT_ENOUGH_XP_TO_UNLOCK"
+	}
+	text = {
+		localization_key = "ffu2_doc_btn_ok_offencive_tactic_4"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocStatus_defencive_tactic_1
+	text = {
+		trigger = { has_tech = defencive_tactic_1 }
+		localization_key = "FFU2_DOC_STATUS_RESEARCHED"
+	}
+	text = {
+		trigger = { NOT = { has_tech = tactics_start_tech } }
+		localization_key = "ffu2_doc_st_req_defencive_tactic_1"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_25_trig } }
+		localization_key = "ffu2_doc_st_noxp_25"
+	}
+	text = {
+		localization_key = "ffu2_doc_st_ready_25"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocBtnTt_defencive_tactic_1
+	text = {
+		trigger = { NOT = { has_tech = tactics_start_tech } }
+		localization_key = "ffu2_doc_btn_req_defencive_tactic_1"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_25_trig } }
+		localization_key = "RESEARCH_NOT_ENOUGH_XP_TO_UNLOCK"
+	}
+	text = {
+		localization_key = "ffu2_doc_btn_ok_defencive_tactic_1"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocStatus_defencive_tactic_2
+	text = {
+		trigger = { has_tech = defencive_tactic_2 }
+		localization_key = "FFU2_DOC_STATUS_RESEARCHED"
+	}
+	text = {
+		trigger = { NOT = { has_tech = defencive_tactic_1 } }
+		localization_key = "ffu2_doc_st_req_defencive_tactic_2"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_25_trig } }
+		localization_key = "ffu2_doc_st_noxp_25"
+	}
+	text = {
+		localization_key = "ffu2_doc_st_ready_25"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocBtnTt_defencive_tactic_2
+	text = {
+		trigger = { NOT = { has_tech = defencive_tactic_1 } }
+		localization_key = "ffu2_doc_btn_req_defencive_tactic_2"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_25_trig } }
+		localization_key = "RESEARCH_NOT_ENOUGH_XP_TO_UNLOCK"
+	}
+	text = {
+		localization_key = "ffu2_doc_btn_ok_defencive_tactic_2"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocStatus_defencive_tactic_3
+	text = {
+		trigger = { has_tech = defencive_tactic_3 }
+		localization_key = "FFU2_DOC_STATUS_RESEARCHED"
+	}
+	text = {
+		trigger = { NOT = { has_tech = defencive_tactic_2 } }
+		localization_key = "ffu2_doc_st_req_defencive_tactic_3"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_25_trig } }
+		localization_key = "ffu2_doc_st_noxp_25"
+	}
+	text = {
+		localization_key = "ffu2_doc_st_ready_25"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocBtnTt_defencive_tactic_3
+	text = {
+		trigger = { NOT = { has_tech = defencive_tactic_2 } }
+		localization_key = "ffu2_doc_btn_req_defencive_tactic_3"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_25_trig } }
+		localization_key = "RESEARCH_NOT_ENOUGH_XP_TO_UNLOCK"
+	}
+	text = {
+		localization_key = "ffu2_doc_btn_ok_defencive_tactic_3"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocStatus_defencive_tactic_4
+	text = {
+		trigger = { has_tech = defencive_tactic_4 }
+		localization_key = "FFU2_DOC_STATUS_RESEARCHED"
+	}
+	text = {
+		trigger = { NOT = { has_tech = defencive_tactic_3 } }
+		localization_key = "ffu2_doc_st_req_defencive_tactic_4"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_25_trig } }
+		localization_key = "ffu2_doc_st_noxp_25"
+	}
+	text = {
+		localization_key = "ffu2_doc_st_ready_25"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocBtnTt_defencive_tactic_4
+	text = {
+		trigger = { NOT = { has_tech = defencive_tactic_3 } }
+		localization_key = "ffu2_doc_btn_req_defencive_tactic_4"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_25_trig } }
+		localization_key = "RESEARCH_NOT_ENOUGH_XP_TO_UNLOCK"
+	}
+	text = {
+		localization_key = "ffu2_doc_btn_ok_defencive_tactic_4"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocStatus_ultimate_tactic
+	text = {
+		trigger = { has_tech = ultimate_tactic }
+		localization_key = "FFU2_DOC_STATUS_RESEARCHED"
+	}
+	text = {
+		trigger = { NOT = { has_tech = offencive_tactic_4 } NOT = { has_tech = defencive_tactic_4 } }
+		localization_key = "ffu2_doc_st_req_ultimate_tactic"
+	}
+	text = {
+		trigger = { NOT = { date > 1916.1.1 } }
+		localization_key = "ffu2_doc_st_date_ultimate_tactic"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_25_trig } }
+		localization_key = "ffu2_doc_st_noxp_25"
+	}
+	text = {
+		localization_key = "ffu2_doc_st_ready_25"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocBtnTt_ultimate_tactic
+	text = {
+		trigger = { NOT = { has_tech = offencive_tactic_4 } NOT = { has_tech = defencive_tactic_4 } }
+		localization_key = "ffu2_doc_btn_req_ultimate_tactic"
+	}
+	text = {
+		trigger = { NOT = { date > 1916.1.1 } }
+		localization_key = "ffu2_doc_btn_date_ultimate_tactic"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_25_trig } }
+		localization_key = "RESEARCH_NOT_ENOUGH_XP_TO_UNLOCK"
+	}
+	text = {
+		localization_key = "ffu2_doc_btn_ok_ultimate_tactic"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocStatus_armored_car_recon
+	text = {
+		trigger = { has_tech = armored_car_recon }
+		localization_key = "FFU2_DOC_STATUS_RESEARCHED"
+	}
+	text = {
+		trigger = { NOT = { has_tech = mobile_doctrines } }
+		localization_key = "ffu2_doc_st_req_armored_car_recon"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "ffu2_doc_st_noxp_50"
+	}
+	text = {
+		localization_key = "ffu2_doc_st_ready_50"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocBtnTt_armored_car_recon
+	text = {
+		trigger = { NOT = { has_tech = mobile_doctrines } }
+		localization_key = "ffu2_doc_btn_req_armored_car_recon"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "RESEARCH_NOT_ENOUGH_XP_TO_UNLOCK"
+	}
+	text = {
+		localization_key = "ffu2_doc_btn_ok_armored_car_recon"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocStatus_motorcycle_liaison
+	text = {
+		trigger = { has_tech = motorcycle_liaison }
+		localization_key = "FFU2_DOC_STATUS_RESEARCHED"
+	}
+	text = {
+		trigger = { NOT = { has_tech = mobile_doctrines } }
+		localization_key = "ffu2_doc_st_req_motorcycle_liaison"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "ffu2_doc_st_noxp_50"
+	}
+	text = {
+		localization_key = "ffu2_doc_st_ready_50"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocBtnTt_motorcycle_liaison
+	text = {
+		trigger = { NOT = { has_tech = mobile_doctrines } }
+		localization_key = "ffu2_doc_btn_req_motorcycle_liaison"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "RESEARCH_NOT_ENOUGH_XP_TO_UNLOCK"
+	}
+	text = {
+		localization_key = "ffu2_doc_btn_ok_motorcycle_liaison"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocStatus_staff_officer_vehicles
+	text = {
+		trigger = { has_tech = staff_officer_vehicles }
+		localization_key = "FFU2_DOC_STATUS_RESEARCHED"
+	}
+	text = {
+		trigger = { NOT = { has_tech = mobile_doctrines } }
+		localization_key = "ffu2_doc_st_req_staff_officer_vehicles"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "ffu2_doc_st_noxp_50"
+	}
+	text = {
+		localization_key = "ffu2_doc_st_ready_50"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocBtnTt_staff_officer_vehicles
+	text = {
+		trigger = { NOT = { has_tech = mobile_doctrines } }
+		localization_key = "ffu2_doc_btn_req_staff_officer_vehicles"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "RESEARCH_NOT_ENOUGH_XP_TO_UNLOCK"
+	}
+	text = {
+		localization_key = "ffu2_doc_btn_ok_staff_officer_vehicles"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocStatus_ww1_battlefield_support
+	text = {
+		trigger = { has_tech = ww1_battlefield_support }
+		localization_key = "FFU2_DOC_STATUS_RESEARCHED"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "ffu2_doc_st_noxp_50"
+	}
+	text = {
+		localization_key = "ffu2_doc_st_ready_50"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocBtnTt_ww1_battlefield_support
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "RESEARCH_NOT_ENOUGH_XP_TO_UNLOCK"
+	}
+	text = {
+		localization_key = "ffu2_doc_btn_ok_ww1_battlefield_support"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocStatus_battlefield_commissions
+	text = {
+		trigger = { has_tech = battlefield_commissions }
+		localization_key = "FFU2_DOC_STATUS_RESEARCHED"
+	}
+	text = {
+		trigger = { NOT = { has_tech = ww1_battlefield_support } }
+		localization_key = "ffu2_doc_st_req_battlefield_commissions"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "ffu2_doc_st_noxp_50"
+	}
+	text = {
+		localization_key = "ffu2_doc_st_ready_50"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocBtnTt_battlefield_commissions
+	text = {
+		trigger = { NOT = { has_tech = ww1_battlefield_support } }
+		localization_key = "ffu2_doc_btn_req_battlefield_commissions"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "RESEARCH_NOT_ENOUGH_XP_TO_UNLOCK"
+	}
+	text = {
+		localization_key = "ffu2_doc_btn_ok_battlefield_commissions"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocStatus_weather_reporting
+	text = {
+		trigger = { has_tech = weather_reporting }
+		localization_key = "FFU2_DOC_STATUS_RESEARCHED"
+	}
+	text = {
+		trigger = { NOT = { has_tech = ww1_battlefield_support } }
+		localization_key = "ffu2_doc_st_req_weather_reporting"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "ffu2_doc_st_noxp_50"
+	}
+	text = {
+		localization_key = "ffu2_doc_st_ready_50"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocBtnTt_weather_reporting
+	text = {
+		trigger = { NOT = { has_tech = ww1_battlefield_support } }
+		localization_key = "ffu2_doc_btn_req_weather_reporting"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "RESEARCH_NOT_ENOUGH_XP_TO_UNLOCK"
+	}
+	text = {
+		localization_key = "ffu2_doc_btn_ok_weather_reporting"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocStatus_WW1_air_naval
+	text = {
+		trigger = { has_tech = WW1_air_naval }
+		localization_key = "FFU2_DOC_STATUS_RESEARCHED"
+	}
+	text = {
+		trigger = { NOT = { has_tech = weather_reporting } }
+		localization_key = "ffu2_doc_st_req_WW1_air_naval"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "ffu2_doc_st_noxp_50"
+	}
+	text = {
+		localization_key = "ffu2_doc_st_ready_50"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocBtnTt_WW1_air_naval
+	text = {
+		trigger = { NOT = { has_tech = weather_reporting } }
+		localization_key = "ffu2_doc_btn_req_WW1_air_naval"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "RESEARCH_NOT_ENOUGH_XP_TO_UNLOCK"
+	}
+	text = {
+		localization_key = "ffu2_doc_btn_ok_WW1_air_naval"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocStatus_terrain_mapping
+	text = {
+		trigger = { has_tech = terrain_mapping }
+		localization_key = "FFU2_DOC_STATUS_RESEARCHED"
+	}
+	text = {
+		trigger = { NOT = { has_tech = ww1_battlefield_support } }
+		localization_key = "ffu2_doc_st_req_terrain_mapping"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "ffu2_doc_st_noxp_50"
+	}
+	text = {
+		localization_key = "ffu2_doc_st_ready_50"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocBtnTt_terrain_mapping
+	text = {
+		trigger = { NOT = { has_tech = ww1_battlefield_support } }
+		localization_key = "ffu2_doc_btn_req_terrain_mapping"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "RESEARCH_NOT_ENOUGH_XP_TO_UNLOCK"
+	}
+	text = {
+		localization_key = "ffu2_doc_btn_ok_terrain_mapping"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocStatus_WW1_air_survey
+	text = {
+		trigger = { has_tech = WW1_air_survey }
+		localization_key = "FFU2_DOC_STATUS_RESEARCHED"
+	}
+	text = {
+		trigger = { NOT = { has_tech = terrain_mapping } }
+		localization_key = "ffu2_doc_st_req_WW1_air_survey"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "ffu2_doc_st_noxp_50"
+	}
+	text = {
+		localization_key = "ffu2_doc_st_ready_50"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocBtnTt_WW1_air_survey
+	text = {
+		trigger = { NOT = { has_tech = terrain_mapping } }
+		localization_key = "ffu2_doc_btn_req_WW1_air_survey"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "RESEARCH_NOT_ENOUGH_XP_TO_UNLOCK"
+	}
+	text = {
+		localization_key = "ffu2_doc_btn_ok_WW1_air_survey"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocStatus_ww1_airdoctrine_6
+	text = {
+		trigger = { has_tech = ww1_airdoctrine_6 }
+		localization_key = "FFU2_DOC_STATUS_RESEARCHED"
+	}
+	text = {
+		trigger = { NOT = { has_tech = WW1_air_survey } }
+		localization_key = "ffu2_doc_st_req_ww1_airdoctrine_6"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "ffu2_doc_st_noxp_50"
+	}
+	text = {
+		localization_key = "ffu2_doc_st_ready_50"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocBtnTt_ww1_airdoctrine_6
+	text = {
+		trigger = { NOT = { has_tech = WW1_air_survey } }
+		localization_key = "ffu2_doc_btn_req_ww1_airdoctrine_6"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "RESEARCH_NOT_ENOUGH_XP_TO_UNLOCK"
+	}
+	text = {
+		localization_key = "ffu2_doc_btn_ok_ww1_airdoctrine_6"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocStatus_camouflage_positions
+	text = {
+		trigger = { has_tech = camouflage_positions }
+		localization_key = "FFU2_DOC_STATUS_RESEARCHED"
+	}
+	text = {
+		trigger = { NOT = { has_tech = ww1_battlefield_support } }
+		localization_key = "ffu2_doc_st_req_camouflage_positions"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "ffu2_doc_st_noxp_50"
+	}
+	text = {
+		localization_key = "ffu2_doc_st_ready_50"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocBtnTt_camouflage_positions
+	text = {
+		trigger = { NOT = { has_tech = ww1_battlefield_support } }
+		localization_key = "ffu2_doc_btn_req_camouflage_positions"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "RESEARCH_NOT_ENOUGH_XP_TO_UNLOCK"
+	}
+	text = {
+		localization_key = "ffu2_doc_btn_ok_camouflage_positions"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocStatus_AA_positions
+	text = {
+		trigger = { has_tech = AA_positions }
+		localization_key = "FFU2_DOC_STATUS_RESEARCHED"
+	}
+	text = {
+		trigger = { NOT = { has_tech = ww1_battlefield_support } }
+		localization_key = "ffu2_doc_st_req_AA_positions"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "ffu2_doc_st_noxp_50"
+	}
+	text = {
+		localization_key = "ffu2_doc_st_ready_50"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocBtnTt_AA_positions
+	text = {
+		trigger = { NOT = { has_tech = ww1_battlefield_support } }
+		localization_key = "ffu2_doc_btn_req_AA_positions"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "RESEARCH_NOT_ENOUGH_XP_TO_UNLOCK"
+	}
+	text = {
+		localization_key = "ffu2_doc_btn_ok_AA_positions"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocStatus_first_aid_stations
+	text = {
+		trigger = { has_tech = first_aid_stations }
+		localization_key = "FFU2_DOC_STATUS_RESEARCHED"
+	}
+	text = {
+		trigger = { NOT = { has_tech = battlefield_commissions } }
+		localization_key = "ffu2_doc_st_req_first_aid_stations"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "ffu2_doc_st_noxp_50"
+	}
+	text = {
+		localization_key = "ffu2_doc_st_ready_50"
+	}
+}
+
+defined_text = {
+	name = GetFfu2DocBtnTt_first_aid_stations
+	text = {
+		trigger = { NOT = { has_tech = battlefield_commissions } }
+		localization_key = "ffu2_doc_btn_req_first_aid_stations"
+	}
+	text = {
+		trigger = { NOT = { has_army_experience > ffu2_doc_cost_land_50_trig } }
+		localization_key = "RESEARCH_NOT_ENOUGH_XP_TO_UNLOCK"
+	}
+	text = {
+		localization_key = "ffu2_doc_btn_ok_first_aid_stations"
+	}
+}
