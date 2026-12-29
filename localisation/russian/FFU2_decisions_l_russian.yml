@@ -121,6 +121,9 @@
 
  LBA_establish_kingdom:0 "Провозгласить Королевство Ливия"
 
+ TUR_enter_the_war:0 "Вступить в ПМВ прямо сейчас"
+ TUR_enter_the_war_egypt_harty_tt:0 "£heavy_artillery_equipment_texticon  У Великобритании в Египте менее §Y9§! боеспособных дивизий тяжёлой артиллерии (§Y54§! батальона с укомплектованностью ≥§Y80%§!) (сейчас: §Y[?ENG.egypt_ready_harty_divs]§!)"
+
  LBA_no_player_libya:0 "За Сенусию никто не играет"
 
  leave_ab:0 "Выйти из антиболгарского пакта"

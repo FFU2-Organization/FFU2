@@ -343,4 +343,35 @@ on_actions = {
 
 		}
 	}
+
+	#on_daily_ENG = {
+	#	effect = {
+	#		if = {
+	#			limit = {
+	#				TUR = {
+	#					exists = yes
+	#					NOT = { has_war_with = ENG }
+	#				}
+	#			}
+	#			set_variable = { ENG.egypt_ready_harty_divs = 0 }
+	#			every_state = {
+	#				limit = {
+	#					OR = {
+	#						state = 272
+	#						state = 273
+	#						state = 123
+	#					}
+	#				}
+	#				every_state_division = {
+	#					limit = {
+	#						OWNER = { original_tag = ENG }
+	#						unit_strength > 0.8
+	#						division_has_battalion_in_template = heavy_artillery_brigade
+	#					}
+	#					add_to_variable = { ENG.egypt_ready_harty_divs = 1 }
+	#				}
+	#			}
+	#		}
+	#	}
+	#}
 }

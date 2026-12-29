@@ -121,6 +121,10 @@
 
  LBA_establish_kingdom:0 "Proclaim the Kingdom of Libya"
 
+ TUR_enter_the_war:0 "Enter WW1 right now"
+ TUR_enter_the_war_ger_cores_tt:0 "§YGerman Empire§! is in full controll of:\n       §Y[89.GetName]§!\n       §Y[90.GetName]§!\n       §Y[59.GetName]§!\n       §Y[443.GetName]§!\n       §Y[442.GetName]§!"
+ TUR_enter_the_war_egypt_harty_tt:0 "£heavy_artillery_equipment_texticon  §YUnited Kingdom§! has fewer than §Y9§! battle-ready heavy artillery divisions (§Y54§! battalions at ≥§Y80%§! strength) in Egypt (currently: §Y[?ENG.egypt_ready_harty_divs]§!)"
+
  LBA_no_player_libya:0 "No Senusiyya Player"
 
  leave_ab:0 "Leave the Anti-Bulgarian Pact"
