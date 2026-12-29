@@ -111,7 +111,10 @@ template_decisions = {
 			is_playable_country =yes
 		}
 		
-		available = {}
+		available = {
+			has_tech = ww1_heavy_tank
+			has_tech = infantry_tank_coordination
+		}
 
 		visible = { always = yes } 
 
@@ -132,7 +135,10 @@ template_decisions = {
 			is_playable_country =yes
 		}
 		
-		available = {}
+		available = {
+			has_tech = ww1_light_tank
+			has_tech = infantry_tank_coordination
+		}
 
 		visible = { always = yes } 
 
