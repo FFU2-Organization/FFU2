@@ -618,8 +618,8 @@ guiTypes = {
 
 			containerWindowType = {
 				name = "land_doctrine_button"
-				position = { x=-10000 y=-10000 }
-				size = {width=1 height=1}
+				position = { x=260 y=-11 }
+				size = {width=20 height=20}
 				clipping = no
 
 				buttonType = {
@@ -627,12 +627,15 @@ guiTypes = {
 					name = "button"
 					quadTextureSprite = "GFX_doctrines_officer_corps_button_land"
 					position = { x=28 y=45 }
+					clicksound = click_default
+					pdx_tooltip = "FFU2_OC_BTN_LAND_TT"
+					pdx_tooltip_delayed = "FFU2_OC_BTN_LAND_TT_DELAYED"
 				}
 
 				iconType = {
 					#Subdoctrine motive. Also can control what's displayed before subdoctrine is chosen. 
 					name = "icon"
-					position = { x=61 y=69 }
+					position = { x=-10000 y=-10000 }
 					Orientation = CENTER
 					spriteType = "GFX_land_doctrine_medium" # Default icon when no grand doctrine is active
 					alwaystransparent = yes
@@ -641,7 +644,7 @@ guiTypes = {
 
 				iconType = {
 					name = "number_container"
-					position = { x=62 y=95 }
+					position = { x=-10000 y=-10000 }
 					Orientation = CENTER
 					spriteType = "GFX_bronze_number_container"
 					alwaystransparent = yes
@@ -651,19 +654,19 @@ guiTypes = {
 				gridBoxType = {
 					#Container for numbers
 					name = track_status_grid
-					position = { x=48 y=98 }
+					position = { x=-10000 y=-10000 }
 					slotsize = { width = 16 height = 16 }
 					max_slots_vertical = 1
 				}
 			}
-			
+
 			containerWindowType = {
 				name = "ffu2_legacy_land_doc_anchor"
 				position = { x=260 y=-11 }
-				size = { width=120 height=120 }
+				size = { width=0 height=0 }
 				clipping = no
 			}
-
+			
 			buttonType = {
 				name = "commander_roster_army"
 				quadTextureSprite = "GFX_diplo_filter_entry"
@@ -821,7 +824,6 @@ guiTypes = {
 				}
 			}
 			
-
 			buttonType = {
 				name = "commander_roster_navy"
 				quadTextureSprite = "GFX_diplo_filter_entry"

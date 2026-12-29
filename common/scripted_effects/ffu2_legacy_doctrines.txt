@@ -1,8 +1,7 @@
-# Auto-generated scripted effects for FFU2 legacy doctrines.
-
+# Auto-generated from common/technologies/land_doctrine.txt — do not edit manually.
+# Run: python C:\Users\ilkae\.hoi4_mcp\mod_data\ffu2\build_legacy_doctrines.py
 
 ffu2_recalc_legacy_doctrine_costs = {
-	# Land (base 50 & 25)
 	set_temp_variable = { ffu2_f_land = 1 }
 	add_to_temp_variable = { ffu2_f_land = modifier@land_doctrine_cost_factor }
 	if = {
@@ -10,6 +9,15 @@ ffu2_recalc_legacy_doctrine_costs = {
 		subtract_from_temp_variable = { ffu2_f_land = ffu2_doc_bonus_land_pct }
 	}
 	clamp_temp_variable = { var = ffu2_f_land min = 0.10 max = 5.0 }
+
+	# Active discount % for native GFX_tech_bonus ribbon
+	set_temp_variable = { ffu2_disc = 1 }
+	subtract_from_temp_variable = { ffu2_disc = ffu2_f_land }
+	multiply_temp_variable = { ffu2_disc = 100 }
+	round_temp_variable = ffu2_disc
+	clamp_temp_variable = { var = ffu2_disc min = 0 max = 90 }
+	set_variable = { ffu2_doc_discount_land_pct = ffu2_disc }
+
 	set_variable = { ffu2_doc_cost_land_50 = 50 }
 	multiply_variable = { ffu2_doc_cost_land_50 = ffu2_f_land }
 	round_variable = ffu2_doc_cost_land_50
@@ -21,10 +29,6 @@ ffu2_recalc_legacy_doctrine_costs = {
 	set_variable = { ffu2_doc_cost_land_25_trig = ffu2_doc_cost_land_25 }
 	subtract_from_variable = { ffu2_doc_cost_land_25_trig = 1 }
 
-
-
-
-	# Unlocked counters for Officer Corps badges
 	set_variable = { ffu2_doc_count_land = 0 }
 	if = { limit = { has_tech = ww1_infantry } add_to_variable = { ffu2_doc_count_land = 1 } }
 	if = { limit = { has_tech = infantry_charge } add_to_variable = { ffu2_doc_count_land = 1 } }
@@ -117,26 +121,1284 @@ ffu2_grant_land_doctrine_bonus_50_x2 = {
 	}
 }
 
-
-
-
 ffu2_spend_land_50 = {
-	set_temp_variable = { ffu2_neg = ffu2_doc_cost_land_50 }
-	multiply_temp_variable = { ffu2_neg = -1 }
-	army_experience = ffu2_neg
+	ffu2_recalc_legacy_doctrine_costs = yes
+	set_temp_variable = { ffu2_sp = ffu2_doc_cost_land_50 }
+	multiply_temp_variable = { ffu2_sp = -1 }
+	army_experience = var:ffu2_sp
 	if = {
 		limit = { check_variable = { ffu2_doc_bonus_land_uses > 0 } }
 		subtract_from_variable = { ffu2_doc_bonus_land_uses = 1 }
-		if = { limit = { check_variable = { ffu2_doc_bonus_land_uses < 1 } } clear_variable = ffu2_doc_bonus_land_uses clear_variable = ffu2_doc_bonus_land_pct }
+		if = {
+			limit = { check_variable = { ffu2_doc_bonus_land_uses < 1 } }
+			set_variable = { ffu2_doc_bonus_land_uses = 0 }
+			set_variable = { ffu2_doc_bonus_land_pct = 0 }
+		}
 	}
 }
+
 ffu2_spend_land_25 = {
-	set_temp_variable = { ffu2_neg = ffu2_doc_cost_land_25 }
-	multiply_temp_variable = { ffu2_neg = -1 }
-	army_experience = ffu2_neg
+	ffu2_recalc_legacy_doctrine_costs = yes
+	set_temp_variable = { ffu2_sp = ffu2_doc_cost_land_25 }
+	multiply_temp_variable = { ffu2_sp = -1 }
+	army_experience = var:ffu2_sp
 	if = {
 		limit = { check_variable = { ffu2_doc_bonus_land_uses > 0 } }
 		subtract_from_variable = { ffu2_doc_bonus_land_uses = 1 }
-		if = { limit = { check_variable = { ffu2_doc_bonus_land_uses < 1 } } clear_variable = ffu2_doc_bonus_land_uses clear_variable = ffu2_doc_bonus_land_pct }
+		if = {
+			limit = { check_variable = { ffu2_doc_bonus_land_uses < 1 } }
+			set_variable = { ffu2_doc_bonus_land_uses = 0 }
+			set_variable = { ffu2_doc_bonus_land_pct = 0 }
+		}
 	}
-}
+}
+
+ffu2_update_selected_doc_state = {
+	ffu2_recalc_legacy_doctrine_costs = yes
+	clr_country_flag = ffu2_selected_doc_done
+	clear_array = ffu2_preview_rows
+	if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 1 } }
+		set_variable = { ffu2_selected_doc_cost = ffu2_doc_cost_land_50 }
+		if = { limit = { has_tech = ww1_infantry } set_country_flag = ffu2_selected_doc_done }
+		add_to_array = { ffu2_preview_rows = 18 }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 2 } }
+		set_variable = { ffu2_selected_doc_cost = ffu2_doc_cost_land_50 }
+		if = { limit = { has_tech = infantry_charge } set_country_flag = ffu2_selected_doc_done }
+		add_to_array = { ffu2_preview_rows = 3 }
+		add_to_array = { ffu2_preview_rows = 54 }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 3 } }
+		set_variable = { ffu2_selected_doc_cost = ffu2_doc_cost_land_50 }
+		if = { limit = { has_tech = small_unit_raids } set_country_flag = ffu2_selected_doc_done }
+		add_to_array = { ffu2_preview_rows = 3 }
+		add_to_array = { ffu2_preview_rows = 55 }
+		add_to_array = { ffu2_preview_rows = 1 }
+		add_to_array = { ffu2_preview_rows = 6 }
+		add_to_array = { ffu2_preview_rows = 55 }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 4 } }
+		set_variable = { ffu2_selected_doc_cost = ffu2_doc_cost_land_50 }
+		if = { limit = { has_tech = dispersed_infantry_attacks } set_country_flag = ffu2_selected_doc_done }
+		add_to_array = { ffu2_preview_rows = 3 }
+		add_to_array = { ffu2_preview_rows = 55 }
+		add_to_array = { ffu2_preview_rows = 1 }
+		add_to_array = { ffu2_preview_rows = 6 }
+		add_to_array = { ffu2_preview_rows = 55 }
+		add_to_array = { ffu2_preview_rows = 54 }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 5 } }
+		set_variable = { ffu2_selected_doc_cost = ffu2_doc_cost_land_50 }
+		if = { limit = { has_tech = infiltration_attacks } set_country_flag = ffu2_selected_doc_done }
+		add_to_array = { ffu2_preview_rows = 16 }
+		add_to_array = { ffu2_preview_rows = 56 }
+		add_to_array = { ffu2_preview_rows = 1 }
+		add_to_array = { ffu2_preview_rows = 3 }
+		add_to_array = { ffu2_preview_rows = 57 }
+		add_to_array = { ffu2_preview_rows = 1 }
+		add_to_array = { ffu2_preview_rows = 6 }
+		add_to_array = { ffu2_preview_rows = 57 }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 6 } }
+		set_variable = { ffu2_selected_doc_cost = ffu2_doc_cost_land_50 }
+		if = { limit = { has_tech = night_patrols } set_country_flag = ffu2_selected_doc_done }
+		add_to_array = { ffu2_preview_rows = 16 }
+		add_to_array = { ffu2_preview_rows = 58 }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 7 } }
+		set_variable = { ffu2_selected_doc_cost = ffu2_doc_cost_land_50 }
+		if = { limit = { has_tech = stormtroopers_land } set_country_flag = ffu2_selected_doc_done }
+		add_to_array = { ffu2_preview_rows = 16 }
+		add_to_array = { ffu2_preview_rows = 56 }
+		add_to_array = { ffu2_preview_rows = 59 }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 8 } }
+		set_variable = { ffu2_selected_doc_cost = 0 }
+		if = { limit = { has_tech = complex_trench_systems } set_country_flag = ffu2_selected_doc_done }
+		add_to_array = { ffu2_preview_rows = 16 }
+		add_to_array = { ffu2_preview_rows = 60 }
+		add_to_array = { ffu2_preview_rows = 61 }
+		add_to_array = { ffu2_preview_rows = 1 }
+		add_to_array = { ffu2_preview_rows = 17 }
+		add_to_array = { ffu2_preview_rows = 19 }
+		add_to_array = { ffu2_preview_rows = 62 }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 9 } }
+		set_variable = { ffu2_selected_doc_cost = ffu2_doc_cost_land_50 }
+		if = { limit = { has_tech = offensive_trenches } set_country_flag = ffu2_selected_doc_done }
+		add_to_array = { ffu2_preview_rows = 16 }
+		add_to_array = { ffu2_preview_rows = 63 }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 10 } }
+		set_variable = { ffu2_selected_doc_cost = ffu2_doc_cost_land_50 }
+		if = { limit = { has_tech = defensive_trenches } set_country_flag = ffu2_selected_doc_done }
+		add_to_array = { ffu2_preview_rows = 20 }
+		add_to_array = { ffu2_preview_rows = 64 }
+		add_to_array = { ffu2_preview_rows = 1 }
+		add_to_array = { ffu2_preview_rows = 21 }
+		add_to_array = { ffu2_preview_rows = 65 }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 11 } }
+		set_variable = { ffu2_selected_doc_cost = ffu2_doc_cost_land_50 }
+		if = { limit = { has_tech = WW1_air_power } set_country_flag = ffu2_selected_doc_done }
+		add_to_array = { ffu2_preview_rows = 16 }
+		add_to_array = { ffu2_preview_rows = 66 }
+		add_to_array = { ffu2_preview_rows = 67 }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 12 } }
+		set_variable = { ffu2_selected_doc_cost = ffu2_doc_cost_land_50 }
+		if = { limit = { has_tech = reserve_trenches } set_country_flag = ffu2_selected_doc_done }
+		add_to_array = { ffu2_preview_rows = 16 }
+		add_to_array = { ffu2_preview_rows = 68 }
+		add_to_array = { ffu2_preview_rows = 69 }
+		add_to_array = { ffu2_preview_rows = 1 }
+		add_to_array = { ffu2_preview_rows = 20 }
+		add_to_array = { ffu2_preview_rows = 10 }
+		add_to_array = { ffu2_preview_rows = 70 }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 13 } }
+		set_variable = { ffu2_selected_doc_cost = ffu2_doc_cost_land_50 }
+		if = { limit = { has_tech = communication_trenches } set_country_flag = ffu2_selected_doc_done }
+		add_to_array = { ffu2_preview_rows = 22 }
+		add_to_array = { ffu2_preview_rows = 11 }
+		add_to_array = { ffu2_preview_rows = 71 }
+		add_to_array = { ffu2_preview_rows = 72 }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 14 } }
+		set_variable = { ffu2_selected_doc_cost = ffu2_doc_cost_land_50 }
+		if = { limit = { has_tech = WW1_air_ground } set_country_flag = ffu2_selected_doc_done }
+		add_to_array = { ffu2_preview_rows = 16 }
+		add_to_array = { ffu2_preview_rows = 73 }
+		add_to_array = { ffu2_preview_rows = 74 }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 15 } }
+		set_variable = { ffu2_selected_doc_cost = ffu2_doc_cost_land_50 }
+		if = { limit = { has_tech = logistics_trenches } set_country_flag = ffu2_selected_doc_done }
+		add_to_array = { ffu2_preview_rows = 23 }
+		add_to_array = { ffu2_preview_rows = 11 }
+		add_to_array = { ffu2_preview_rows = 75 }
+		add_to_array = { ffu2_preview_rows = 76 }
+		add_to_array = { ffu2_preview_rows = 77 }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 16 } }
+		set_variable = { ffu2_selected_doc_cost = ffu2_doc_cost_land_50 }
+		if = { limit = { has_tech = barbed_wire } set_country_flag = ffu2_selected_doc_done }
+		add_to_array = { ffu2_preview_rows = 16 }
+		add_to_array = { ffu2_preview_rows = 78 }
+		add_to_array = { ffu2_preview_rows = 79 }
+		add_to_array = { ffu2_preview_rows = 1 }
+		add_to_array = { ffu2_preview_rows = 4 }
+		add_to_array = { ffu2_preview_rows = 70 }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 17 } }
+		set_variable = { ffu2_selected_doc_cost = ffu2_doc_cost_land_50 }
+		if = { limit = { has_tech = pillboxes } set_country_flag = ffu2_selected_doc_done }
+		add_to_array = { ffu2_preview_rows = 16 }
+		add_to_array = { ffu2_preview_rows = 80 }
+		add_to_array = { ffu2_preview_rows = 81 }
+		add_to_array = { ffu2_preview_rows = 1 }
+		add_to_array = { ffu2_preview_rows = 4 }
+		add_to_array = { ffu2_preview_rows = 82 }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 18 } }
+		set_variable = { ffu2_selected_doc_cost = ffu2_doc_cost_land_50 }
+		if = { limit = { has_tech = sniper_pits } set_country_flag = ffu2_selected_doc_done }
+		add_to_array = { ffu2_preview_rows = 24 }
+		add_to_array = { ffu2_preview_rows = 64 }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 19 } }
+		set_variable = { ffu2_selected_doc_cost = ffu2_doc_cost_land_50 }
+		if = { limit = { has_tech = nomans_land_saps } set_country_flag = ffu2_selected_doc_done }
+		add_to_array = { ffu2_preview_rows = 21 }
+		add_to_array = { ffu2_preview_rows = 10 }
+		add_to_array = { ffu2_preview_rows = 57 }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 20 } }
+		set_variable = { ffu2_selected_doc_cost = ffu2_doc_cost_land_50 }
+		if = { limit = { has_tech = tunnel_mines } set_country_flag = ffu2_selected_doc_done }
+		add_to_array = { ffu2_preview_rows = 16 }
+		add_to_array = { ffu2_preview_rows = 83 }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 21 } }
+		set_variable = { ffu2_selected_doc_cost = ffu2_doc_cost_land_50 }
+		if = { limit = { has_tech = fortress_trenches } set_country_flag = ffu2_selected_doc_done }
+		add_to_array = { ffu2_preview_rows = 16 }
+		add_to_array = { ffu2_preview_rows = 84 }
+		add_to_array = { ffu2_preview_rows = 85 }
+		add_to_array = { ffu2_preview_rows = 1 }
+		add_to_array = { ffu2_preview_rows = 4 }
+		add_to_array = { ffu2_preview_rows = 76 }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 22 } }
+		set_variable = { ffu2_selected_doc_cost = ffu2_doc_cost_land_50 }
+		if = { limit = { has_tech = basic_MG_defences } set_country_flag = ffu2_selected_doc_done }
+		add_to_array = { ffu2_preview_rows = 25 }
+		add_to_array = { ffu2_preview_rows = 86 }
+		add_to_array = { ffu2_preview_rows = 82 }
+		add_to_array = { ffu2_preview_rows = 1 }
+		add_to_array = { ffu2_preview_rows = 26 }
+		add_to_array = { ffu2_preview_rows = 87 }
+		add_to_array = { ffu2_preview_rows = 76 }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 23 } }
+		set_variable = { ffu2_selected_doc_cost = ffu2_doc_cost_land_50 }
+		if = { limit = { has_tech = multiple_MG_nests } set_country_flag = ffu2_selected_doc_done }
+		add_to_array = { ffu2_preview_rows = 25 }
+		add_to_array = { ffu2_preview_rows = 72 }
+		add_to_array = { ffu2_preview_rows = 1 }
+		add_to_array = { ffu2_preview_rows = 26 }
+		add_to_array = { ffu2_preview_rows = 72 }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 24 } }
+		set_variable = { ffu2_selected_doc_cost = ffu2_doc_cost_land_50 }
+		if = { limit = { has_tech = enfilade_MG_fire_fields } set_country_flag = ffu2_selected_doc_done }
+		add_to_array = { ffu2_preview_rows = 25 }
+		add_to_array = { ffu2_preview_rows = 86 }
+		add_to_array = { ffu2_preview_rows = 88 }
+		add_to_array = { ffu2_preview_rows = 82 }
+		add_to_array = { ffu2_preview_rows = 1 }
+		add_to_array = { ffu2_preview_rows = 26 }
+		add_to_array = { ffu2_preview_rows = 87 }
+		add_to_array = { ffu2_preview_rows = 89 }
+		add_to_array = { ffu2_preview_rows = 76 }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 25 } }
+		set_variable = { ffu2_selected_doc_cost = ffu2_doc_cost_land_50 }
+		if = { limit = { has_tech = infantry_MG_coordination } set_country_flag = ffu2_selected_doc_done }
+		add_to_array = { ffu2_preview_rows = 3 }
+		add_to_array = { ffu2_preview_rows = 86 }
+		add_to_array = { ffu2_preview_rows = 88 }
+		add_to_array = { ffu2_preview_rows = 1 }
+		add_to_array = { ffu2_preview_rows = 25 }
+		add_to_array = { ffu2_preview_rows = 90 }
+		add_to_array = { ffu2_preview_rows = 91 }
+		add_to_array = { ffu2_preview_rows = 1 }
+		add_to_array = { ffu2_preview_rows = 26 }
+		add_to_array = { ffu2_preview_rows = 90 }
+		add_to_array = { ffu2_preview_rows = 91 }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 26 } }
+		set_variable = { ffu2_selected_doc_cost = ffu2_doc_cost_land_50 }
+		if = { limit = { has_tech = MG_support_infantry_doctrine } set_country_flag = ffu2_selected_doc_done }
+		add_to_array = { ffu2_preview_rows = 3 }
+		add_to_array = { ffu2_preview_rows = 75 }
+		add_to_array = { ffu2_preview_rows = 82 }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 27 } }
+		set_variable = { ffu2_selected_doc_cost = ffu2_doc_cost_land_50 }
+		if = { limit = { has_tech = Infantry_support_MG_doctrine } set_country_flag = ffu2_selected_doc_done }
+		add_to_array = { ffu2_preview_rows = 25 }
+		add_to_array = { ffu2_preview_rows = 92 }
+		add_to_array = { ffu2_preview_rows = 93 }
+		add_to_array = { ffu2_preview_rows = 72 }
+		add_to_array = { ffu2_preview_rows = 1 }
+		add_to_array = { ffu2_preview_rows = 26 }
+		add_to_array = { ffu2_preview_rows = 92 }
+		add_to_array = { ffu2_preview_rows = 93 }
+		add_to_array = { ffu2_preview_rows = 72 }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 28 } }
+		set_variable = { ffu2_selected_doc_cost = ffu2_doc_cost_land_50 }
+		if = { limit = { has_tech = ww1_artillery } set_country_flag = ffu2_selected_doc_done }
+		add_to_array = { ffu2_preview_rows = 18 }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 29 } }
+		set_variable = { ffu2_selected_doc_cost = ffu2_doc_cost_land_50 }
+		if = { limit = { has_tech = artillery_concentration } set_country_flag = ffu2_selected_doc_done }
+		add_to_array = { ffu2_preview_rows = 27 }
+		add_to_array = { ffu2_preview_rows = 12 }
+		add_to_array = { ffu2_preview_rows = 86 }
+		add_to_array = { ffu2_preview_rows = 1 }
+		add_to_array = { ffu2_preview_rows = 28 }
+		add_to_array = { ffu2_preview_rows = 12 }
+		add_to_array = { ffu2_preview_rows = 86 }
+		add_to_array = { ffu2_preview_rows = 1 }
+		add_to_array = { ffu2_preview_rows = 29 }
+		add_to_array = { ffu2_preview_rows = 12 }
+		add_to_array = { ffu2_preview_rows = 86 }
+		add_to_array = { ffu2_preview_rows = 1 }
+		add_to_array = { ffu2_preview_rows = 30 }
+		add_to_array = { ffu2_preview_rows = 12 }
+		add_to_array = { ffu2_preview_rows = 86 }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 30 } }
+		set_variable = { ffu2_selected_doc_cost = ffu2_doc_cost_land_50 }
+		if = { limit = { has_tech = ww1_airdoctrine } set_country_flag = ffu2_selected_doc_done }
+		add_to_array = { ffu2_preview_rows = 16 }
+		add_to_array = { ffu2_preview_rows = 66 }
+		add_to_array = { ffu2_preview_rows = 67 }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 31 } }
+		set_variable = { ffu2_selected_doc_cost = ffu2_doc_cost_land_50 }
+		if = { limit = { has_tech = offensive_prep_fire } set_country_flag = ffu2_selected_doc_done }
+		add_to_array = { ffu2_preview_rows = 16 }
+		add_to_array = { ffu2_preview_rows = 94 }
+		add_to_array = { ffu2_preview_rows = 1 }
+		add_to_array = { ffu2_preview_rows = 27 }
+		add_to_array = { ffu2_preview_rows = 12 }
+		add_to_array = { ffu2_preview_rows = 86 }
+		add_to_array = { ffu2_preview_rows = 1 }
+		add_to_array = { ffu2_preview_rows = 28 }
+		add_to_array = { ffu2_preview_rows = 12 }
+		add_to_array = { ffu2_preview_rows = 86 }
+		add_to_array = { ffu2_preview_rows = 1 }
+		add_to_array = { ffu2_preview_rows = 29 }
+		add_to_array = { ffu2_preview_rows = 12 }
+		add_to_array = { ffu2_preview_rows = 86 }
+		add_to_array = { ffu2_preview_rows = 1 }
+		add_to_array = { ffu2_preview_rows = 30 }
+		add_to_array = { ffu2_preview_rows = 12 }
+		add_to_array = { ffu2_preview_rows = 86 }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 32 } }
+		set_variable = { ffu2_selected_doc_cost = ffu2_doc_cost_land_50 }
+		if = { limit = { has_tech = continuous_fire } set_country_flag = ffu2_selected_doc_done }
+		add_to_array = { ffu2_preview_rows = 16 }
+		add_to_array = { ffu2_preview_rows = 94 }
+		add_to_array = { ffu2_preview_rows = 1 }
+		add_to_array = { ffu2_preview_rows = 27 }
+		add_to_array = { ffu2_preview_rows = 12 }
+		add_to_array = { ffu2_preview_rows = 86 }
+		add_to_array = { ffu2_preview_rows = 1 }
+		add_to_array = { ffu2_preview_rows = 28 }
+		add_to_array = { ffu2_preview_rows = 12 }
+		add_to_array = { ffu2_preview_rows = 86 }
+		add_to_array = { ffu2_preview_rows = 1 }
+		add_to_array = { ffu2_preview_rows = 29 }
+		add_to_array = { ffu2_preview_rows = 12 }
+		add_to_array = { ffu2_preview_rows = 86 }
+		add_to_array = { ffu2_preview_rows = 1 }
+		add_to_array = { ffu2_preview_rows = 30 }
+		add_to_array = { ffu2_preview_rows = 12 }
+		add_to_array = { ffu2_preview_rows = 86 }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 33 } }
+		set_variable = { ffu2_selected_doc_cost = ffu2_doc_cost_land_50 }
+		if = { limit = { has_tech = harassment_fire } set_country_flag = ffu2_selected_doc_done }
+		add_to_array = { ffu2_preview_rows = 16 }
+		add_to_array = { ffu2_preview_rows = 94 }
+		add_to_array = { ffu2_preview_rows = 1 }
+		add_to_array = { ffu2_preview_rows = 5 }
+		add_to_array = { ffu2_preview_rows = 95 }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 34 } }
+		set_variable = { ffu2_selected_doc_cost = ffu2_doc_cost_land_50 }
+		if = { limit = { has_tech = rear_area_bombardment } set_country_flag = ffu2_selected_doc_done }
+		add_to_array = { ffu2_preview_rows = 16 }
+		add_to_array = { ffu2_preview_rows = 94 }
+		add_to_array = { ffu2_preview_rows = 1 }
+		add_to_array = { ffu2_preview_rows = 5 }
+		add_to_array = { ffu2_preview_rows = 57 }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 35 } }
+		set_variable = { ffu2_selected_doc_cost = ffu2_doc_cost_land_50 }
+		if = { limit = { has_tech = dummy_barrage } set_country_flag = ffu2_selected_doc_done }
+		add_to_array = { ffu2_preview_rows = 16 }
+		add_to_array = { ffu2_preview_rows = 94 }
+		add_to_array = { ffu2_preview_rows = 1 }
+		add_to_array = { ffu2_preview_rows = 7 }
+		add_to_array = { ffu2_preview_rows = 57 }
+		add_to_array = { ffu2_preview_rows = 92 }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 36 } }
+		set_variable = { ffu2_selected_doc_cost = ffu2_doc_cost_land_50 }
+		if = { limit = { has_tech = standing_barrage } set_country_flag = ffu2_selected_doc_done }
+		add_to_array = { ffu2_preview_rows = 16 }
+		add_to_array = { ffu2_preview_rows = 94 }
+		add_to_array = { ffu2_preview_rows = 1 }
+		add_to_array = { ffu2_preview_rows = 5 }
+		add_to_array = { ffu2_preview_rows = 76 }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 37 } }
+		set_variable = { ffu2_selected_doc_cost = ffu2_doc_cost_land_50 }
+		if = { limit = { has_tech = box_barrage } set_country_flag = ffu2_selected_doc_done }
+		add_to_array = { ffu2_preview_rows = 16 }
+		add_to_array = { ffu2_preview_rows = 94 }
+		add_to_array = { ffu2_preview_rows = 1 }
+		add_to_array = { ffu2_preview_rows = 5 }
+		add_to_array = { ffu2_preview_rows = 86 }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 38 } }
+		set_variable = { ffu2_selected_doc_cost = ffu2_doc_cost_land_50 }
+		if = { limit = { has_tech = block_barrage } set_country_flag = ffu2_selected_doc_done }
+		add_to_array = { ffu2_preview_rows = 16 }
+		add_to_array = { ffu2_preview_rows = 94 }
+		add_to_array = { ffu2_preview_rows = 1 }
+		add_to_array = { ffu2_preview_rows = 5 }
+		add_to_array = { ffu2_preview_rows = 76 }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 39 } }
+		set_variable = { ffu2_selected_doc_cost = ffu2_doc_cost_land_50 }
+		if = { limit = { has_tech = creeping_barrage } set_country_flag = ffu2_selected_doc_done }
+		add_to_array = { ffu2_preview_rows = 16 }
+		add_to_array = { ffu2_preview_rows = 94 }
+		add_to_array = { ffu2_preview_rows = 1 }
+		add_to_array = { ffu2_preview_rows = 5 }
+		add_to_array = { ffu2_preview_rows = 57 }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 40 } }
+		set_variable = { ffu2_selected_doc_cost = ffu2_doc_cost_land_50 }
+		if = { limit = { has_tech = rolling_barrage } set_country_flag = ffu2_selected_doc_done }
+		add_to_array = { ffu2_preview_rows = 16 }
+		add_to_array = { ffu2_preview_rows = 94 }
+		add_to_array = { ffu2_preview_rows = 1 }
+		add_to_array = { ffu2_preview_rows = 22 }
+		add_to_array = { ffu2_preview_rows = 12 }
+		add_to_array = { ffu2_preview_rows = 87 }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 41 } }
+		set_variable = { ffu2_selected_doc_cost = ffu2_doc_cost_land_50 }
+		if = { limit = { has_tech = artillery_observers } set_country_flag = ffu2_selected_doc_done }
+		add_to_array = { ffu2_preview_rows = 5 }
+		add_to_array = { ffu2_preview_rows = 54 }
+		add_to_array = { ffu2_preview_rows = 70 }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 42 } }
+		set_variable = { ffu2_selected_doc_cost = ffu2_doc_cost_land_50 }
+		if = { limit = { has_tech = balloon_observers } set_country_flag = ffu2_selected_doc_done }
+		add_to_array = { ffu2_preview_rows = 5 }
+		add_to_array = { ffu2_preview_rows = 75 }
+		add_to_array = { ffu2_preview_rows = 82 }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 43 } }
+		set_variable = { ffu2_selected_doc_cost = ffu2_doc_cost_land_50 }
+		if = { limit = { has_tech = aircraft_observers } set_country_flag = ffu2_selected_doc_done }
+		add_to_array = { ffu2_preview_rows = 5 }
+		add_to_array = { ffu2_preview_rows = 75 }
+		add_to_array = { ffu2_preview_rows = 82 }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 44 } }
+		set_variable = { ffu2_selected_doc_cost = ffu2_doc_cost_land_50 }
+		if = { limit = { has_tech = WW1_air_control } set_country_flag = ffu2_selected_doc_done }
+		add_to_array = { ffu2_preview_rows = 16 }
+		add_to_array = { ffu2_preview_rows = 96 }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 45 } }
+		set_variable = { ffu2_selected_doc_cost = ffu2_doc_cost_land_50 }
+		if = { limit = { has_tech = foot_runners } set_country_flag = ffu2_selected_doc_done }
+		add_to_array = { ffu2_preview_rows = 16 }
+		add_to_array = { ffu2_preview_rows = 97 }
+		add_to_array = { ffu2_preview_rows = 98 }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 46 } }
+		set_variable = { ffu2_selected_doc_cost = ffu2_doc_cost_land_50 }
+		if = { limit = { has_tech = carrier_pidgeons } set_country_flag = ffu2_selected_doc_done }
+		add_to_array = { ffu2_preview_rows = 16 }
+		add_to_array = { ffu2_preview_rows = 97 }
+		add_to_array = { ffu2_preview_rows = 98 }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 47 } }
+		set_variable = { ffu2_selected_doc_cost = ffu2_doc_cost_land_50 }
+		if = { limit = { has_tech = telephone_communications } set_country_flag = ffu2_selected_doc_done }
+		add_to_array = { ffu2_preview_rows = 16 }
+		add_to_array = { ffu2_preview_rows = 99 }
+		add_to_array = { ffu2_preview_rows = 1 }
+		add_to_array = { ffu2_preview_rows = 22 }
+		add_to_array = { ffu2_preview_rows = 100 }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 48 } }
+		set_variable = { ffu2_selected_doc_cost = ffu2_doc_cost_land_50 }
+		if = { limit = { has_tech = WW1_air_bomb } set_country_flag = ffu2_selected_doc_done }
+		add_to_array = { ffu2_preview_rows = 16 }
+		add_to_array = { ffu2_preview_rows = 101 }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 49 } }
+		set_variable = { ffu2_selected_doc_cost = ffu2_doc_cost_land_50 }
+		if = { limit = { has_tech = mobile_doctrines } set_country_flag = ffu2_selected_doc_done }
+		add_to_array = { ffu2_preview_rows = 18 }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 50 } }
+		set_variable = { ffu2_selected_doc_cost = ffu2_doc_cost_land_50 }
+		if = { limit = { has_tech = cavalry_charges } set_country_flag = ffu2_selected_doc_done }
+		add_to_array = { ffu2_preview_rows = 31 }
+		add_to_array = { ffu2_preview_rows = 102 }
+		add_to_array = { ffu2_preview_rows = 54 }
+		add_to_array = { ffu2_preview_rows = 1 }
+		add_to_array = { ffu2_preview_rows = 32 }
+		add_to_array = { ffu2_preview_rows = 102 }
+		add_to_array = { ffu2_preview_rows = 54 }
+		add_to_array = { ffu2_preview_rows = 1 }
+		add_to_array = { ffu2_preview_rows = 33 }
+		add_to_array = { ffu2_preview_rows = 102 }
+		add_to_array = { ffu2_preview_rows = 54 }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 51 } }
+		set_variable = { ffu2_selected_doc_cost = ffu2_doc_cost_land_50 }
+		if = { limit = { has_tech = cavalry_dismounting } set_country_flag = ffu2_selected_doc_done }
+		add_to_array = { ffu2_preview_rows = 31 }
+		add_to_array = { ffu2_preview_rows = 102 }
+		add_to_array = { ffu2_preview_rows = 82 }
+		add_to_array = { ffu2_preview_rows = 1 }
+		add_to_array = { ffu2_preview_rows = 32 }
+		add_to_array = { ffu2_preview_rows = 102 }
+		add_to_array = { ffu2_preview_rows = 82 }
+		add_to_array = { ffu2_preview_rows = 1 }
+		add_to_array = { ffu2_preview_rows = 33 }
+		add_to_array = { ffu2_preview_rows = 102 }
+		add_to_array = { ffu2_preview_rows = 82 }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 52 } }
+		set_variable = { ffu2_selected_doc_cost = ffu2_doc_cost_land_50 }
+		if = { limit = { has_tech = cavalry_exploitation } set_country_flag = ffu2_selected_doc_done }
+		add_to_array = { ffu2_preview_rows = 31 }
+		add_to_array = { ffu2_preview_rows = 57 }
+		add_to_array = { ffu2_preview_rows = 86 }
+		add_to_array = { ffu2_preview_rows = 1 }
+		add_to_array = { ffu2_preview_rows = 32 }
+		add_to_array = { ffu2_preview_rows = 57 }
+		add_to_array = { ffu2_preview_rows = 86 }
+		add_to_array = { ffu2_preview_rows = 1 }
+		add_to_array = { ffu2_preview_rows = 33 }
+		add_to_array = { ffu2_preview_rows = 103 }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 53 } }
+		set_variable = { ffu2_selected_doc_cost = ffu2_doc_cost_land_50 }
+		if = { limit = { has_tech = armor_support } set_country_flag = ffu2_selected_doc_done }
+		add_to_array = { ffu2_preview_rows = 2 }
+		add_to_array = { ffu2_preview_rows = 104 }
+		add_to_array = { ffu2_preview_rows = 1 }
+		add_to_array = { ffu2_preview_rows = 8 }
+		add_to_array = { ffu2_preview_rows = 104 }
+		add_to_array = { ffu2_preview_rows = 1 }
+		add_to_array = { ffu2_preview_rows = 34 }
+		add_to_array = { ffu2_preview_rows = 104 }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 54 } }
+		set_variable = { ffu2_selected_doc_cost = ffu2_doc_cost_land_50 }
+		if = { limit = { has_tech = infantry_tank_coordination } set_country_flag = ffu2_selected_doc_done }
+		add_to_array = { ffu2_preview_rows = 8 }
+		add_to_array = { ffu2_preview_rows = 105 }
+		add_to_array = { ffu2_preview_rows = 106 }
+		add_to_array = { ffu2_preview_rows = 57 }
+		add_to_array = { ffu2_preview_rows = 72 }
+		add_to_array = { ffu2_preview_rows = 1 }
+		add_to_array = { ffu2_preview_rows = 35 }
+		add_to_array = { ffu2_preview_rows = 92 }
+		add_to_array = { ffu2_preview_rows = 72 }
+		add_to_array = { ffu2_preview_rows = 107 }
+		add_to_array = { ffu2_preview_rows = 1 }
+		add_to_array = { ffu2_preview_rows = 34 }
+		add_to_array = { ffu2_preview_rows = 107 }
+		add_to_array = { ffu2_preview_rows = 108 }
+		add_to_array = { ffu2_preview_rows = 1 }
+		add_to_array = { ffu2_preview_rows = 17 }
+		add_to_array = { ffu2_preview_rows = 36 }
+		add_to_array = { ffu2_preview_rows = 37 }
+		add_to_array = { ffu2_preview_rows = 38 }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 55 } }
+		set_variable = { ffu2_selected_doc_cost = ffu2_doc_cost_land_50 }
+		if = { limit = { has_tech = infantry_tank_artillery_coordination } set_country_flag = ffu2_selected_doc_done }
+		add_to_array = { ffu2_preview_rows = 8 }
+		add_to_array = { ffu2_preview_rows = 105 }
+		add_to_array = { ffu2_preview_rows = 106 }
+		add_to_array = { ffu2_preview_rows = 57 }
+		add_to_array = { ffu2_preview_rows = 72 }
+		add_to_array = { ffu2_preview_rows = 1 }
+		add_to_array = { ffu2_preview_rows = 35 }
+		add_to_array = { ffu2_preview_rows = 92 }
+		add_to_array = { ffu2_preview_rows = 72 }
+		add_to_array = { ffu2_preview_rows = 1 }
+		add_to_array = { ffu2_preview_rows = 34 }
+		add_to_array = { ffu2_preview_rows = 108 }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 56 } }
+		set_variable = { ffu2_selected_doc_cost = ffu2_doc_cost_land_50 }
+		if = { limit = { has_tech = anti_tank_traps } set_country_flag = ffu2_selected_doc_done }
+		add_to_array = { ffu2_preview_rows = 4 }
+		add_to_array = { ffu2_preview_rows = 93 }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 57 } }
+		set_variable = { ffu2_selected_doc_cost = ffu2_doc_cost_land_50 }
+		if = { limit = { has_tech = infantry_AT_defences } set_country_flag = ffu2_selected_doc_done }
+		add_to_array = { ffu2_preview_rows = 3 }
+		add_to_array = { ffu2_preview_rows = 109 }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 58 } }
+		set_variable = { ffu2_selected_doc_cost = ffu2_doc_cost_land_25 }
+		if = { limit = { has_tech = tactics_start_tech } set_country_flag = ffu2_selected_doc_done }
+		add_to_array = { ffu2_preview_rows = 17 }
+		add_to_array = { ffu2_preview_rows = 39 }
+		add_to_array = { ffu2_preview_rows = 110 }
+		add_to_array = { ffu2_preview_rows = 1 }
+		add_to_array = { ffu2_preview_rows = 40 }
+		add_to_array = { ffu2_preview_rows = 111 }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 59 } }
+		set_variable = { ffu2_selected_doc_cost = ffu2_doc_cost_land_25 }
+		if = { limit = { has_tech = offencive_tactic_1 } set_country_flag = ffu2_selected_doc_done }
+		add_to_array = { ffu2_preview_rows = 17 }
+		add_to_array = { ffu2_preview_rows = 41 }
+		add_to_array = { ffu2_preview_rows = 112 }
+		add_to_array = { ffu2_preview_rows = 113 }
+		add_to_array = { ffu2_preview_rows = 114 }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 60 } }
+		set_variable = { ffu2_selected_doc_cost = ffu2_doc_cost_land_25 }
+		if = { limit = { has_tech = offencive_tactic_2 } set_country_flag = ffu2_selected_doc_done }
+		add_to_array = { ffu2_preview_rows = 17 }
+		add_to_array = { ffu2_preview_rows = 42 }
+		add_to_array = { ffu2_preview_rows = 115 }
+		add_to_array = { ffu2_preview_rows = 1 }
+		add_to_array = { ffu2_preview_rows = 43 }
+		add_to_array = { ffu2_preview_rows = 116 }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 61 } }
+		set_variable = { ffu2_selected_doc_cost = ffu2_doc_cost_land_25 }
+		if = { limit = { has_tech = offencive_tactic_3 } set_country_flag = ffu2_selected_doc_done }
+		add_to_array = { ffu2_preview_rows = 17 }
+		add_to_array = { ffu2_preview_rows = 44 }
+		add_to_array = { ffu2_preview_rows = 117 }
+		add_to_array = { ffu2_preview_rows = 118 }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 62 } }
+		set_variable = { ffu2_selected_doc_cost = ffu2_doc_cost_land_25 }
+		if = { limit = { has_tech = offencive_tactic_4 } set_country_flag = ffu2_selected_doc_done }
+		add_to_array = { ffu2_preview_rows = 17 }
+		add_to_array = { ffu2_preview_rows = 45 }
+		add_to_array = { ffu2_preview_rows = 112 }
+		add_to_array = { ffu2_preview_rows = 119 }
+		add_to_array = { ffu2_preview_rows = 120 }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 63 } }
+		set_variable = { ffu2_selected_doc_cost = ffu2_doc_cost_land_25 }
+		if = { limit = { has_tech = defencive_tactic_1 } set_country_flag = ffu2_selected_doc_done }
+		add_to_array = { ffu2_preview_rows = 17 }
+		add_to_array = { ffu2_preview_rows = 46 }
+		add_to_array = { ffu2_preview_rows = 121 }
+		add_to_array = { ffu2_preview_rows = 111 }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 64 } }
+		set_variable = { ffu2_selected_doc_cost = ffu2_doc_cost_land_25 }
+		if = { limit = { has_tech = defencive_tactic_2 } set_country_flag = ffu2_selected_doc_done }
+		add_to_array = { ffu2_preview_rows = 17 }
+		add_to_array = { ffu2_preview_rows = 47 }
+		add_to_array = { ffu2_preview_rows = 122 }
+		add_to_array = { ffu2_preview_rows = 123 }
+		add_to_array = { ffu2_preview_rows = 1 }
+		add_to_array = { ffu2_preview_rows = 48 }
+		add_to_array = { ffu2_preview_rows = 124 }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 65 } }
+		set_variable = { ffu2_selected_doc_cost = ffu2_doc_cost_land_25 }
+		if = { limit = { has_tech = defencive_tactic_3 } set_country_flag = ffu2_selected_doc_done }
+		add_to_array = { ffu2_preview_rows = 17 }
+		add_to_array = { ffu2_preview_rows = 49 }
+		add_to_array = { ffu2_preview_rows = 122 }
+		add_to_array = { ffu2_preview_rows = 125 }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 66 } }
+		set_variable = { ffu2_selected_doc_cost = ffu2_doc_cost_land_25 }
+		if = { limit = { has_tech = defencive_tactic_4 } set_country_flag = ffu2_selected_doc_done }
+		add_to_array = { ffu2_preview_rows = 17 }
+		add_to_array = { ffu2_preview_rows = 50 }
+		add_to_array = { ffu2_preview_rows = 126 }
+		add_to_array = { ffu2_preview_rows = 124 }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 67 } }
+		set_variable = { ffu2_selected_doc_cost = ffu2_doc_cost_land_25 }
+		if = { limit = { has_tech = ultimate_tactic } set_country_flag = ffu2_selected_doc_done }
+		add_to_array = { ffu2_preview_rows = 16 }
+		add_to_array = { ffu2_preview_rows = 127 }
+		add_to_array = { ffu2_preview_rows = 128 }
+		add_to_array = { ffu2_preview_rows = 1 }
+		add_to_array = { ffu2_preview_rows = 17 }
+		add_to_array = { ffu2_preview_rows = 51 }
+		add_to_array = { ffu2_preview_rows = 129 }
+		add_to_array = { ffu2_preview_rows = 119 }
+		add_to_array = { ffu2_preview_rows = 120 }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 68 } }
+		set_variable = { ffu2_selected_doc_cost = ffu2_doc_cost_land_50 }
+		if = { limit = { has_tech = armored_car_recon } set_country_flag = ffu2_selected_doc_done }
+		add_to_array = { ffu2_preview_rows = 29 }
+		add_to_array = { ffu2_preview_rows = 130 }
+		add_to_array = { ffu2_preview_rows = 131 }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 69 } }
+		set_variable = { ffu2_selected_doc_cost = ffu2_doc_cost_land_50 }
+		if = { limit = { has_tech = motorcycle_liaison } set_country_flag = ffu2_selected_doc_done }
+		add_to_array = { ffu2_preview_rows = 16 }
+		add_to_array = { ffu2_preview_rows = 132 }
+		add_to_array = { ffu2_preview_rows = 133 }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 70 } }
+		set_variable = { ffu2_selected_doc_cost = ffu2_doc_cost_land_50 }
+		if = { limit = { has_tech = staff_officer_vehicles } set_country_flag = ffu2_selected_doc_done }
+		add_to_array = { ffu2_preview_rows = 16 }
+		add_to_array = { ffu2_preview_rows = 134 }
+		add_to_array = { ffu2_preview_rows = 56 }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 71 } }
+		set_variable = { ffu2_selected_doc_cost = ffu2_doc_cost_land_50 }
+		if = { limit = { has_tech = ww1_battlefield_support } set_country_flag = ffu2_selected_doc_done }
+		add_to_array = { ffu2_preview_rows = 18 }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 72 } }
+		set_variable = { ffu2_selected_doc_cost = ffu2_doc_cost_land_50 }
+		if = { limit = { has_tech = battlefield_commissions } set_country_flag = ffu2_selected_doc_done }
+		add_to_array = { ffu2_preview_rows = 16 }
+		add_to_array = { ffu2_preview_rows = 69 }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 73 } }
+		set_variable = { ffu2_selected_doc_cost = ffu2_doc_cost_land_50 }
+		if = { limit = { has_tech = weather_reporting } set_country_flag = ffu2_selected_doc_done }
+		add_to_array = { ffu2_preview_rows = 16 }
+		add_to_array = { ffu2_preview_rows = 135 }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 74 } }
+		set_variable = { ffu2_selected_doc_cost = ffu2_doc_cost_land_50 }
+		if = { limit = { has_tech = WW1_air_naval } set_country_flag = ffu2_selected_doc_done }
+		add_to_array = { ffu2_preview_rows = 16 }
+		add_to_array = { ffu2_preview_rows = 136 }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 75 } }
+		set_variable = { ffu2_selected_doc_cost = ffu2_doc_cost_land_50 }
+		if = { limit = { has_tech = terrain_mapping } set_country_flag = ffu2_selected_doc_done }
+		add_to_array = { ffu2_preview_rows = 16 }
+		add_to_array = { ffu2_preview_rows = 137 }
+		add_to_array = { ffu2_preview_rows = 138 }
+		add_to_array = { ffu2_preview_rows = 1 }
+		add_to_array = { ffu2_preview_rows = 4 }
+		add_to_array = { ffu2_preview_rows = 139 }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 76 } }
+		set_variable = { ffu2_selected_doc_cost = ffu2_doc_cost_land_50 }
+		if = { limit = { has_tech = WW1_air_survey } set_country_flag = ffu2_selected_doc_done }
+		add_to_array = { ffu2_preview_rows = 16 }
+		add_to_array = { ffu2_preview_rows = 66 }
+		add_to_array = { ffu2_preview_rows = 67 }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 77 } }
+		set_variable = { ffu2_selected_doc_cost = ffu2_doc_cost_land_50 }
+		if = { limit = { has_tech = ww1_airdoctrine_6 } set_country_flag = ffu2_selected_doc_done }
+		add_to_array = { ffu2_preview_rows = 16 }
+		add_to_array = { ffu2_preview_rows = 66 }
+		add_to_array = { ffu2_preview_rows = 67 }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 78 } }
+		set_variable = { ffu2_selected_doc_cost = ffu2_doc_cost_land_50 }
+		if = { limit = { has_tech = camouflage_positions } set_country_flag = ffu2_selected_doc_done }
+		add_to_array = { ffu2_preview_rows = 16 }
+		add_to_array = { ffu2_preview_rows = 69 }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 79 } }
+		set_variable = { ffu2_selected_doc_cost = ffu2_doc_cost_land_50 }
+		if = { limit = { has_tech = AA_positions } set_country_flag = ffu2_selected_doc_done }
+		add_to_array = { ffu2_preview_rows = 4 }
+		add_to_array = { ffu2_preview_rows = 140 }
+		add_to_array = { ffu2_preview_rows = 1 }
+		add_to_array = { ffu2_preview_rows = 17 }
+		add_to_array = { ffu2_preview_rows = 52 }
+		add_to_array = { ffu2_preview_rows = 141 }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 80 } }
+		set_variable = { ffu2_selected_doc_cost = ffu2_doc_cost_land_50 }
+		if = { limit = { has_tech = first_aid_stations } set_country_flag = ffu2_selected_doc_done }
+		add_to_array = { ffu2_preview_rows = 16 }
+		add_to_array = { ffu2_preview_rows = 68 }
+		add_to_array = { ffu2_preview_rows = 1 }
+		add_to_array = { ffu2_preview_rows = 53 }
+		add_to_array = { ffu2_preview_rows = 11 }
+		add_to_array = { ffu2_preview_rows = 142 }
+	}
+}
+
+ffu2_unlock_selected_doc = {
+	if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 1 } ffu2_doc_avail_ww1_infantry = yes }
+		ffu2_spend_land_50 = yes
+		set_technology = { ww1_infantry = 1 popup = no }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 2 } ffu2_doc_avail_infantry_charge = yes }
+		ffu2_spend_land_50 = yes
+		set_technology = { infantry_charge = 1 popup = no }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 3 } ffu2_doc_avail_small_unit_raids = yes }
+		ffu2_spend_land_50 = yes
+		set_technology = { small_unit_raids = 1 popup = no }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 4 } ffu2_doc_avail_dispersed_infantry_attacks = yes }
+		ffu2_spend_land_50 = yes
+		set_technology = { dispersed_infantry_attacks = 1 popup = no }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 5 } ffu2_doc_avail_infiltration_attacks = yes }
+		ffu2_spend_land_50 = yes
+		set_technology = { infiltration_attacks = 1 popup = no }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 6 } ffu2_doc_avail_night_patrols = yes }
+		ffu2_spend_land_50 = yes
+		set_technology = { night_patrols = 1 popup = no }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 7 } ffu2_doc_avail_stormtroopers_land = yes }
+		ffu2_spend_land_50 = yes
+		set_technology = { stormtroopers_land = 1 popup = no }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 8 } ffu2_doc_avail_complex_trench_systems = yes }
+		set_technology = { complex_trench_systems = 1 popup = no }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 9 } ffu2_doc_avail_offensive_trenches = yes }
+		ffu2_spend_land_50 = yes
+		set_technology = { offensive_trenches = 1 popup = no }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 10 } ffu2_doc_avail_defensive_trenches = yes }
+		ffu2_spend_land_50 = yes
+		set_technology = { defensive_trenches = 1 popup = no }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 11 } ffu2_doc_avail_WW1_air_power = yes }
+		ffu2_spend_land_50 = yes
+		set_technology = { WW1_air_power = 1 popup = no }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 12 } ffu2_doc_avail_reserve_trenches = yes }
+		ffu2_spend_land_50 = yes
+		set_technology = { reserve_trenches = 1 popup = no }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 13 } ffu2_doc_avail_communication_trenches = yes }
+		ffu2_spend_land_50 = yes
+		set_technology = { communication_trenches = 1 popup = no }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 14 } ffu2_doc_avail_WW1_air_ground = yes }
+		ffu2_spend_land_50 = yes
+		set_technology = { WW1_air_ground = 1 popup = no }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 15 } ffu2_doc_avail_logistics_trenches = yes }
+		ffu2_spend_land_50 = yes
+		set_technology = { logistics_trenches = 1 popup = no }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 16 } ffu2_doc_avail_barbed_wire = yes }
+		ffu2_spend_land_50 = yes
+		set_technology = { barbed_wire = 1 popup = no }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 17 } ffu2_doc_avail_pillboxes = yes }
+		ffu2_spend_land_50 = yes
+		set_technology = { pillboxes = 1 popup = no }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 18 } ffu2_doc_avail_sniper_pits = yes }
+		ffu2_spend_land_50 = yes
+		set_technology = { sniper_pits = 1 popup = no }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 19 } ffu2_doc_avail_nomans_land_saps = yes }
+		ffu2_spend_land_50 = yes
+		set_technology = { nomans_land_saps = 1 popup = no }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 20 } ffu2_doc_avail_tunnel_mines = yes }
+		ffu2_spend_land_50 = yes
+		set_technology = { tunnel_mines = 1 popup = no }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 21 } ffu2_doc_avail_fortress_trenches = yes }
+		ffu2_spend_land_50 = yes
+		set_technology = { fortress_trenches = 1 popup = no }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 22 } ffu2_doc_avail_basic_MG_defences = yes }
+		ffu2_spend_land_50 = yes
+		set_technology = { basic_MG_defences = 1 popup = no }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 23 } ffu2_doc_avail_multiple_MG_nests = yes }
+		ffu2_spend_land_50 = yes
+		set_technology = { multiple_MG_nests = 1 popup = no }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 24 } ffu2_doc_avail_enfilade_MG_fire_fields = yes }
+		ffu2_spend_land_50 = yes
+		set_technology = { enfilade_MG_fire_fields = 1 popup = no }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 25 } ffu2_doc_avail_infantry_MG_coordination = yes }
+		ffu2_spend_land_50 = yes
+		set_technology = { infantry_MG_coordination = 1 popup = no }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 26 } ffu2_doc_avail_MG_support_infantry_doctrine = yes }
+		ffu2_spend_land_50 = yes
+		set_technology = { MG_support_infantry_doctrine = 1 popup = no }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 27 } ffu2_doc_avail_Infantry_support_MG_doctrine = yes }
+		ffu2_spend_land_50 = yes
+		set_technology = { Infantry_support_MG_doctrine = 1 popup = no }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 28 } ffu2_doc_avail_ww1_artillery = yes }
+		ffu2_spend_land_50 = yes
+		set_technology = { ww1_artillery = 1 popup = no }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 29 } ffu2_doc_avail_artillery_concentration = yes }
+		ffu2_spend_land_50 = yes
+		set_technology = { artillery_concentration = 1 popup = no }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 30 } ffu2_doc_avail_ww1_airdoctrine = yes }
+		ffu2_spend_land_50 = yes
+		set_technology = { ww1_airdoctrine = 1 popup = no }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 31 } ffu2_doc_avail_offensive_prep_fire = yes }
+		ffu2_spend_land_50 = yes
+		set_technology = { offensive_prep_fire = 1 popup = no }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 32 } ffu2_doc_avail_continuous_fire = yes }
+		ffu2_spend_land_50 = yes
+		set_technology = { continuous_fire = 1 popup = no }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 33 } ffu2_doc_avail_harassment_fire = yes }
+		ffu2_spend_land_50 = yes
+		set_technology = { harassment_fire = 1 popup = no }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 34 } ffu2_doc_avail_rear_area_bombardment = yes }
+		ffu2_spend_land_50 = yes
+		set_technology = { rear_area_bombardment = 1 popup = no }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 35 } ffu2_doc_avail_dummy_barrage = yes }
+		ffu2_spend_land_50 = yes
+		set_technology = { dummy_barrage = 1 popup = no }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 36 } ffu2_doc_avail_standing_barrage = yes }
+		ffu2_spend_land_50 = yes
+		set_technology = { standing_barrage = 1 popup = no }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 37 } ffu2_doc_avail_box_barrage = yes }
+		ffu2_spend_land_50 = yes
+		set_technology = { box_barrage = 1 popup = no }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 38 } ffu2_doc_avail_block_barrage = yes }
+		ffu2_spend_land_50 = yes
+		set_technology = { block_barrage = 1 popup = no }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 39 } ffu2_doc_avail_creeping_barrage = yes }
+		ffu2_spend_land_50 = yes
+		set_technology = { creeping_barrage = 1 popup = no }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 40 } ffu2_doc_avail_rolling_barrage = yes }
+		ffu2_spend_land_50 = yes
+		set_technology = { rolling_barrage = 1 popup = no }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 41 } ffu2_doc_avail_artillery_observers = yes }
+		ffu2_spend_land_50 = yes
+		set_technology = { artillery_observers = 1 popup = no }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 42 } ffu2_doc_avail_balloon_observers = yes }
+		ffu2_spend_land_50 = yes
+		set_technology = { balloon_observers = 1 popup = no }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 43 } ffu2_doc_avail_aircraft_observers = yes }
+		ffu2_spend_land_50 = yes
+		set_technology = { aircraft_observers = 1 popup = no }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 44 } ffu2_doc_avail_WW1_air_control = yes }
+		ffu2_spend_land_50 = yes
+		set_technology = { WW1_air_control = 1 popup = no }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 45 } ffu2_doc_avail_foot_runners = yes }
+		ffu2_spend_land_50 = yes
+		set_technology = { foot_runners = 1 popup = no }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 46 } ffu2_doc_avail_carrier_pidgeons = yes }
+		ffu2_spend_land_50 = yes
+		set_technology = { carrier_pidgeons = 1 popup = no }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 47 } ffu2_doc_avail_telephone_communications = yes }
+		ffu2_spend_land_50 = yes
+		set_technology = { telephone_communications = 1 popup = no }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 48 } ffu2_doc_avail_WW1_air_bomb = yes }
+		ffu2_spend_land_50 = yes
+		set_technology = { WW1_air_bomb = 1 popup = no }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 49 } ffu2_doc_avail_mobile_doctrines = yes }
+		ffu2_spend_land_50 = yes
+		set_technology = { mobile_doctrines = 1 popup = no }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 50 } ffu2_doc_avail_cavalry_charges = yes }
+		ffu2_spend_land_50 = yes
+		set_technology = { cavalry_charges = 1 popup = no }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 51 } ffu2_doc_avail_cavalry_dismounting = yes }
+		ffu2_spend_land_50 = yes
+		set_technology = { cavalry_dismounting = 1 popup = no }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 52 } ffu2_doc_avail_cavalry_exploitation = yes }
+		ffu2_spend_land_50 = yes
+		set_technology = { cavalry_exploitation = 1 popup = no }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 53 } ffu2_doc_avail_armor_support = yes }
+		ffu2_spend_land_50 = yes
+		set_technology = { armor_support = 1 popup = no }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 54 } ffu2_doc_avail_infantry_tank_coordination = yes }
+		ffu2_spend_land_50 = yes
+		set_technology = { infantry_tank_coordination = 1 popup = no }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 55 } ffu2_doc_avail_infantry_tank_artillery_coordination = yes }
+		ffu2_spend_land_50 = yes
+		set_technology = { infantry_tank_artillery_coordination = 1 popup = no }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 56 } ffu2_doc_avail_anti_tank_traps = yes }
+		ffu2_spend_land_50 = yes
+		set_technology = { anti_tank_traps = 1 popup = no }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 57 } ffu2_doc_avail_infantry_AT_defences = yes }
+		ffu2_spend_land_50 = yes
+		set_technology = { infantry_AT_defences = 1 popup = no }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 58 } ffu2_doc_avail_tactics_start_tech = yes }
+		ffu2_spend_land_25 = yes
+		set_technology = { tactics_start_tech = 1 popup = no }
+		unlock_tactic = tactic_basic_attack
+		unlock_tactic = tactic_basic_defend
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 59 } ffu2_doc_avail_offencive_tactic_1 = yes }
+		ffu2_spend_land_25 = yes
+		set_technology = { offencive_tactic_1 = 1 popup = no }
+		unlock_tactic = tactic_banzai_charge
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 60 } ffu2_doc_avail_offencive_tactic_2 = yes }
+		ffu2_spend_land_25 = yes
+		set_technology = { offencive_tactic_2 = 1 popup = no }
+		unlock_tactic = tactic_planned_attack
+		unlock_tactic = tactic_shock
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 61 } ffu2_doc_avail_offencive_tactic_3 = yes }
+		ffu2_spend_land_25 = yes
+		set_technology = { offencive_tactic_3 = 1 popup = no }
+		unlock_tactic = tactic_barrage
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 62 } ffu2_doc_avail_offencive_tactic_4 = yes }
+		ffu2_spend_land_25 = yes
+		set_technology = { offencive_tactic_4 = 1 popup = no }
+		unlock_tactic = tactic_breakthrough
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 63 } ffu2_doc_avail_defencive_tactic_1 = yes }
+		ffu2_spend_land_25 = yes
+		set_technology = { defencive_tactic_1 = 1 popup = no }
+		unlock_tactic = tactic_elastic_defense
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 64 } ffu2_doc_avail_defencive_tactic_2 = yes }
+		ffu2_spend_land_25 = yes
+		set_technology = { defencive_tactic_2 = 1 popup = no }
+		unlock_tactic = tactic_delay
+		unlock_tactic = tactic_counterattack
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 65 } ffu2_doc_avail_defencive_tactic_3 = yes }
+		ffu2_spend_land_25 = yes
+		set_technology = { defencive_tactic_3 = 1 popup = no }
+		unlock_tactic = tactic_tactical_withdrawal
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 66 } ffu2_doc_avail_defencive_tactic_4 = yes }
+		ffu2_spend_land_25 = yes
+		set_technology = { defencive_tactic_4 = 1 popup = no }
+		unlock_tactic = tactic_overwhelming_fire
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 67 } ffu2_doc_avail_ultimate_tactic = yes }
+		ffu2_spend_land_25 = yes
+		set_technology = { ultimate_tactic = 1 popup = no }
+		unlock_tactic = tactic_blitz
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 68 } ffu2_doc_avail_armored_car_recon = yes }
+		ffu2_spend_land_50 = yes
+		set_technology = { armored_car_recon = 1 popup = no }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 69 } ffu2_doc_avail_motorcycle_liaison = yes }
+		ffu2_spend_land_50 = yes
+		set_technology = { motorcycle_liaison = 1 popup = no }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 70 } ffu2_doc_avail_staff_officer_vehicles = yes }
+		ffu2_spend_land_50 = yes
+		set_technology = { staff_officer_vehicles = 1 popup = no }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 71 } ffu2_doc_avail_ww1_battlefield_support = yes }
+		ffu2_spend_land_50 = yes
+		set_technology = { ww1_battlefield_support = 1 popup = no }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 72 } ffu2_doc_avail_battlefield_commissions = yes }
+		ffu2_spend_land_50 = yes
+		set_technology = { battlefield_commissions = 1 popup = no }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 73 } ffu2_doc_avail_weather_reporting = yes }
+		ffu2_spend_land_50 = yes
+		set_technology = { weather_reporting = 1 popup = no }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 74 } ffu2_doc_avail_WW1_air_naval = yes }
+		ffu2_spend_land_50 = yes
+		set_technology = { WW1_air_naval = 1 popup = no }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 75 } ffu2_doc_avail_terrain_mapping = yes }
+		ffu2_spend_land_50 = yes
+		set_technology = { terrain_mapping = 1 popup = no }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 76 } ffu2_doc_avail_WW1_air_survey = yes }
+		ffu2_spend_land_50 = yes
+		set_technology = { WW1_air_survey = 1 popup = no }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 77 } ffu2_doc_avail_ww1_airdoctrine_6 = yes }
+		ffu2_spend_land_50 = yes
+		set_technology = { ww1_airdoctrine_6 = 1 popup = no }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 78 } ffu2_doc_avail_camouflage_positions = yes }
+		ffu2_spend_land_50 = yes
+		set_technology = { camouflage_positions = 1 popup = no }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 79 } ffu2_doc_avail_AA_positions = yes }
+		ffu2_spend_land_50 = yes
+		set_technology = { AA_positions = 1 popup = no }
+	}
+	else_if = {
+		limit = { check_variable = { ffu2_selected_doc_id = 80 } ffu2_doc_avail_first_aid_stations = yes }
+		ffu2_spend_land_50 = yes
+		set_technology = { first_aid_stations = 1 popup = no }
+	}
+	ffu2_recalc_legacy_doctrine_costs = yes
+	clr_country_flag = ffu2_doc_preview_open
+	clr_country_flag = ffu2_selected_doc_done
+	clear_array = ffu2_preview_rows
+}
