@@ -72,6 +72,10 @@
 
  faq_event_generic.9.desc:0 "The Entente are at a disadvantage in 1914 and early 1915, but get much stronger over time. Early on, they need to prevent the Central Powers from focusing down any one front. \n Belgium info: Belgium does not capitulate, due to holding the Channel Islands and the Isle of Man. \n Romania info: You can send volunteers to Russia once the Ottomans join. You can then join the war by decision, any time you want after 1 May 1915."
 
+ decision_allow_FAQ:0 "Show decision FAQ"
+
+ close_FAQ:0 "Close decision FAQ"
+
  faq_generic:0 "FAQ about meta"
 
  faq_generic2:0 "FAQ about Offensive"
