@@ -236,6 +236,15 @@
  GER_auxiliary_service_law:0 "Закон о вспомогательном обслуживании"
  GER_auxiliary_service_law_desc:0 ""
 
+ GER_bop_emergency_rationing_idea:0 "Чрезвычайное снабжение тыла"
+ GER_bop_emergency_rationing_idea_desc:0 "Часть гражданской промышленности перенаправлена на поддержку прифронтовых городов и беженцев ради стабилизации тыла."
+
+ GER_bop_homeland_counterattack_idea:0 "Контрудар за родные земли"
+ GER_bop_homeland_counterattack_idea_desc:0 "Немецкие части на коренных территориях империи получили приказ любой ценой выбить противника за границу."
+
+ GER_bop_military_censorship_idea:0 "Военная цензура и осадное положение"
+ GER_bop_military_censorship_idea_desc:0 "Жёсткий контроль ОХЛ над тыловыми округами и прессой сдерживает панику, но сковывает политическую жизнь."
+
  GER_counter_tannenberg:0 "Битва при Танненберге"
 
  GER_Endsieg:0 "Операция «Окончательная победа»"

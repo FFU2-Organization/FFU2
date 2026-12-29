@@ -171,4 +171,33 @@ spriteTypes = {
 		name = "GFX_bop_SOV_RUS_sixth_debuff"
 		texturefile = "gfx/interface/bop/bop_SOV_RUS_sixth_debuff.dds"
 	}
+
+	spriteType = {
+		name = "GFX_bop_GER_border_strain"
+		texturefile = "gfx/interface/bop/bop_GER_border_strain.dds"
+	}
+	spriteType = {
+		name = "GFX_bop_GER_ohl_control"
+		texturefile = "gfx/interface/bop/bop_GER_ohl_control.dds"
+	}
+	spriteType = {
+		name = "GFX_bop_GER_ohl_initiative"
+		texturefile = "gfx/interface/bop/bop_GER_ohl_initiative.dds"
+	}
+	spriteType = {
+		name = "GFX_bop_GER_ohl_triumph"
+		texturefile = "gfx/interface/bop/bop_GER_ohl_triumph.dds"
+	}
+	spriteType = {
+		name = "GFX_bop_GER_berlin_alarm"
+		texturefile = "gfx/interface/bop/bop_GER_berlin_alarm.dds"
+	}
+	spriteType = {
+		name = "GFX_bop_GER_rear_panic"
+		texturefile = "gfx/interface/bop/bop_GER_rear_panic.dds"
+	}
+	spriteType = {
+		name = "GFX_bop_GER_strategic_crisis"
+		texturefile = "gfx/interface/bop/bop_GER_strategic_crisis.dds"
+	}
 }

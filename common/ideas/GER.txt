@@ -231,6 +231,63 @@ ideas = {
 			}
 		}
 
+		GER_konigsberg_lost = {
+			picture = GER_fan_prussian_militarism
+			allowed = {
+				original_TAG = GER
+			}
+			modifier = {
+				political_power_cost = 0.125
+				stability_weekly = -0.002
+				war_support_weekly = -0.001
+			}
+			targeted_modifier = {
+				TAG = FRA
+				attack_bonus_against = -0.075
+				defense_bonus_against = -0.075
+			}
+		}
+
+		# [Система войны GER на два фронта] Временные идеи от активных решений BoP
+		# (выдаются в common/decisions/GER.txt -> GER_home_front_bop_decisions):
+		#   - GER_bop_homeland_counterattack_idea  (45 дн., «Контрудар за родные земли»)
+		#   - GER_bop_military_censorship_idea     (90 дн., «Военная цензура и осадное положение»)
+		#   - GER_bop_emergency_rationing_idea     (90 дн., «Чрезвычайное снабжение тыла»)
+		GER_bop_homeland_counterattack_idea = {
+			picture = GER_fan_prussian_militarism
+			allowed = {
+				original_tag = GER
+			}
+			modifier = {
+				army_core_attack_factor = 0.10
+				army_core_defence_factor = 0.10
+				army_org_regain = 0.05
+			}
+		}
+
+		GER_bop_military_censorship_idea = {
+			picture = generic_intel_bonus
+			allowed = {
+				original_tag = GER
+			}
+			modifier = {
+				political_power_gain = -0.10
+				war_support_factor = 0.05
+			}
+		}
+
+		GER_bop_emergency_rationing_idea = {
+			picture = generic_goods_red_bonus
+			allowed = {
+				original_tag = GER
+			}
+			modifier = {
+				consumer_goods_expected_value = 0.05
+				stability_factor = 0.05
+				war_support_factor = 0.05
+			}
+		}
+
 		GER_industrialized_warfare = {
 			ledger = army
 			picture = ger_rebuild_the_nation

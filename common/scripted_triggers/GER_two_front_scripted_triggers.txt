@@ -1,0 +1,54 @@
+################################################################################
+# СИСТЕМА ВОЙНЫ ГЕРМАНИИ НА ДВА ФРОНТА — СПИСКИ КОРОК (ВОСТОК / ЗАПАД)
+#
+# Что здесь находится:
+#   Разбиение всех немецких коренных регионов (кроме Люксембурга 46 и Мемеля 75)
+#   на две непересекающиеся группы. Используется в подсчёте потерь,
+#   ослаблении Плана Шлиффена, стейтовых модификаторах и подсветке карты.
+#
+# Как искать нужное:
+#   - GER_is_two_front_core_state — любая учитываемая корка GER (кроме 46 и 75).
+#                                   Чтобы исключить ещё какой-то мелкий стейт,
+#                                   просто добавьте сюда NOT = { state = ID }.
+#   - GER_is_east_core_state      — 15 восточных корок (их потеря режет Шлиффен
+#                                   и открывает развилку Мольтке).
+#   - GER_is_west_core_state      — все остальные 18 корок GER (автоматически:
+#                                   всё из GER_is_two_front_core_state не с Востока).
+#
+# Если нужно перенести регион с Запада на Восток (или наоборот) — просто
+# добавьте или уберите его ID в GER_is_east_core_state.
+################################################################################
+
+GER_is_two_front_core_state = {
+	is_core_of = GER
+	NOT = { state = 46 } # Luxemburg
+	NOT = { state = 75 } # Memel
+}
+
+GER_is_east_core_state = {
+	GER_is_two_front_core_state = yes
+	OR = {
+		state = 23  # Konigsberg
+		state = 74  # Ermland-Masuren
+		state = 81  # Danzig
+		state = 82  # Hinterpommern
+		state = 240 # Poznan
+		state = 280 # Ostmark
+		state = 281 # Oberschlesien
+		state = 282 # Niederschesien
+		state = 80  # Vorpommern
+		state = 426 # Rugen
+		state = 79  # Mecklenburg
+		state = 95  # Brandenburg
+		state = 97  # Sachsen
+		state = 446 # Erzgebirge
+		state = 96  # Thuringen
+		state = 440  # Thuringen
+		state = 441  # Thuringen
+	}
+}
+
+GER_is_west_core_state = {
+	GER_is_two_front_core_state = yes
+	NOT = { GER_is_east_core_state = yes }
+}

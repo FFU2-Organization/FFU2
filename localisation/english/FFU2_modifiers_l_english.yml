@@ -160,11 +160,22 @@
 
  GER_schlieffen_offensive_modifier:0 "Schlieffen Plan"
 
- GER_bop_home_front_modifier:0 "Two-Front War Pressure"
- GER_bop_home_front_modifier_tt:0 "Lost German core states: §R[?GER.GER_lost_cores_total|0]§! (East: §Y[?GER.GER_lost_east_cores_count|0]§! / West: §Y[?GER.GER_lost_west_cores_count|0]§!)\nCurrent Schlieffen Plan strength: §Y+[?GER.GER_schlieffen_attack|0%]§! attack & breakthrough\n§G0 lost cores§!: restores stability (+3.0% weekly)\n§Y1 lost core§!: minor strain (-1.5% weekly)\n§R2+ lost cores§!: escalating home front crisis (-4% / -8% / up to -25% weekly)"
+ GER_bop_home_front_modifier:0 "Two-Front War"
+ GER_bop_home_front_modifier_tt:0 "Lost cores: §R[?GER.GER_lost_cores_total|0]§! (East: §Y[?GER.GER_lost_east_cores_count|0]§! | West: §Y[?GER.GER_lost_west_cores_count|0]§!)[GetGerSchlieffenBopStatus]\n§g(each capped at 4)§!"
+ GER_bop_schlieffen_active_tt:0 "\nSchlieffen Plan: §Y+[?GER.GER_schlieffen_attack|0%]§! (§Rweakened by East only§!)"
+ GER_bop_schlieffen_moltke_east_tt:0 "\nSchlieffen Plan: §Y+[?GER.GER_schlieffen_attack|0%]§! (corps sent East)"
+ GER_bop_schlieffen_moltke_west_tt:0 "\nSchlieffen Plan: §G+[?GER.GER_schlieffen_attack|0%]§! (all-in Paris, min +15%)"
+ GER_bop_schlieffen_inactive_tt:0 ""
+ GER_bop_regen_active_tt:0 "§G0§!: auto-recovery §G+3% weekly§! (up to +20%)"
+ GER_bop_regen_capped_tt:0 "§G0§!: auto-recovery capped at §G+20%§! - push via victories & decisions"
 
- ENTENTE_german_invasion_momentum_modifier:0 "Invasion of Germany Momentum"
- ENTENTE_german_invasion_momentum_modifier_tt:0 "Controlled German core states: §G[?ENTENTE_held_ger_cores|0]§! (scales up to 4 states)"
+ GER_moltke_east_defense_modifier:0 "Western Reinforcements"
+
+ SOV_german_invasion_momentum_modifier:0 "Invasion Momentum (Russia)"
+ SOV_german_invasion_momentum_modifier_tt:0 "German cores held by Russia: §G[?SOV.SOV_held_ger_cores|0]/4§!\nApplies only inside Germany."
+
+ FRA_german_invasion_momentum_modifier:0 "Invasion Momentum (West)"
+ FRA_german_invasion_momentum_modifier_tt:0 "German cores held by FRA/ENG/BEL: §G[?FRA.FRA_held_ger_cores|0]/4§!\nApplies only inside Germany."
 
  SOV_RUS_bop_lost_cores_modifier:0 "Lost Cores (Balance of Power)"
  SOV_RUS_bop_lost_cores_modifier_tt:0 "Balance of Power: [GetSovBopPositionStatus]\nCaptured German cores: [GetSovBopGerCoresStatus]\nCaptured Austro-Hungarian cores: [GetSovBopAusCoresStatus]\nCaptured Turkish cores: [GetSovBopTurCoresStatus]\nLost cores (western / Russian): §Y[?SOV.SOV_bop_lost_polish_cores_count|0]§! / §Y[?SOV.SOV_bop_lost_russian_cores_count|0]§!"

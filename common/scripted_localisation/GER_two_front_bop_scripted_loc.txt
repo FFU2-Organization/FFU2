@@ -1,0 +1,204 @@
+################################################################################
+# СИСТЕМА ВОЙНЫ ГЕРМАНИИ НА ДВА ФРОНТА — СКРИПТОВАЯ ЛОКАЛИЗАЦИЯ
+#
+# Что здесь находится:
+#   Динамические вставки текста для подсказки модификатора GER_bop_home_front_modifier.
+#
+# Как искать нужное:
+#   - GetGerSchlieffenBopStatus — показывает строку о силе Плана Шлиффена
+#     (с учётом выбора Мольтке) только пока активен флаг GER_schlieffen_active
+#     (50 или 70 дней). После окончания возвращает пустой ключ.
+#   - GetGerBopPassiveRegenStatus — переключает строку о пассивном авторосте
+#     шкалы (+3%/нед. до +20% vs «лимит +20% достигнут»).
+#   - GetGerObj* — иконка выполнения (галочка/крестик) для 9 городов и 6 порогов
+#     потерь в подсказке GER_bop_show_frontline_targets_desc.
+#
+# Сами тексты ключей лежат в localisation/*/FFU2_modifiers_l_*.yml и FFU2_decisions_l_*.yml.
+################################################################################
+
+defined_text = {
+	name = GetGerSchlieffenBopStatus
+	text = {
+		trigger = {
+			GER = {
+				has_country_flag = GER_schlieffen_active
+				has_country_flag = GER_moltke_chose_east
+			}
+		}
+		localization_key = GER_bop_schlieffen_moltke_east_tt
+	}
+	text = {
+		trigger = {
+			GER = {
+				has_country_flag = GER_schlieffen_active
+				has_country_flag = GER_moltke_chose_west
+			}
+		}
+		localization_key = GER_bop_schlieffen_moltke_west_tt
+	}
+	text = {
+		trigger = {
+			GER = {
+				has_country_flag = GER_schlieffen_active
+			}
+		}
+		localization_key = GER_bop_schlieffen_active_tt
+	}
+	text = {
+		localization_key = GER_bop_schlieffen_inactive_tt
+	}
+}
+
+defined_text = {
+	name = GetGerBopPassiveRegenStatus
+	text = {
+		trigger = {
+			GER = {
+				has_power_balance = { id = GER_home_front_bop }
+				check_variable = { GER_lost_cores_total = 0 }
+				NOT = { power_balance_value = { id = GER_home_front_bop value < 0.20 } }
+			}
+		}
+		localization_key = GER_bop_regen_capped_tt
+	}
+	text = {
+		localization_key = GER_bop_regen_active_tt
+	}
+}
+
+### OHL Key Targets & Casualties completion icons (£trigger_yes / £trigger_no)
+
+defined_text = {
+	name = GetGerObjBrussels
+	text = {
+		trigger = { GER = { has_country_flag = GER_bop_victory_brussels } }
+		localization_key = GER_bop_target_yes
+	}
+	text = { localization_key = GER_bop_target_no }
+}
+
+defined_text = {
+	name = GetGerObjChampagne
+	text = {
+		trigger = { GER = { has_country_flag = GER_bop_victory_champagne } }
+		localization_key = GER_bop_target_yes
+	}
+	text = { localization_key = GER_bop_target_no }
+}
+
+defined_text = {
+	name = GetGerObjAmiens
+	text = {
+		trigger = { GER = { has_country_flag = GER_bop_victory_amiens } }
+		localization_key = GER_bop_target_yes
+	}
+	text = { localization_key = GER_bop_target_no }
+}
+
+defined_text = {
+	name = GetGerObjParis
+	text = {
+		trigger = { GER = { has_country_flag = GER_bop_victory_paris } }
+		localization_key = GER_bop_target_yes
+	}
+	text = { localization_key = GER_bop_target_no }
+}
+
+defined_text = {
+	name = GetGerObjWarsaw
+	text = {
+		trigger = { GER = { has_country_flag = GER_bop_victory_warsaw } }
+		localization_key = GER_bop_target_yes
+	}
+	text = { localization_key = GER_bop_target_no }
+}
+
+defined_text = {
+	name = GetGerObjRiga
+	text = {
+		trigger = { GER = { has_country_flag = GER_bop_victory_riga } }
+		localization_key = GER_bop_target_yes
+	}
+	text = { localization_key = GER_bop_target_no }
+}
+
+defined_text = {
+	name = GetGerObjMinsk
+	text = {
+		trigger = { GER = { has_country_flag = GER_bop_victory_minsk } }
+		localization_key = GER_bop_target_yes
+	}
+	text = { localization_key = GER_bop_target_no }
+}
+
+defined_text = {
+	name = GetGerObjKiev
+	text = {
+		trigger = { GER = { has_country_flag = GER_bop_victory_kiev } }
+		localization_key = GER_bop_target_yes
+	}
+	text = { localization_key = GER_bop_target_no }
+}
+
+defined_text = {
+	name = GetGerObjOdesa
+	text = {
+		trigger = { GER = { has_country_flag = GER_bop_victory_odesa } }
+		localization_key = GER_bop_target_yes
+	}
+	text = { localization_key = GER_bop_target_no }
+}
+
+defined_text = {
+	name = GetGerObjSov200k
+	text = {
+		trigger = { GER = { has_country_flag = GER_bop_casualties_sov_200k } }
+		localization_key = GER_bop_target_yes
+	}
+	text = { localization_key = GER_bop_target_no }
+}
+
+defined_text = {
+	name = GetGerObjSov500k
+	text = {
+		trigger = { GER = { has_country_flag = GER_bop_casualties_sov_500k } }
+		localization_key = GER_bop_target_yes
+	}
+	text = { localization_key = GER_bop_target_no }
+}
+
+defined_text = {
+	name = GetGerObjSov1m
+	text = {
+		trigger = { GER = { has_country_flag = GER_bop_casualties_sov_1000k } }
+		localization_key = GER_bop_target_yes
+	}
+	text = { localization_key = GER_bop_target_no }
+}
+
+defined_text = {
+	name = GetGerObjFra200k
+	text = {
+		trigger = { GER = { has_country_flag = GER_bop_casualties_fra_200k } }
+		localization_key = GER_bop_target_yes
+	}
+	text = { localization_key = GER_bop_target_no }
+}
+
+defined_text = {
+	name = GetGerObjFra500k
+	text = {
+		trigger = { GER = { has_country_flag = GER_bop_casualties_fra_500k } }
+		localization_key = GER_bop_target_yes
+	}
+	text = { localization_key = GER_bop_target_no }
+}
+
+defined_text = {
+	name = GetGerObjFra1m
+	text = {
+		trigger = { GER = { has_country_flag = GER_bop_casualties_fra_1000k } }
+		localization_key = GER_bop_target_yes
+	}
+	text = { localization_key = GER_bop_target_no }
+}
