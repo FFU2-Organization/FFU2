@@ -157,7 +157,7 @@ ideas = {
 			}
 		}
 		USA_union_pacific_railway = {
-			picture = idea_USA_union_pacific_railway
+			picture = USA_union_pacific_railway
 			allowed = {
 				OR = {
 					original_TAG = USA
@@ -203,11 +203,17 @@ ideas = {
 			}
 			traits = { }
 			equipment_bonus = {
-				medium_tank_chassis = {
-					build_cost_ic = -0.025
-				}
 				light_tank_chassis = {
 					build_cost_ic = -0.025
+					instant = yes
+				}
+				heavy_tank_chassis = {
+					build_cost_ic = -0.025
+					instant = yes
+				}
+				tachanka_equipment = {
+					build_cost_ic = -0.025
+					instant = yes
 				}
 			}
 		}

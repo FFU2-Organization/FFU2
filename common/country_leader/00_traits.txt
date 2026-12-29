@@ -5229,11 +5229,8 @@ leader_traits = {
 	light_aircraft_manufacturer = {
 		random = no
 		equipment_bonus = {
-			fighter_equipment = {
-				air_agility = 0.1 maximum_speed = 0.1
-			}
-			cv_fighter_equipment = {
-				air_agility = 0.1 maximum_speed = 0.1
+			small_plane_airframe = {
+				air_agility = 0.1 maximum_speed = 0.1 instant = yes
 			}
 		}
 		
@@ -5245,11 +5242,8 @@ leader_traits = {
 	light_aircraft_manufacturer_2 = { 
 		random = no
 		equipment_bonus = {
-			fighter_equipment = {
-				air_agility = 0.2 maximum_speed = 0.1
-			}
-			cv_fighter_equipment = {
-				air_agility = 0.2 maximum_speed = 0.1
+			small_plane_airframe = {
+				air_agility = 0.2 maximum_speed = 0.1 instant = yes
 			}
 		}
 		
@@ -5262,11 +5256,11 @@ leader_traits = {
 	CAS_manufacturer = {
 		random = no
 		equipment_bonus = {
-			CAS_equipment = {
-				air_ground_attack = 0.1 reliability = 0.1
+			small_plane_cas_airframe = {
+				air_ground_attack = 0.1 reliability = 0.1 instant = yes
 			}
-			cv_CAS_equipment = {
-				air_ground_attack = 0.1 reliability = 0.1
+			cv_small_plane_cas_airframe = {
+				air_ground_attack = 0.1 reliability = 0.1 instant = yes
 			}		
 		}
 		
@@ -5278,14 +5272,11 @@ leader_traits = {
 	medium_aircraft_manufacturer = {
 		random = no
 		equipment_bonus = {
-			heavy_fighter_equipment = {
-				reliability = 0.2
+			medium_plane_airframe = {
+				reliability = 0.2 instant = yes
 			}
-			tac_bomber_equipment = {
-				reliability = 0.2
-			}
-			scout_plane_equipment = {
-				reliability = 0.2
+			small_plane_scout_plane_airframe = {
+				reliability = 0.2 instant = yes
 			}
 		}
 		
@@ -5297,15 +5288,13 @@ leader_traits = {
 	fuel_efficient_aircraft_manufacturer = { 
 		random = no
 		equipment_bonus = {
-			fighter_equipment = {
-				air_range = 0.1
+			small_plane_airframe = {
+				air_range = 0.1 instant = yes
 			}
-			heavy_fighter_equipment = {
+			medium_plane_airframe = {
 				air_range = 0.1
 				reliability = 0.2
-			}
-			tac_bomber_equipment = {
-				reliability = 0.2
+				instant = yes
 			}
 		}
 		
@@ -5317,9 +5306,8 @@ leader_traits = {
 	heavy_aircraft_manufacturer = {
 		random = no
 		equipment_bonus = {
-
-			strat_bomber_equipment = {
-				air_bombing = 0.1
+			large_plane_airframe = {
+				air_bombing = 0.1 instant = yes
 			}
 		}
 		
@@ -5331,17 +5319,8 @@ leader_traits = {
 	naval_aircraft_manufacturer = {
 		random = no
 		equipment_bonus = {
-			nav_bomber_equipment = {
-				air_range = 0.1 naval_strike_attack = 0.1
-			}
-			cv_nav_bomber_equipment = {
-				air_range = 0.1 naval_strike_attack = 0.1
-			}
-			cv_fighter_equipment = {
-				air_range = 0.1 air_agility = 0.1
-			}
-			cv_CAS_equipment = {
-				air_range = 0.1 naval_strike_attack = 0.1
+			cv_small_plane_naval_bomber_airframe = {
+				air_range = 0.1 naval_strike_attack = 0.1 instant = yes
 			}
 		}
 		
@@ -5356,9 +5335,9 @@ leader_traits = {
 
 		equipment_bonus = {
 			# FFU 1.19.3 : tank archetypes instead of the armor type (artillery is also tagged armor for the intel ledger)
-			light_tank_chassis = { reliability = 0.05 }
-			heavy_tank_chassis = { reliability = 0.05 }
-			tachanka_equipment = { reliability = 0.05 }
+			light_tank_chassis = { reliability = 0.05 instant = yes }
+			heavy_tank_chassis = { reliability = 0.05 instant = yes }
+			tachanka_equipment = { reliability = 0.05 instant = yes }
 		}
 		
 		ai_will_do = {
@@ -5385,9 +5364,9 @@ leader_traits = {
 		random = no
 		equipment_bonus = {
 			# FFU 1.19.3 : tank archetypes instead of the armor type (artillery is also tagged armor for the intel ledger)
-			light_tank_chassis = { maximum_speed = 0.05 reliability = 0.1 }
-			heavy_tank_chassis = { maximum_speed = 0.05 reliability = 0.1 }
-			tachanka_equipment = { maximum_speed = 0.05 reliability = 0.1 }
+			light_tank_chassis = { maximum_speed = 0.05 reliability = 0.1 instant = yes }
+			heavy_tank_chassis = { maximum_speed = 0.05 reliability = 0.1 instant = yes }
+			tachanka_equipment = { maximum_speed = 0.05 reliability = 0.1 instant = yes }
 		}
 		
 		ai_will_do = {
@@ -5399,9 +5378,9 @@ leader_traits = {
 		random = no
 		equipment_bonus = {
 			# FFU 1.19.3 : tank archetypes instead of the armor type (artillery is also tagged armor for the intel ledger)
-			light_tank_chassis = { soft_attack = 0.05 armor_value = 0.05 }
-			heavy_tank_chassis = { soft_attack = 0.05 armor_value = 0.05 }
-			tachanka_equipment = { soft_attack = 0.05 armor_value = 0.05 }
+			light_tank_chassis = { soft_attack = 0.05 armor_value = 0.05 instant = yes }
+			heavy_tank_chassis = { soft_attack = 0.05 armor_value = 0.05 instant = yes }
+			tachanka_equipment = { soft_attack = 0.05 armor_value = 0.05 instant = yes }
 		}
 		
 		ai_will_do = {
@@ -5413,9 +5392,9 @@ leader_traits = {
 		random = no
 		equipment_bonus = {
 			# FFU 1.19.3 : tank archetypes instead of the armor type (artillery is also tagged armor for the intel ledger)
-			light_tank_chassis = { hard_attack = 0.05 armor_value = 0.05 }
-			heavy_tank_chassis = { hard_attack = 0.05 armor_value = 0.05 }
-			tachanka_equipment = { hard_attack = 0.05 armor_value = 0.05 }
+			light_tank_chassis = { hard_attack = 0.05 armor_value = 0.05 instant = yes }
+			heavy_tank_chassis = { hard_attack = 0.05 armor_value = 0.05 instant = yes }
+			tachanka_equipment = { hard_attack = 0.05 armor_value = 0.05 instant = yes }
 		}
 		
 		ai_will_do = {
@@ -5429,9 +5408,9 @@ leader_traits = {
 
 		equipment_bonus = {
 			# FFU 1.19.3 : tank archetypes instead of the armor type (artillery is also tagged armor for the intel ledger)
-			light_tank_chassis = { reliability = 0.05 }
-			heavy_tank_chassis = { reliability = 0.05 }
-			tachanka_equipment = { reliability = 0.05 }
+			light_tank_chassis = { reliability = 0.05 instant = yes }
+			heavy_tank_chassis = { reliability = 0.05 instant = yes }
+			tachanka_equipment = { reliability = 0.05 instant = yes }
 		}
 		
 		ai_will_do = {
@@ -5443,9 +5422,9 @@ leader_traits = {
 		random = no
 		equipment_bonus = {
 			# FFU 1.19.3 : tank archetypes instead of the armor type (artillery is also tagged armor for the intel ledger)
-			light_tank_chassis = { reliability = 0.05 soft_attack = 0.05 }
-			heavy_tank_chassis = { reliability = 0.05 soft_attack = 0.05 }
-			tachanka_equipment = { reliability = 0.05 soft_attack = 0.05 }
+			light_tank_chassis = { reliability = 0.05 soft_attack = 0.05 instant = yes }
+			heavy_tank_chassis = { reliability = 0.05 soft_attack = 0.05 instant = yes }
+			tachanka_equipment = { reliability = 0.05 soft_attack = 0.05 instant = yes }
 		}
 		
 		ai_will_do = {
