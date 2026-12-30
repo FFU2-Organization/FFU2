@@ -13,9 +13,13 @@
 
  GER_home_front_crisis_side:0 "Кризис тыла"
 
- GER_ohl_control_side:0 "Контроль Ставки (OHL)"
+ GER_ohl_control_side:0 "Контроль Ставки (ОХЛ)"
 
- GER_bop_ohl_control_range:0 "Контроль ОХЛ"
+ GER_bop_ohl_control_range:0 "Устойчивый тыл"
+
+ GER_bop_ohl_initiative_range:0 "Инициатива ОХЛ"
+
+ GER_bop_ohl_triumph_range:0 "Триумф ОХЛ"
 
  GER_bop_border_strain_range:0 "Напряжение на границах"
 

@@ -236,6 +236,15 @@
  GER_auxiliary_service_law:0 "Auxiliary Service Law"
  GER_auxiliary_service_law_desc:0 ""
 
+ GER_bop_emergency_rationing_idea:0 "Emergency Home Front Relief"
+ GER_bop_emergency_rationing_idea_desc:0 "Civilian industry has been diverted to supply frontier cities and refugees to stabilize the home front."
+
+ GER_bop_homeland_counterattack_idea:0 "Counterattack for the Homeland"
+ GER_bop_homeland_counterattack_idea_desc:0 "German units fighting on imperial core territory have orders to drive enemy forces back across the border at all costs."
+
+ GER_bop_military_censorship_idea:0 "Military Censorship & State of Siege"
+ GER_bop_military_censorship_idea_desc:0 "Strict OHL oversight over rear districts and the press contains public panic at the expense of political latitude."
+
  GER_counter_tannenberg:0 "Battle of Tannenberg"
 
  GER_Endsieg:0 "Operation Ultimativsieg"
@@ -249,6 +258,9 @@
 
  GER_kogenluft_reform:0 "Kogenluft"
  GER_kogenluft_reform_desc:0 "The experience of early air combat demonstrated the need for unified air command, centralized mass production, and tactical coordination of our air fleets."
+
+ GER_konigsberg_lost:0 "Königsberg lost"
+ GER_konigsberg_lost_desc:0 "The loss of Königsberg has weakened our strategic position and morale."
 
  GER_korsettstangen:0 "Korsettstangen"
 

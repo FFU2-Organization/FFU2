@@ -1,3 +1,30 @@
+################################################################################
+# СИСТЕМА ВОЙНЫ ГЕРМАНИИ НА ДВА ФРОНТА — ШКАЛА БАЛАНСА СИЛ (BoP)
+#
+# Что здесь находится:
+#   Определение шкалы GER_home_front_bop, стартовое значение (initial_value),
+#   пороги всех зон (min/max) и их модификаторы.
+#
+# Как искать нужное:
+#   - Нейтральная зона (-15% .. +5%):       GER_bop_border_strain_range
+#   - Левая сторона (Кризис тыла, дебаффы): GER_home_front_crisis_side
+#       * -40% .. -15%  -> GER_bop_berlin_alarm_range
+#       * -70% .. -40%  -> GER_bop_rear_panic_range
+#       * -100% .. -70% -> GER_bop_strategic_crisis_range (ниже -70% запускает таймер)
+#   - Правая сторона (Контроль ОХЛ, баффы): GER_ohl_control_side
+#       * +5%  .. +40%  -> GER_bop_ohl_control_range
+#       * +40% .. +75%  -> GER_bop_ohl_initiative_range
+#       * +75% .. +100% -> GER_bop_ohl_triumph_range
+#
+# Связанные файлы системы:
+#   - Математика, формулы, потолки: common/scripted_effects/GER_two_front_scripted_effects.txt
+#   - Списки корок Восток/Запад:    common/scripted_triggers/GER_two_front_scripted_triggers.txt
+#   - Хуки и триггеры пересчёта:    common/on_actions/GER_two_front_on_actions.txt
+#   - Решения, Мольтке и таймер:    common/decisions/GER.txt (блок GER_home_front_bop_decisions)
+#   - Динамические модификаторы:    common/dynamic_modifiers/ffu_dynamic_modifiers.txt
+#   - Скриптовая локализация:       common/scripted_localisation/GER_two_front_bop_scripted_loc.txt
+################################################################################
+
 GER_home_front_bop = {
 	initial_value = 0.20
 	left_side = GER_home_front_crisis_side
@@ -11,12 +38,24 @@ GER_home_front_bop = {
 		max = 0.05
 		modifier = {
 		}
+		on_activate = {
+			set_power_balance_gfx = {
+				id = GER_home_front_bop
+				side = GER_home_front_crisis_side
+				gfx = "GFX_bop_GER_border_strain"
+			}
+			set_power_balance_gfx = {
+				id = GER_home_front_bop
+				side = GER_ohl_control_side
+				gfx = "GFX_bop_GER_border_strain"
+			}
+		}
 	}
 
 	### Left Side - Home Front Crisis
 	side = {
 		id = GER_home_front_crisis_side
-		icon = "GFX_bop_ETH_decentralisation_side"
+		icon = "GFX_bop_GER_border_strain"
 
 		range = {
 			id = GER_bop_berlin_alarm_range
@@ -27,6 +66,18 @@ GER_home_front_bop = {
 				war_support_factor = -0.05
 				supply_consumption_factor = 0.05
 				army_org_regain = -0.05
+			}
+			on_activate = {
+				set_power_balance_gfx = {
+					id = GER_home_front_bop
+					side = GER_home_front_crisis_side
+					gfx = "GFX_bop_GER_berlin_alarm"
+				}
+				set_power_balance_gfx = {
+					id = GER_home_front_bop
+					side = GER_ohl_control_side
+					gfx = "GFX_bop_GER_border_strain"
+				}
 			}
 		}
 
@@ -42,6 +93,18 @@ GER_home_front_bop = {
 				army_org_regain = -0.10
 				industrial_capacity_factory = -0.05
 				army_attack_factor = -0.05
+			}
+			on_activate = {
+				set_power_balance_gfx = {
+					id = GER_home_front_bop
+					side = GER_home_front_crisis_side
+					gfx = "GFX_bop_GER_rear_panic"
+				}
+				set_power_balance_gfx = {
+					id = GER_home_front_bop
+					side = GER_ohl_control_side
+					gfx = "GFX_bop_GER_border_strain"
+				}
 			}
 		}
 
@@ -59,20 +122,97 @@ GER_home_front_bop = {
 				army_attack_factor = -0.10
 				army_defence_factor = -0.05
 			}
+			on_activate = {
+				set_power_balance_gfx = {
+					id = GER_home_front_bop
+					side = GER_home_front_crisis_side
+					gfx = "GFX_bop_GER_strategic_crisis"
+				}
+				set_power_balance_gfx = {
+					id = GER_home_front_bop
+					side = GER_ohl_control_side
+					gfx = "GFX_bop_GER_border_strain"
+				}
+			}
 		}
 	}
 
 	### Right Side - OHL Control
 	side = {
 		id = GER_ohl_control_side
-		icon = "GFX_bop_DEN_warfare_side"
+		icon = "GFX_bop_GER_ohl_control"
 
 		range = {
 			id = GER_bop_ohl_control_range
 			min = 0.05
-			max = 1.00
+			max = 0.40
 			modifier = {
 				political_power_gain = 0.05
+				stability_factor = 0.03
+			}
+			on_activate = {
+				set_power_balance_gfx = {
+					id = GER_home_front_bop
+					side = GER_ohl_control_side
+					gfx = "GFX_bop_GER_ohl_control"
+				}
+				set_power_balance_gfx = {
+					id = GER_home_front_bop
+					side = GER_home_front_crisis_side
+					gfx = "GFX_bop_GER_border_strain"
+				}
+			}
+		}
+
+		range = {
+			id = GER_bop_ohl_initiative_range
+			min = 0.40
+			max = 0.75
+			modifier = {
+				political_power_gain = 0.10
+				stability_factor = 0.05
+				war_support_factor = 0.05
+				max_command_power = 15
+				planning_speed = 0.08
+			}
+			on_activate = {
+				set_power_balance_gfx = {
+					id = GER_home_front_bop
+					side = GER_ohl_control_side
+					gfx = "GFX_bop_GER_ohl_initiative"
+				}
+				set_power_balance_gfx = {
+					id = GER_home_front_bop
+					side = GER_home_front_crisis_side
+					gfx = "GFX_bop_GER_border_strain"
+				}
+			}
+		}
+
+		range = {
+			id = GER_bop_ohl_triumph_range
+			min = 0.75
+			max = 1.00
+			modifier = {
+				political_power_gain = 0.15
+				stability_factor = 0.08
+				war_support_factor = 0.10
+				max_command_power = 25
+				planning_speed = 0.12
+				army_org_regain = 0.05
+				industrial_capacity_factory = 0.05
+			}
+			on_activate = {
+				set_power_balance_gfx = {
+					id = GER_home_front_bop
+					side = GER_ohl_control_side
+					gfx = "GFX_bop_GER_ohl_triumph"
+				}
+				set_power_balance_gfx = {
+					id = GER_home_front_bop
+					side = GER_home_front_crisis_side
+					gfx = "GFX_bop_GER_border_strain"
+				}
 			}
 		}
 	}

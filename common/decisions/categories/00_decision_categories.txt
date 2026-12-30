@@ -192,6 +192,8 @@ SOV_RUS_balance_of_powers_decisions = {
     allowed = { TAG = SOV }
 }
 
+# [Система войны GER на два фронта] Категория решений BoP Германии.
+# Сами решения, подсветка карты, развилка Мольтке и таймер кризиса: common/decisions/GER.txt (GER_home_front_bop_decisions).
 GER_home_front_bop_decisions = {
 	icon = generic_crisis
 	allowed = { original_tag = GER }

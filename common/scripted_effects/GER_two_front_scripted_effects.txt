@@ -1,3 +1,39 @@
+################################################################################
+# СИСТЕМА ВОЙНЫ ГЕРМАНИИ НА ДВА ФРОНТА — ВСЯ ЛОГИКА И ФОРМУЛЫ (SCRIPTED EFFECTS)
+#
+# Что здесь находится:
+#   Все расчёты системы: активация BoP, подсчёт потерянных корок, недельный сдвиг,
+#   бонусы за города, ослабление Плана Шлиффена, развилка Мольтке и стейтовый
+#   «Темп вторжения» для SOV и FRA.
+#
+# Как искать нужную функцию:
+#   1. GER_init_two_front_vars_effect          — стартовые значения переменных.
+#
+#   2. GER_check_two_front_bop_activation_effect — условия вкл/выкл BoP, сброс при
+#                                              Брест-Литовске, снятие флагов Мольтке
+#                                              после Шлиффена и потолок автороста (+20%).
+#
+#   3. GER_check_frontline_victory_bop_effect  — разовые бонусы BoP за 9 городов
+#                                              (48 Брюссель, 60 Шампань, 381 Амьен,
+#                                               55 Париж, 279 Варшава, 115 Рига,
+#                                               323 Минск, 331 Киев, 188 Одесса).
+#
+#   3b. GER_check_casualty_victory_bop_effect  — разовые бонусы BoP за общие потери
+#                                              SOV и FRA (200k +5%, 500k +7.5%, 1M +10%).
+#
+#   4. GER_recalculate_two_front_state_effect  — главный пересчёт:
+#        * подсчёт GER_lost_cores_total / east / west
+#        * недельный сдвиг GER_bop_weekly_change (до 4 корок с каждой стороны,
+#          итого макс. 8 эффективных корок; clamp до -0.25/нед.) + Мольтке
+#        * сила Шлиффена GER_schlieffen_attack/breakthrough (только от Востока!)
+#        * подсчёт захваченных корок для SOV и FRA
+#
+#   5. SOV_update_invasion_momentum_effect     — стейтовый бафф SOV на корках GER (clamp до 4).
+#
+#   6. FRA_update_invasion_momentum_effect     — стейтовый бафф FRA на корках GER (clamp до 4;
+#                                              считает корки под FRA, BEL и ENG).
+################################################################################
+
 GER_init_two_front_vars_effect = {
 	GER = {
 		if = {
@@ -9,6 +45,28 @@ GER_init_two_front_vars_effect = {
 			set_variable = { GER_lost_west_cores_count = 0 }
 			set_variable = { GER_lost_cores_total = 0 }
 			set_variable = { GER_bop_weekly_change = 0 }
+		}
+	}
+	SOV = {
+		if = {
+			limit = { NOT = { has_country_flag = SOV_two_front_vars_init } }
+			set_country_flag = SOV_two_front_vars_init
+			set_variable = { SOV_held_ger_cores = 0 }
+			set_variable = { SOV_invasion_speed = 0 }
+			set_variable = { SOV_invasion_attack = 0 }
+			set_variable = { SOV_invasion_org_regain = 0 }
+			set_variable = { SOV_invasion_supplies = 0 }
+		}
+	}
+	FRA = {
+		if = {
+			limit = { NOT = { has_country_flag = FRA_two_front_vars_init } }
+			set_country_flag = FRA_two_front_vars_init
+			set_variable = { FRA_held_ger_cores = 0 }
+			set_variable = { FRA_invasion_speed = 0 }
+			set_variable = { FRA_invasion_attack = 0 }
+			set_variable = { FRA_invasion_org_regain = 0 }
+			set_variable = { FRA_invasion_supplies = 0 }
 		}
 	}
 }
@@ -47,6 +105,8 @@ GER_check_two_front_bop_activation_effect = {
 					}
 					add_dynamic_modifier = { modifier = GER_bop_home_front_modifier }
 				}
+				GER_check_frontline_victory_bop_effect = yes
+				GER_check_casualty_victory_bop_effect = yes
 				GER_recalculate_two_front_state_effect = yes
 			}
 		}
@@ -62,6 +122,332 @@ GER_check_two_front_bop_activation_effect = {
 			set_variable = { GER_bop_weekly_change = 0 }
 			GER_recalculate_two_front_state_effect = yes
 		}
+
+		# Ensure Brest-Litovsk clears Soviet invasion momentum even if BoP was inactive
+		if = {
+			limit = {
+				has_global_flag = kis_brestlitovsk
+				NOT = { has_country_flag = GER_brest_two_front_recalc_done }
+			}
+			set_country_flag = GER_brest_two_front_recalc_done
+			GER_recalculate_two_front_state_effect = yes
+		}
+
+		# Clear Moltke temporary BoP modifiers once Schlieffen expires
+		if = {
+			limit = {
+				NOT = { has_country_flag = GER_schlieffen_active }
+				OR = {
+					has_country_flag = GER_moltke_chose_east
+					has_country_flag = GER_moltke_chose_west
+				}
+			}
+			clr_country_flag = GER_moltke_chose_east
+			clr_country_flag = GER_moltke_chose_west
+			GER_recalculate_two_front_state_effect = yes
+		}
+
+		# Cap passive BoP regeneration at 0.20 (above 0.20 requires victories or decisions)
+		if = {
+			limit = {
+				has_power_balance = { id = GER_home_front_bop }
+				check_variable = { GER_lost_cores_total = 0 }
+			}
+			if = {
+				limit = {
+					power_balance_value = { id = GER_home_front_bop value < 0.20 }
+					NOT = { check_variable = { GER_bop_weekly_change = 0.03 } }
+				}
+				set_variable = { GER_bop_weekly_change = 0.03 }
+			}
+			else_if = {
+				limit = {
+					NOT = { power_balance_value = { id = GER_home_front_bop value < 0.20 } }
+					NOT = { check_variable = { GER_bop_weekly_change = 0 } }
+				}
+				set_variable = { GER_bop_weekly_change = 0 }
+			}
+		}
+	}
+}
+
+GER_check_frontline_victory_bop_effect = {
+	GER = {
+		if = {
+			limit = { has_power_balance = { id = GER_home_front_bop } }
+
+			# Brussels (Vlaanderen)
+			if = {
+				limit = {
+					NOT = { has_country_flag = GER_bop_victory_brussels }
+					48 = {
+						controller = {
+							OR = {
+								tag = GER
+								is_in_faction_with = GER
+							}
+						}
+					}
+				}
+				set_country_flag = GER_bop_victory_brussels
+				add_power_balance_value = {
+					id = GER_home_front_bop
+					value = 0.10
+				}
+			}
+
+			# Champagne / Marne breakthrough
+			if = {
+				limit = {
+					NOT = { has_country_flag = GER_bop_victory_champagne }
+					60 = {
+						controller = {
+							OR = {
+								tag = GER
+								is_in_faction_with = GER
+							}
+						}
+					}
+				}
+				set_country_flag = GER_bop_victory_champagne
+				add_power_balance_value = {
+					id = GER_home_front_bop
+					value = 0.10
+				}
+			}
+
+			# Amiens (Picardy)
+			if = {
+				limit = {
+					NOT = { has_country_flag = GER_bop_victory_amiens }
+					381 = {
+						controller = {
+							OR = {
+								tag = GER
+								is_in_faction_with = GER
+							}
+						}
+					}
+				}
+				set_country_flag = GER_bop_victory_amiens
+				add_power_balance_value = {
+					id = GER_home_front_bop
+					value = 0.10
+				}
+			}
+
+			# Paris (Ile de France)
+			if = {
+				limit = {
+					NOT = { has_country_flag = GER_bop_victory_paris }
+					55 = {
+						controller = {
+							OR = {
+								tag = GER
+								is_in_faction_with = GER
+							}
+						}
+					}
+				}
+				set_country_flag = GER_bop_victory_paris
+				add_power_balance_value = {
+					id = GER_home_front_bop
+					value = 0.20
+				}
+			}
+
+			# Warsaw (Warszawa)
+			if = {
+				limit = {
+					NOT = { has_country_flag = GER_bop_victory_warsaw }
+					279 = {
+						controller = {
+							OR = {
+								tag = GER
+								is_in_faction_with = GER
+							}
+						}
+					}
+				}
+				set_country_flag = GER_bop_victory_warsaw
+				add_power_balance_value = {
+					id = GER_home_front_bop
+					value = 0.12
+				}
+			}
+
+			# Riga (Kurzeme)
+			if = {
+				limit = {
+					NOT = { has_country_flag = GER_bop_victory_riga }
+					115 = {
+						controller = {
+							OR = {
+								tag = GER
+								is_in_faction_with = GER
+							}
+						}
+					}
+				}
+				set_country_flag = GER_bop_victory_riga
+				add_power_balance_value = {
+					id = GER_home_front_bop
+					value = 0.12
+				}
+			}
+
+			# Minsk (Belarus)
+			if = {
+				limit = {
+					NOT = { has_country_flag = GER_bop_victory_minsk }
+					323 = {
+						controller = {
+							OR = {
+								tag = GER
+								is_in_faction_with = GER
+							}
+						}
+					}
+				}
+				set_country_flag = GER_bop_victory_minsk
+				add_power_balance_value = {
+					id = GER_home_front_bop
+					value = 0.12
+				}
+			}
+
+			# Kiev
+			if = {
+				limit = {
+					NOT = { has_country_flag = GER_bop_victory_kiev }
+					331 = {
+						controller = {
+							OR = {
+								tag = GER
+								is_in_faction_with = GER
+							}
+						}
+					}
+				}
+				set_country_flag = GER_bop_victory_kiev
+				add_power_balance_value = {
+					id = GER_home_front_bop
+					value = 0.15
+				}
+			}
+
+			# Odesa (Voznesensk)
+			if = {
+				limit = {
+					NOT = { has_country_flag = GER_bop_victory_odesa }
+					188 = {
+						controller = {
+							OR = {
+								tag = GER
+								is_in_faction_with = GER
+							}
+						}
+					}
+				}
+				set_country_flag = GER_bop_victory_odesa
+				add_power_balance_value = {
+					id = GER_home_front_bop
+					value = 0.12
+				}
+			}
+		}
+	}
+}
+
+GER_check_casualty_victory_bop_effect = {
+	GER = {
+		if = {
+			limit = { has_power_balance = { id = GER_home_front_bop } }
+
+			# Russia (SOV) — 200,000 casualties (+5%)
+			if = {
+				limit = {
+					NOT = { has_country_flag = GER_bop_casualties_sov_200k }
+					has_war_with = SOV
+					SOV = { casualties > 199999 }
+				}
+				set_country_flag = GER_bop_casualties_sov_200k
+				add_power_balance_value = {
+					id = GER_home_front_bop
+					value = 0.05
+				}
+			}
+
+			# Russia (SOV) — 500,000 casualties (+7.5%)
+			if = {
+				limit = {
+					NOT = { has_country_flag = GER_bop_casualties_sov_500k }
+					has_war_with = SOV
+					SOV = { casualties > 499999 }
+				}
+				set_country_flag = GER_bop_casualties_sov_500k
+				add_power_balance_value = {
+					id = GER_home_front_bop
+					value = 0.075
+				}
+			}
+
+			# Russia (SOV) — 1,000,000 casualties (+10%)
+			if = {
+				limit = {
+					NOT = { has_country_flag = GER_bop_casualties_sov_1000k }
+					has_war_with = SOV
+					SOV = { casualties > 999999 }
+				}
+				set_country_flag = GER_bop_casualties_sov_1000k
+				add_power_balance_value = {
+					id = GER_home_front_bop
+					value = 0.10
+				}
+			}
+
+			# France (FRA) — 200,000 casualties (+5%)
+			if = {
+				limit = {
+					NOT = { has_country_flag = GER_bop_casualties_fra_200k }
+					has_war_with = FRA
+					FRA = { casualties > 199999 }
+				}
+				set_country_flag = GER_bop_casualties_fra_200k
+				add_power_balance_value = {
+					id = GER_home_front_bop
+					value = 0.05
+				}
+			}
+
+			# France (FRA) — 500,000 casualties (+7.5%)
+			if = {
+				limit = {
+					NOT = { has_country_flag = GER_bop_casualties_fra_500k }
+					has_war_with = FRA
+					FRA = { casualties > 499999 }
+				}
+				set_country_flag = GER_bop_casualties_fra_500k
+				add_power_balance_value = {
+					id = GER_home_front_bop
+					value = 0.075
+				}
+			}
+
+			# France (FRA) — 1,000,000 casualties (+10%)
+			if = {
+				limit = {
+					NOT = { has_country_flag = GER_bop_casualties_fra_1000k }
+					has_war_with = FRA
+					FRA = { casualties > 999999 }
+				}
+				set_country_flag = GER_bop_casualties_fra_1000k
+				add_power_balance_value = {
+					id = GER_home_front_bop
+					value = 0.10
+				}
+			}
+		}
 	}
 }
 
@@ -75,80 +461,98 @@ GER_recalculate_two_front_state_effect = {
 
 		every_state = {
 			limit = {
-				is_core_of = GER
-				NOT = { state = 46 } # Luxemburg
+				GER_is_two_front_core_state = yes
 				controller = { has_war_with = GER }
 			}
 			GER = { add_to_variable = { GER_lost_cores_total = 1 } }
 
 			if = {
-				limit = {
-					OR = {
-						state = 23  # Konigsberg
-						state = 74  # Ermland-Masuren
-						state = 75  # Memel
-						state = 81  # Danzig
-						state = 82  # Hinterpommern
-						state = 240 # Poznan
-						state = 280 # Ostmark
-						state = 281 # Oberschlesien
-						state = 282 # Niederschesien
-					}
-				}
+				limit = { GER_is_east_core_state = yes }
 				GER = { add_to_variable = { GER_lost_east_cores_count = 1 } }
 			}
-			else_if = {
-				limit = {
-					OR = {
-						state = 49  # Eupen
-						state = 59  # Alsace-Lorraine
-						state = 442 # Upper Alsace
-						state = 443 # Lower Alsace
-						state = 89  # Rhineland
-						state = 90  # Moselland
-						state = 88  # Westfalen
-						state = 87  # Wurttemberg
-					}
-				}
+			else = {
 				GER = { add_to_variable = { GER_lost_west_cores_count = 1 } }
 			}
 		}
 
 		# Progressive BoP weekly drift (only active while BoP is enabled)
+		# Clamp lost cores to max 4 per front (East + West -> max 8 effective cores)
 		if = {
 			limit = { has_power_balance = { id = GER_home_front_bop } }
+			set_temp_variable = { east_bop_cores = GER_lost_east_cores_count }
+			clamp_temp_variable = { var = east_bop_cores min = 0 max = 4 }
+
+			set_temp_variable = { west_bop_cores = GER_lost_west_cores_count }
+			clamp_temp_variable = { var = west_bop_cores min = 0 max = 4 }
+
+			set_temp_variable = { bop_effective_cores = east_bop_cores }
+			add_to_temp_variable = { bop_effective_cores = west_bop_cores }
+
 			if = {
-				limit = { check_variable = { GER_lost_cores_total = 0 } }
-				set_variable = { GER_bop_weekly_change = 0.03 }
+				limit = { check_variable = { bop_effective_cores = 0 } }
+				if = {
+					limit = { power_balance_value = { id = GER_home_front_bop value < 0.20 } }
+					set_variable = { GER_bop_weekly_change = 0.03 }
+				}
+				else = {
+					set_variable = { GER_bop_weekly_change = 0 }
+				}
 			}
 			else_if = {
-				limit = { check_variable = { GER_lost_cores_total = 1 } }
+				limit = { check_variable = { bop_effective_cores = 1 } }
 				set_variable = { GER_bop_weekly_change = -0.015 }
 			}
 			else_if = {
-				limit = { check_variable = { GER_lost_cores_total = 2 } }
+				limit = { check_variable = { bop_effective_cores = 2 } }
 				set_variable = { GER_bop_weekly_change = -0.04 }
 			}
 			else_if = {
-				limit = { check_variable = { GER_lost_cores_total = 3 } }
+				limit = { check_variable = { bop_effective_cores = 3 } }
 				set_variable = { GER_bop_weekly_change = -0.08 }
 			}
 			else = {
-				set_temp_variable = { extra_cores = GER_lost_cores_total }
+				set_temp_variable = { extra_cores = bop_effective_cores }
 				subtract_from_temp_variable = { extra_cores = 3 }
 				multiply_temp_variable = { extra_cores = -0.04 }
 				set_variable = { GER_bop_weekly_change = -0.08 }
 				add_to_variable = { GER_bop_weekly_change = extra_cores }
-				clamp_variable = { var = GER_bop_weekly_change min = -0.25 max = 0.03 }
 			}
+
+			# Moltke dilemma weekly BoP adjustments (while Schlieffen is active and East cores are lost)
+			if = {
+				limit = {
+					has_country_flag = GER_schlieffen_active
+					check_variable = { GER_lost_east_cores_count > 0 }
+				}
+				if = {
+					limit = { has_country_flag = GER_moltke_chose_east }
+					add_to_variable = { GER_bop_weekly_change = 0.02 }
+					if = {
+						limit = { check_variable = { GER_bop_weekly_change > 0 } }
+						set_variable = { GER_bop_weekly_change = 0 }
+					}
+				}
+				else_if = {
+					limit = { has_country_flag = GER_moltke_chose_west }
+					add_to_variable = { GER_bop_weekly_change = -0.04 }
+				}
+			}
+
+			clamp_variable = { var = GER_bop_weekly_change min = -0.25 max = 0.03 }
 		}
 		else = {
 			set_variable = { GER_bop_weekly_change = 0 }
 		}
 
-		# Schlieffen offensive decay when Eastern cores fall while Russia is still fighting
+		# Schlieffen offensive decay (ONLY from Eastern Front core losses while Russia is fighting)
 		set_variable = { GER_schlieffen_attack = 0.30 }
 		set_variable = { GER_schlieffen_breakthrough = 0.30 }
+
+		if = {
+			limit = { has_country_flag = GER_moltke_chose_east }
+			set_variable = { GER_schlieffen_attack = 0.15 }
+			set_variable = { GER_schlieffen_breakthrough = 0.15 }
+		}
 
 		if = {
 			limit = {
@@ -160,18 +564,38 @@ GER_recalculate_two_front_state_effect = {
 				}
 				check_variable = { GER_lost_east_cores_count > 0 }
 			}
-			set_temp_variable = { schlieffen_decay = GER_lost_east_cores_count }
-			multiply_temp_variable = { schlieffen_decay = -0.08 }
-			add_to_variable = { GER_schlieffen_attack = schlieffen_decay }
-			add_to_variable = { GER_schlieffen_breakthrough = schlieffen_decay }
-			clamp_variable = { var = GER_schlieffen_attack min = 0.0 max = 0.30 }
-			clamp_variable = { var = GER_schlieffen_breakthrough min = 0.0 max = 0.30 }
+			if = {
+				limit = { has_country_flag = GER_moltke_chose_east }
+				set_temp_variable = { schlieffen_decay = GER_lost_east_cores_count }
+				multiply_temp_variable = { schlieffen_decay = -0.04 }
+				add_to_variable = { GER_schlieffen_attack = schlieffen_decay }
+				add_to_variable = { GER_schlieffen_breakthrough = schlieffen_decay }
+				clamp_variable = { var = GER_schlieffen_attack min = 0.0 max = 0.15 }
+				clamp_variable = { var = GER_schlieffen_breakthrough min = 0.0 max = 0.15 }
+			}
+			else_if = {
+				limit = { has_country_flag = GER_moltke_chose_west }
+				set_temp_variable = { schlieffen_decay = GER_lost_east_cores_count }
+				multiply_temp_variable = { schlieffen_decay = -0.03 }
+				add_to_variable = { GER_schlieffen_attack = schlieffen_decay }
+				add_to_variable = { GER_schlieffen_breakthrough = schlieffen_decay }
+				clamp_variable = { var = GER_schlieffen_attack min = 0.20 max = 0.30 }
+				clamp_variable = { var = GER_schlieffen_breakthrough min = 0.20 max = 0.30 }
+			}
+			else = {
+				set_temp_variable = { schlieffen_decay = GER_lost_east_cores_count }
+				multiply_temp_variable = { schlieffen_decay = -0.08 }
+				add_to_variable = { GER_schlieffen_attack = schlieffen_decay }
+				add_to_variable = { GER_schlieffen_breakthrough = schlieffen_decay }
+				clamp_variable = { var = GER_schlieffen_attack min = 0.0 max = 0.30 }
+				clamp_variable = { var = GER_schlieffen_breakthrough min = 0.0 max = 0.30 }
+			}
 		}
 	}
 
-	# Update invasion momentum for Russia (SOV)
+	# Update state-scoped invasion momentum for Russia (SOV)
 	SOV = {
-		set_variable = { ENTENTE_held_ger_cores = 0 }
+		set_variable = { SOV_held_ger_cores = 0 }
 		if = {
 			limit = {
 				has_war_with = GER
@@ -180,19 +604,18 @@ GER_recalculate_two_front_state_effect = {
 			}
 			every_state = {
 				limit = {
-					is_core_of = GER
-					NOT = { state = 46 }
+					GER_is_two_front_core_state = yes
 					is_controlled_by = SOV
 				}
-				SOV = { add_to_variable = { ENTENTE_held_ger_cores = 1 } }
+				SOV = { add_to_variable = { SOV_held_ger_cores = 1 } }
 			}
 		}
-		ENTENTE_update_invasion_momentum_effect = yes
+		SOV_update_invasion_momentum_effect = yes
 	}
 
-	# Update invasion momentum for France (FRA) — counts Western Entente push into GER cores
+	# Update state-scoped invasion momentum for France (FRA) — counts Western Entente push into GER cores
 	FRA = {
-		set_variable = { ENTENTE_held_ger_cores = 0 }
+		set_variable = { FRA_held_ger_cores = 0 }
 		if = {
 			limit = {
 				has_war_with = GER
@@ -200,58 +623,109 @@ GER_recalculate_two_front_state_effect = {
 			}
 			every_state = {
 				limit = {
-					is_core_of = GER
-					NOT = { state = 46 }
+					GER_is_two_front_core_state = yes
 					OR = {
 						is_controlled_by = FRA
 						is_controlled_by = BEL
 						is_controlled_by = ENG
 					}
 				}
-				FRA = { add_to_variable = { ENTENTE_held_ger_cores = 1 } }
+				FRA = { add_to_variable = { FRA_held_ger_cores = 1 } }
 			}
 		}
-		ENTENTE_update_invasion_momentum_effect = yes
+		FRA_update_invasion_momentum_effect = yes
 	}
 }
 
-ENTENTE_update_invasion_momentum_effect = {
+SOV_update_invasion_momentum_effect = {
 	if = {
 		limit = {
 			has_war_with = GER
-			check_variable = { ENTENTE_held_ger_cores > 0 }
+			NOT = { has_global_flag = kis_brestlitovsk }
+			has_capitulated = no
+			check_variable = { SOV_held_ger_cores > 0 }
 		}
-		set_temp_variable = { momentum_stacks = ENTENTE_held_ger_cores }
+		set_temp_variable = { momentum_stacks = SOV_held_ger_cores }
 		clamp_temp_variable = { var = momentum_stacks min = 0 max = 4 }
 
-		set_variable = { ENTENTE_invasion_speed = momentum_stacks }
-		multiply_variable = { ENTENTE_invasion_speed = 0.06 }
+		set_variable = { SOV_invasion_speed = momentum_stacks }
+		multiply_variable = { SOV_invasion_speed = 0.06 }
 
-		set_variable = { ENTENTE_invasion_supply = momentum_stacks }
-		multiply_variable = { ENTENTE_invasion_supply = -0.04 }
+		set_variable = { SOV_invasion_attack = momentum_stacks }
+		multiply_variable = { SOV_invasion_attack = 0.03 }
 
-		set_variable = { ENTENTE_invasion_planning = momentum_stacks }
-		multiply_variable = { ENTENTE_invasion_planning = 0.08 }
+		set_variable = { SOV_invasion_org_regain = momentum_stacks }
+		multiply_variable = { SOV_invasion_org_regain = 0.05 }
 
-		set_variable = { ENTENTE_invasion_attack = momentum_stacks }
-		multiply_variable = { ENTENTE_invasion_attack = 0.03 }
+		set_variable = { SOV_invasion_supplies = momentum_stacks }
+		multiply_variable = { SOV_invasion_supplies = 0.05 }
 
-		if = {
+		every_state = {
 			limit = {
-				NOT = { has_dynamic_modifier = { modifier = ENTENTE_german_invasion_momentum_modifier } }
+				GER_is_two_front_core_state = yes
+				NOT = { has_dynamic_modifier = { modifier = SOV_german_invasion_momentum_modifier scope = SOV } }
 			}
-			add_dynamic_modifier = { modifier = ENTENTE_german_invasion_momentum_modifier }
+			add_dynamic_modifier = { modifier = SOV_german_invasion_momentum_modifier scope = SOV }
 		}
 	}
 	else = {
-		set_variable = { ENTENTE_held_ger_cores = 0 }
-		set_variable = { ENTENTE_invasion_speed = 0 }
-		set_variable = { ENTENTE_invasion_supply = 0 }
-		set_variable = { ENTENTE_invasion_planning = 0 }
-		set_variable = { ENTENTE_invasion_attack = 0 }
-		if = {
-			limit = { has_dynamic_modifier = { modifier = ENTENTE_german_invasion_momentum_modifier } }
-			remove_dynamic_modifier = { modifier = ENTENTE_german_invasion_momentum_modifier }
+		set_variable = { SOV_held_ger_cores = 0 }
+		set_variable = { SOV_invasion_speed = 0 }
+		set_variable = { SOV_invasion_attack = 0 }
+		set_variable = { SOV_invasion_org_regain = 0 }
+		set_variable = { SOV_invasion_supplies = 0 }
+
+		every_state = {
+			limit = {
+				has_dynamic_modifier = { modifier = SOV_german_invasion_momentum_modifier scope = SOV }
+			}
+			remove_dynamic_modifier = { modifier = SOV_german_invasion_momentum_modifier scope = SOV }
+		}
+	}
+}
+
+FRA_update_invasion_momentum_effect = {
+	if = {
+		limit = {
+			has_war_with = GER
+			has_capitulated = no
+			check_variable = { FRA_held_ger_cores > 0 }
+		}
+		set_temp_variable = { momentum_stacks = FRA_held_ger_cores }
+		clamp_temp_variable = { var = momentum_stacks min = 0 max = 4 }
+
+		set_variable = { FRA_invasion_speed = momentum_stacks }
+		multiply_variable = { FRA_invasion_speed = 0.06 }
+
+		set_variable = { FRA_invasion_attack = momentum_stacks }
+		multiply_variable = { FRA_invasion_attack = 0.03 }
+
+		set_variable = { FRA_invasion_org_regain = momentum_stacks }
+		multiply_variable = { FRA_invasion_org_regain = 0.05 }
+
+		set_variable = { FRA_invasion_supplies = momentum_stacks }
+		multiply_variable = { FRA_invasion_supplies = 0.05 }
+
+		every_state = {
+			limit = {
+				GER_is_two_front_core_state = yes
+				NOT = { has_dynamic_modifier = { modifier = FRA_german_invasion_momentum_modifier scope = FRA } }
+			}
+			add_dynamic_modifier = { modifier = FRA_german_invasion_momentum_modifier scope = FRA }
+		}
+	}
+	else = {
+		set_variable = { FRA_held_ger_cores = 0 }
+		set_variable = { FRA_invasion_speed = 0 }
+		set_variable = { FRA_invasion_attack = 0 }
+		set_variable = { FRA_invasion_org_regain = 0 }
+		set_variable = { FRA_invasion_supplies = 0 }
+
+		every_state = {
+			limit = {
+				has_dynamic_modifier = { modifier = FRA_german_invasion_momentum_modifier scope = FRA }
+			}
+			remove_dynamic_modifier = { modifier = FRA_german_invasion_momentum_modifier scope = FRA }
 		}
 	}
 }

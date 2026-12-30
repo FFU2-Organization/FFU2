@@ -234,6 +234,23 @@ USA_mils_from_russia_modifier = {
 	custom_modifier_tooltip = USA_mils_from_russia_modifier_tt
 }
 
+################################################################################
+# СИСТЕМА ВОЙНЫ ГЕРМАНИИ НА ДВА ФРОНТА — ДИНАМИЧЕСКИЕ МОДИФИКАТОРЫ
+#
+# Что здесь находится:
+#   - GER_schlieffen_offensive_modifier     — стейтовый План Шлиффена (читает
+#                                             переменные GER.GER_schlieffen_*).
+#   - GER_bop_home_front_modifier           — страновой модификатор GER с недельным
+#                                             сдвигом BoP (GER_bop_weekly_change).
+#   - GER_moltke_east_defense_modifier      — 45-дневный стейтовый бафф обороны
+#                                             на Востоке (решение Мольтке).
+#   - SOV_german_invasion_momentum_modifier — стейтовый «Темп вторжения» для SOV
+#                                             на корках GER (читает SOV.SOV_invasion_*).
+#   - FRA_german_invasion_momentum_modifier — стейтовый «Темп вторжения» для FRA
+#                                             на корках GER (читает FRA.FRA_invasion_*).
+#
+# Где считаются переменные: common/scripted_effects/GER_two_front_scripted_effects.txt.
+################################################################################
 GER_schlieffen_offensive_modifier = {
 	enable = { always = yes }
 
@@ -254,17 +271,49 @@ GER_bop_home_front_modifier = {
 	power_balance_weekly = GER_bop_weekly_change
 }
 
-ENTENTE_german_invasion_momentum_modifier = {
+GER_moltke_east_defense_modifier = {
+	enable = { always = yes }
+
+	icon = GFX_idea_German_staff_ww1
+
+	army_defence_factor = 0.15
+	local_org_regain = 0.10
+	dig_in_speed_factor = 0.20
+}
+
+SOV_german_invasion_momentum_modifier = {
 	enable = {
-		has_war_with = GER
-		check_variable = { ENTENTE_held_ger_cores > 0 }
+		SOV = {
+			has_war_with = GER
+			NOT = { has_global_flag = kis_brestlitovsk }
+			has_capitulated = no
+			check_variable = { SOV_held_ger_cores > 0 }
+		}
 	}
 
 	icon = GFX_idea_generic_war_preparation
 
-	custom_modifier_tooltip = ENTENTE_german_invasion_momentum_modifier_tt
-	army_speed_factor = ENTENTE_invasion_speed
-	supply_consumption_factor = ENTENTE_invasion_supply
-	planning_speed = ENTENTE_invasion_planning
-	army_attack_factor = ENTENTE_invasion_attack
+	custom_modifier_tooltip = SOV_german_invasion_momentum_modifier_tt
+	army_speed_factor = SOV.SOV_invasion_speed
+	army_attack_factor = SOV.SOV_invasion_attack
+	local_org_regain = SOV.SOV_invasion_org_regain
+	local_supplies = SOV.SOV_invasion_supplies
+}
+
+FRA_german_invasion_momentum_modifier = {
+	enable = {
+		FRA = {
+			has_war_with = GER
+			has_capitulated = no
+			check_variable = { FRA_held_ger_cores > 0 }
+		}
+	}
+
+	icon = GFX_idea_generic_war_preparation
+
+	custom_modifier_tooltip = FRA_german_invasion_momentum_modifier_tt
+	army_speed_factor = FRA.FRA_invasion_speed
+	army_attack_factor = FRA.FRA_invasion_attack
+	local_org_regain = FRA.FRA_invasion_org_regain
+	local_supplies = FRA.FRA_invasion_supplies
 }

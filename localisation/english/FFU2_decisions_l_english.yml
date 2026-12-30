@@ -66,10 +66,45 @@
  GER_annex_POL:0 "Annex Poland"
 
  GER_home_front_bop_decisions:0 "Two-Front War Stability"
- GER_home_front_bop_decisions_desc:0 "While the German Empire fights simultaneously on the Western and Eastern fronts, abandoning either border allows enemy forces to occupy German soil, undermining the Schlieffen Plan and destabilizing the home front."
+ GER_home_front_bop_decisions_desc:0 "Active while Germany fights §YFrance§! and §YRussia§! at the same time.\nHold German cores to keep the rear stable. Hover over §YGuide§! and §YMap§! entries below for full rules."
 
- GER_mobilize_landsturm_rear:0 "Mobilize Landsturm for Rear Defense"
- GER_mobilize_landsturm_rear_desc:0 "Call up territorial Landsturm reserves and tighten military administration behind the lines to calm public panic and stabilize the home front."
+ GER_bop_strategic_crisis_mission:0 "Home Front Crisis Timer"
+ GER_bop_strategic_crisis_mission_desc:0 "The balance has fallen below §R-70%§!.\nRaise it above §Y-70%§! before time runs out."
+ GER_bop_strategic_crisis_mission_timeout_tt:0 "§RTime ran out — crisis consequences will trigger.§!"
+
+ GER_bop_how_it_works_guide:0 "§CGuide:§! How This System Works"
+ GER_bop_how_it_works_guide_desc:0 "§Y1. Losing German cores§! (excl. Luxemburg & Memel, max 4 per front, 8 total) gives a weekly minus to this BoP:\n[GetGerBopPassiveRegenStatus]\n§Y1§! core lost:  §Y-1.5%§! weekly\n§O2§! cores lost: §O-4%§! weekly\n§R3§! cores lost: §R-8%§! weekly\n§04+§! cores lost: §0-4%§! each (max 4 per front, up to §0-25%§! weekly)\n\n§Y2. East vs West:§!\n• Both fronts drain the rear (up to 4 states each) and give enemies a combat buff inside Germany (up to 4 states). §OThe more cores we lose - the stronger enemy becomes.§!\n• Losing Eastern soil during Schlieffen weakens "Schieffen Plan" by -8% attack and defence per 1 core lost. Also unlocks §YMoltke's Choice§! to eather setup defencive position in the East, of push harder to Paris.\n\n§Y3. Pushing the bar right:§!\n• At 0 lost cores, passive recovery caps at §G+20%§! (+3%/wk).\n• Above §G+20%§! requires §Ydecisions§!, capturing §Y9 key cities§!, and §Yenemy casualties§!.\n\n§Y4. Crisis threshold:§!\n• Below §R-70%§! starts a §R75-day timer§!."
+
+ GER_bop_show_east_cores:0 "§CGuide:§! Eastern German Cores (17)"
+ GER_bop_show_east_cores_desc:0 "Hover to highlight all §Y15 Eastern German core states§! (excl. Memel).\n• Drain home front stability (up to 4 states counted)\n• Buff §RRussia§! inside Germany (up to 4 states)\n• §RWeaken the Schlieffen Plan§! (-8% attack and defence per state)"
+
+ GER_bop_show_west_cores:0 "§CGuide:§! Western German Cores (16)"
+ GER_bop_show_west_cores_desc:0 "Hover to highlight all §Y18 Western German core states§!.\n• Drain home front stability (up to 4 states counted)\n• Buff §RFrance§! inside Germany (up to 4 states)\n• §GDo NOT weaken the Schlieffen Plan§!"
+
+ GER_bop_show_frontline_targets:0 "§CGuide:§! Key Targets (+OHL)"
+ GER_bop_show_frontline_targets_desc:0 "OHL objectives:\n[GetGerObjBrussels] §YBrussels§!: §G+10%§! to BoP\n[GetGerObjChampagne] §YChampagne§!: §G+10%§! to BoP\n[GetGerObjAmiens] §YAmiens§!: §G+10%§! to BoP\n[GetGerObjParis] §YParis§!: §G+20%§! to BoP\n[GetGerObjWarsaw] §YWarsaw§!: §G+12%§! to BoP\n[GetGerObjRiga] §YRiga§!: §G+12%§! to BoP\n[GetGerObjMinsk] §YMinsk§!: §G+12%§! to BoP\n[GetGerObjKiev] §YKiev§!: §G+15%§! to BoP\n[GetGerObjOdesa] §YOdesa§!: §G+12%§! to BoP\n\nEnemy casualties:\n[GetGerObjSov200k] §Y200.000 Russian casualties§!: §G+5%§! to BoP\n[GetGerObjSov500k] §Y500.000 Russian casualties§!: §G+7.5%§! to BoP\n[GetGerObjSov1m] §Y1.000.000 Russian casualties§!: §G+10%§! to BoP\n[GetGerObjFra200k] §Y200.000 French casualties§!: §G+5%§! to BoP\n[GetGerObjFra500k] §Y500.000 French casualties§!: §G+7.5%§! to BoP\n[GetGerObjFra1m] §Y1.000.000 French casualties§!: §G+10%§! to BoP\n\nAchieving those gives a one-time respective boost to BoP."
+ GER_bop_target_yes:0 "£trigger_yes"
+ GER_bop_target_no:0 "£trigger_no"
+
+ GER_moltke_redeploy_east:0 "§RMOLTKE's CHOICE§!: Redeploy Corps East"
+ GER_moltke_redeploy_east_desc:0 "Weaken the Western push to stabilize the Eastern Front and calm the rear."
+ GER_moltke_redeploy_east_tt:0 "§GPROS:§!\n    • §G+15%§! defence, §G+10%§! org regain, §G+20%§! entrenchment in the East (180d)\n    • Reduces rear drain by §G+2% weekly§! while Schlieffen lasts\n    • Schlieffen decay from Eastern losses halves (§Y-4%§! instead of §R-8%§!)\n\n§RCOST:§!\n    • Schlieffen base strength drops from §Y+30%§! to §R+15%§!"
+
+ GER_moltke_hold_schlieffen:0 "§RMOLTKE's CHOICE§!: All-In on Paris"
+ GER_moltke_hold_schlieffen_desc:0 "Keep all corps on the Western offensive at the risk of rear panic."
+ GER_moltke_hold_schlieffen_tt:0 "§GPROS:§!\n    • Cuts Schlieffen decay from Eastern losses to §Y-3%§! per state\n    • Schlieffen strength §Gcannot drop below +20%§!\n\n§RCOST:§!\n    • Extra §R-4%/wk§! rear drain while Schlieffen is active and East is lost"
+
+ GER_mobilize_landsturm_rear:0 "Mobilize Landsturm"
+ GER_mobilize_landsturm_rear_desc:0 "Call up rear reserves to calm panic and raise the balance."
+
+ GER_counterattack_homeland:0 "Counterattack for the Homeland"
+ GER_counterattack_homeland_desc:0 "Temporary combat bonus on German cores to push enemies back over the border."
+
+ GER_military_censorship_state_of_siege:0 "Military Censorship & State of Siege"
+ GER_military_censorship_state_of_siege_desc:0 "Suppress rear panic at the cost of stability and political power gain."
+
+ GER_emergency_home_front_rationing:0 "Emergency Home Front Relief"
+ GER_emergency_home_front_rationing_desc:0 "Spend civilian factories to stabilize a collapsing home front."
 
  GER_no_player_POL:0 "No Poland player"
  GER_no_player_POL_tt:0 "Grants 540 Heavy Artillery 2 upon its research."

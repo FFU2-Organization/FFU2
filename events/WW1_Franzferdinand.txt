@@ -486,6 +486,10 @@ country_event = {
 			87 = {
 				add_dynamic_modifier = { modifier = GER_schlieffen_offensive_modifier days = 50 scope = GER }
 			}
+			# [Система войны GER на два фронта] Флаг длительности Шлиффена (50 дн.):
+			# включает строку Шлиффена в подсказке BoP и открывает развилку Мольтке.
+			set_country_flag = { flag = GER_schlieffen_active days = 50 value = 1 }
+			GER_recalculate_two_front_state_effect = yes
 			set_variable = {
 				Global.super_event=7
 				
@@ -596,6 +600,10 @@ country_event = {
 			87 = {
 				add_dynamic_modifier = { modifier = GER_schlieffen_offensive_modifier days = 70 scope = GER }
 			}
+			# [Система войны GER на два фронта] Флаг длительности Шлиффена (70 дн.):
+			# включает строку Шлиффена в подсказке BoP и открывает развилку Мольтке.
+			set_country_flag = { flag = GER_schlieffen_active days = 70 value = 1 }
+			GER_recalculate_two_front_state_effect = yes
 
 
 			set_variable = {

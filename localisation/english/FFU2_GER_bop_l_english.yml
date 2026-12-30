@@ -15,7 +15,11 @@
 
  GER_ohl_control_side:0 "OHL Control"
 
- GER_bop_ohl_control_range:0 "OHL in Control"
+ GER_bop_ohl_control_range:0 "Stable Home Front"
+
+ GER_bop_ohl_initiative_range:0 "OHL Initiative"
+
+ GER_bop_ohl_triumph_range:0 "Triumph of the OHL"
 
  GER_bop_border_strain_range:0 "Border Strain"
 
