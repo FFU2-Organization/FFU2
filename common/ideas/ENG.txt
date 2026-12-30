@@ -441,7 +441,7 @@ ideas = {
 			picture = generic_air_bonus
 			removal_cost = -1
 			modifier = {
-				air_detection = 0.15
+				static_anti_air_damage_factor = 0.15
 				air_mission_efficiency = 0.05
 			}
 		}

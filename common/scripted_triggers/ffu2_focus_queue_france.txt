@@ -16,17 +16,6 @@ ffu2_fq_can_690 = {
     }
 }
 
-ffu2_fq_can_691 = {
-    has_focus_tree = french_focus
-    NOT = {
-        has_completed_focus = FRA_technological_revolution
-    }
-
-    OR = {
-        has_completed_focus = FRA_second_industrial_revolution
-    }
-}
-
 ffu2_fq_can_692 = {
     has_focus_tree = french_focus
     NOT = {
@@ -872,8 +861,7 @@ ffu2_fq_can_748 = {
     }
 
     OR = {
-        has_completed_focus = FRA_les_cigognes
-        has_completed_focus = FRA_spad_fighters
+        has_completed_focus = FRA_aronautique_militaire
     }
 }
 
@@ -1640,5 +1628,15 @@ ffu2_fq_can_1259 = {
     }
     OR = {
         has_completed_focus = FRA_women_in_arms_factories
+    }
+}
+
+ffu2_fq_can_1303 = {
+    has_focus_tree = french_focus
+    NOT = {
+        has_completed_focus = FRA_air_research
+    }
+    OR = {
+        has_completed_focus = FRA_aronautique_militaire
     }
 }

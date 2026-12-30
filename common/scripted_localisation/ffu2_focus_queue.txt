@@ -136,9 +136,6 @@ defined_text = {
                     v = 690
                 }
                 check_variable = {
-                    v = 691
-                }
-                check_variable = {
                     v = 692
                 }
                 check_variable = {
@@ -296,6 +293,9 @@ defined_text = {
                 }
                 check_variable = {
                     v = 1302
+                }
+                check_variable = {
+                    v = 1303
                 }
                 check_variable = {
                     v = 738
@@ -7627,16 +7627,6 @@ defined_text = {
     text = {
         trigger = {
             check_variable = {
-                v = 691
-            }
-        }
-
-        localization_key = FRA_technological_revolution
-    }
-
-    text = {
-        trigger = {
-            check_variable = {
                 v = 692
             }
         }
@@ -8146,6 +8136,15 @@ defined_text = {
             }
         }
         localization_key = FRA_steel_hornets
+    }
+
+    text = {
+        trigger = {
+            check_variable = {
+                v = 1303
+            }
+        }
+        localization_key = FRA_air_research
     }
 
     text = {

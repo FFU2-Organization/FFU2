@@ -18325,32 +18325,6 @@ guiTypes = {
         }
 
         buttonType = {
-            name = b691
-            position = {
-                x = 192
-                y = 390
-            }
-
-            spriteType = GFX_ffu2_fq_button
-            pdx_tooltip = ffu2_fq_toggle_tt
-        }
-
-        instantTextboxType = {
-            name = t691
-            position = {
-                x = 192
-                y = 396
-            }
-
-            text = "[?ffu2_fq_order_691|0]"
-            font = hoi_16mbs
-            maxWidth = 30
-            maxHeight = 20
-            format = center
-            alwaystransparent = yes
-        }
-
-        buttonType = {
             name = b692
             position = {
                 x = 384
@@ -19871,7 +19845,7 @@ guiTypes = {
         buttonType = {
             name = b745
             position = {
-                x = 3168
+                x = 3264
                 y = 390
             }
 
@@ -19882,7 +19856,7 @@ guiTypes = {
         instantTextboxType = {
             name = t745
             position = {
-                x = 3168
+                x = 3264
                 y = 396
             }
 
@@ -19897,7 +19871,7 @@ guiTypes = {
         buttonType = {
             name = b746
             position = {
-                x = 3072
+                x = 3168
                 y = 520
             }
 
@@ -19908,7 +19882,7 @@ guiTypes = {
         instantTextboxType = {
             name = t746
             position = {
-                x = 3072
+                x = 3168
                 y = 526
             }
 
@@ -19923,7 +19897,7 @@ guiTypes = {
         buttonType = {
             name = b747
             position = {
-                x = 3264
+                x = 3360
                 y = 520
             }
 
@@ -19934,7 +19908,7 @@ guiTypes = {
         instantTextboxType = {
             name = t747
             position = {
-                x = 3264
+                x = 3360
                 y = 526
             }
 
@@ -19949,8 +19923,8 @@ guiTypes = {
         buttonType = {
             name = b748
             position = {
-                x = 3168
-                y = 650
+                x = 3456
+                y = 390
             }
 
             spriteType = GFX_ffu2_fq_button
@@ -19960,8 +19934,8 @@ guiTypes = {
         instantTextboxType = {
             name = t748
             position = {
-                x = 3168
-                y = 656
+                x = 3456
+                y = 396
             }
 
             text = "[?ffu2_fq_order_748|0]"
@@ -19975,7 +19949,7 @@ guiTypes = {
         buttonType = {
             name = b749
             position = {
-                x = 3456
+                x = 3648
                 y = 390
             }
 
@@ -19986,7 +19960,7 @@ guiTypes = {
         instantTextboxType = {
             name = t749
             position = {
-                x = 3456
+                x = 3648
                 y = 396
             }
 
@@ -20001,7 +19975,7 @@ guiTypes = {
         buttonType = {
             name = b750
             position = {
-                x = 3456
+                x = 3648
                 y = 520
             }
 
@@ -20012,7 +19986,7 @@ guiTypes = {
         instantTextboxType = {
             name = t750
             position = {
-                x = 3456
+                x = 3648
                 y = 526
             }
 
@@ -20027,7 +20001,7 @@ guiTypes = {
         buttonType = {
             name = b751
             position = {
-                x = 3456
+                x = 3648
                 y = 650
             }
 
@@ -20038,7 +20012,7 @@ guiTypes = {
         instantTextboxType = {
             name = t751
             position = {
-                x = 3456
+                x = 3648
                 y = 656
             }
 
@@ -20053,7 +20027,7 @@ guiTypes = {
         buttonType = {
             name = b752
             position = {
-                x = 4032
+                x = 4320
                 y = 260
             }
 
@@ -20064,7 +20038,7 @@ guiTypes = {
         instantTextboxType = {
             name = t752
             position = {
-                x = 4032
+                x = 4320
                 y = 266
             }
 
@@ -20079,7 +20053,7 @@ guiTypes = {
         buttonType = {
             name = b753
             position = {
-                x = 3936
+                x = 4224
                 y = 390
             }
 
@@ -20090,7 +20064,7 @@ guiTypes = {
         instantTextboxType = {
             name = t753
             position = {
-                x = 3936
+                x = 4224
                 y = 396
             }
 
@@ -20105,7 +20079,7 @@ guiTypes = {
         buttonType = {
             name = b754
             position = {
-                x = 4128
+                x = 4416
                 y = 390
             }
 
@@ -20116,7 +20090,7 @@ guiTypes = {
         instantTextboxType = {
             name = t754
             position = {
-                x = 4128
+                x = 4416
                 y = 396
             }
 
@@ -20131,7 +20105,7 @@ guiTypes = {
         buttonType = {
             name = b755
             position = {
-                x = 3648
+                x = 3936
                 y = 390
             }
 
@@ -20142,7 +20116,7 @@ guiTypes = {
         instantTextboxType = {
             name = t755
             position = {
-                x = 3648
+                x = 3936
                 y = 396
             }
 
@@ -20157,7 +20131,7 @@ guiTypes = {
         buttonType = {
             name = b756
             position = {
-                x = 3648
+                x = 3936
                 y = 520
             }
 
@@ -20168,7 +20142,7 @@ guiTypes = {
         instantTextboxType = {
             name = t756
             position = {
-                x = 3648
+                x = 3936
                 y = 526
             }
 
@@ -20183,7 +20157,7 @@ guiTypes = {
         buttonType = {
             name = b757
             position = {
-                x = 3840
+                x = 4128
                 y = 520
             }
 
@@ -20194,7 +20168,7 @@ guiTypes = {
         instantTextboxType = {
             name = t757
             position = {
-                x = 3840
+                x = 4128
                 y = 526
             }
 
@@ -20209,7 +20183,7 @@ guiTypes = {
         buttonType = {
             name = b758
             position = {
-                x = 4032
+                x = 4320
                 y = 520
             }
 
@@ -20220,7 +20194,7 @@ guiTypes = {
         instantTextboxType = {
             name = t758
             position = {
-                x = 4032
+                x = 4320
                 y = 526
             }
 
@@ -20235,7 +20209,7 @@ guiTypes = {
         buttonType = {
             name = b759
             position = {
-                x = 4224
+                x = 4512
                 y = 520
             }
 
@@ -20246,7 +20220,7 @@ guiTypes = {
         instantTextboxType = {
             name = t759
             position = {
-                x = 4224
+                x = 4512
                 y = 526
             }
 
@@ -20261,7 +20235,7 @@ guiTypes = {
         buttonType = {
             name = b760
             position = {
-                x = 4032
+                x = 4320
                 y = 650
             }
 
@@ -20272,7 +20246,7 @@ guiTypes = {
         instantTextboxType = {
             name = t760
             position = {
-                x = 4032
+                x = 4320
                 y = 656
             }
 
@@ -20985,7 +20959,32 @@ guiTypes = {
 
 
 
-    }
+            buttonType = {
+            name = b1303
+            position = {
+                x = 3072
+                y = 390
+            }
+
+            spriteType = GFX_ffu2_fq_button
+            pdx_tooltip = ffu2_fq_toggle_tt
+        }
+
+        instantTextboxType = {
+            name = t1303
+            position = {
+                x = 3072
+                y = 396
+            }
+
+            text = "[?ffu2_fq_order_1303|0]"
+            font = hoi_16mbs
+            maxWidth = 30
+            maxHeight = 20
+            format = center
+            alwaystransparent = yes
+        }
+}
 
     containerWindowType = {
         name = ffu2_fq_tree_uk

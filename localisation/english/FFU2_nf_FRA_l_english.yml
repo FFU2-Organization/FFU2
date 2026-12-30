@@ -15,9 +15,6 @@
  FRA_second_industrial_revolution:0 "Second Industrial Revolution"
  FRA_second_industrial_revolution_desc:0 ""
 
- FRA_technological_revolution:0 "Technological Revolution"
- FRA_technological_revolution_desc:0 ""
-
  FRA_crdit_lyonnais:0 "Crédit Lyonnais"
  FRA_crdit_lyonnais_desc:0 ""
 
@@ -198,6 +195,9 @@
 
  FRA_nieuport_scouts:0 "Nieuport Scouts"
  FRA_nieuport_scouts_desc:0 "Agile Nieuport 11 'Bébé' and Nieuport 17 fighters successfully contest German air superiority over Verdun."
+
+ FRA_air_research:0 "Aviation Research"
+ FRA_air_research_desc:0 "Establishing dedicated aeronautical testing grounds and collaborating with leading engineers will accelerate the development of new fighters and engines for the Aéronautique Militaire."
 
  FRA_les_cigognes:0 "The Storks Squadron"
  FRA_les_cigognes_desc:0 "The legendary Groupe de Chasse 12 'Les Cigognes' featuring aces Guynemer and Fonck inspires our entire air service."

@@ -48,7 +48,7 @@ technologies = {
 		
 		path = {
 			leads_to_tech = ww1_bomber1
-			research_cost_coeff = 1
+			research_cost_coeff = 0.99
 		}
 		
 		path = {
@@ -127,7 +127,7 @@ technologies = {
 		
 		path = {
 			leads_to_tech = ww1_bomber1
-			research_cost_coeff = 1
+			research_cost_coeff = 0.99
 		}
 
 		path = {
@@ -140,7 +140,7 @@ technologies = {
 		#	research_cost_coeff = 0.99
 		#}
 		
-		research_cost = 1
+		research_cost = 2.5
 		start_year = 1913
 
 		folder = {
@@ -401,7 +401,8 @@ technologies = {
 	# HOI4 TGW
 
 	ww1_bomber1 = {
-	
+		air_cas_present_factor = 0.35
+		
 		enable_equipments = {
 			ww1_bomber_equipment_1
 		}
@@ -413,10 +414,12 @@ technologies = {
 
 		allow = {
 			date > 1915.1.1
-			has_tech = ww1_fighter1
-			has_tech = ww1_zeppelin1
+			OR = {
+				has_tech = ww1_fighter1
+				has_tech = ww1_zeppelin1
+			}
 		}
-		
+
 		research_cost = 2.5
 		start_year = 1915
 		folder = {
@@ -436,6 +439,7 @@ technologies = {
 	}
 
 	ww1_bomber2 = {
+		air_cas_present_factor = 0.35
 
 		enable_equipments = {
 			ww1_bomber_equipment_2
@@ -474,6 +478,7 @@ technologies = {
 	}
 	
 	ww1_bomber3 = {
+		air_cas_present_factor = 0.3
 
 		enable_equipments = {
 			ww1_bomber_equipment_3

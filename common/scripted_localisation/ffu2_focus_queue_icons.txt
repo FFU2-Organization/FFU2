@@ -136,9 +136,6 @@ defined_text = {
                     v = 690
                 }
                 check_variable = {
-                    v = 691
-                }
-                check_variable = {
                     v = 692
                 }
                 check_variable = {
@@ -296,6 +293,9 @@ defined_text = {
                 }
                 check_variable = {
                     v = 1302
+                }
+                check_variable = {
+                    v = 1303
                 }
                 check_variable = {
                     v = 738
@@ -7627,16 +7627,6 @@ defined_text = {
     text = {
         trigger = {
             check_variable = {
-                v = 691
-            }
-        }
-
-        localization_key = "GFX_FRA_technological_revolution-73674"
-    }
-
-    text = {
-        trigger = {
-            check_variable = {
                 v = 692
             }
         }
@@ -8150,6 +8140,15 @@ defined_text = {
     text = {
         trigger = {
             check_variable = {
+                v = 1303
+            }
+        }
+        localization_key = "GFX_focus_generic_air_research_boost"
+    }
+
+    text = {
+        trigger = {
+            check_variable = {
                 v = 738
             }
         }
@@ -8234,7 +8233,7 @@ defined_text = {
             }
         }
 
-        localization_key = "GFX_goal_generic_ww1_air_fighter"
+        localization_key = "GFX_focus_plane_factory"
     }
 
     text = {
@@ -8254,7 +8253,7 @@ defined_text = {
             }
         }
 
-        localization_key = "GFX_focus_plane_factory"
+        localization_key = "GFX_focus_HUN_establish_the_mavag_aircraft_factory"
     }
 
     text = {

@@ -9,45 +9,45 @@ ideas = {
 				factor = 1
 			}
 		}
-		industrial_destruction_spirit = {
-			ledger = air
-			research_bonus = {
-				heavy_air = 0.05
-			}
-			modifier = {
-				strat_bomber_equipment_design_cost_factor = -0.75
-				jet_strat_bomber_equipment_design_cost_factor = -0.75
-			}
-			ai_will_do = {
-				factor = 1
-			}
-		}
-		dive_bombing_spirit = {
-			ledger = air
-			research_bonus = {
-				cas_bomber = 0.05
-			}
-			modifier = {
-				CAS_equipment_design_cost_factor = -0.75
-				cv_CAS_equipment_design_cost_factor = -0.75
-			}
-			ai_will_do = {
-				factor = 1
-			}
-		}
-		material_destruction_spirit = {
-			ledger = air
-			research_bonus = {
-				tactical_bomber = 0.05
-			}
-			modifier = {
-				tac_bomber_equipment_design_cost_factor = -0.75
-				jet_tac_bomber_equipment_design_cost_factor = -0.75
-			}
-			ai_will_do = {
-				factor = 1
-			}
-		}
+		#industrial_destruction_spirit = {
+		#	ledger = air
+		#	research_bonus = {
+		#		heavy_air = 0.05
+		#	}
+		#	modifier = {
+		#		strat_bomber_equipment_design_cost_factor = -0.75
+		#		jet_strat_bomber_equipment_design_cost_factor = -0.75
+		#	}
+		#	ai_will_do = {
+		#		factor = 1
+		#	}
+		#}
+		#dive_bombing_spirit = {
+		#	ledger = air
+		#	research_bonus = {
+		#		cas_bomber = 0.05
+		#	}
+		#	modifier = {
+		#		CAS_equipment_design_cost_factor = -0.75
+		#		cv_CAS_equipment_design_cost_factor = -0.75
+		#	}
+		#	ai_will_do = {
+		#		factor = 1
+		#	}
+		#}
+		#material_destruction_spirit = {
+		#	ledger = air
+		#	research_bonus = {
+		#		tactical_bomber = 0.05
+		#	}
+		#	modifier = {
+		#		tac_bomber_equipment_design_cost_factor = -0.75
+		#		jet_tac_bomber_equipment_design_cost_factor = -0.75
+		#	}
+		#	ai_will_do = {
+		#		factor = 1
+		#	}
+		#}
 		industry_liasons_spirit = {
 			ledger = air
 			research_bonus = {
@@ -178,7 +178,7 @@ ideas = {
 			ledger = air
 
 			modifier = {
-				air_cas_efficiency = 0.25
+				air_cas_efficiency = 0.125
 			}
 			ai_will_do = {
 				factor = 1
@@ -188,7 +188,7 @@ ideas = {
 			ledger = air
 
 			modifier = {
-				air_strategic_bomber_bombing_factor = 0.1
+				air_strategic_bomber_bombing_factor = 0.3
 			}
 			ai_will_do = {
 				factor = 1

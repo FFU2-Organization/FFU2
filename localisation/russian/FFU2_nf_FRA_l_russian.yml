@@ -15,9 +15,6 @@
  FRA_second_industrial_revolution:0 "Вторая промышленная революция"
  FRA_second_industrial_revolution_desc:0 ""
 
- FRA_technological_revolution:0 "Технологическая революция"
- FRA_technological_revolution_desc:0 ""
-
  FRA_crdit_lyonnais:0 "Кредит Lyonnais"
  FRA_crdit_lyonnais_desc:0 ""
 
@@ -198,6 +195,9 @@
 
  FRA_nieuport_scouts:0 "Истребители Ньюпор"
  FRA_nieuport_scouts_desc:0 "Легкие и исключительно маневренные истребители Nieuport 11 «Bébé» и Nieuport 17 кладут конец немецкому превосходству в воздухе."
+
+ FRA_air_research:0 "Авиационные исследования"
+ FRA_air_research_desc:0 "Создание специализированных испытательных центров и привлечение ведущих инженеров ускорят разработку новых истребителей и двигателей для Военной аэронавтики."
 
  FRA_les_cigognes:0 "Эскадрилья «Аисты»"
  FRA_les_cigognes_desc:0 "Знаменитая эскадрилья «Аисты» (Groupe de Chasse 12) под руководством таких асов, как Жорж Гинемер и Рене Фонк, вдохновляет всю французскую авиацию."

@@ -1,3 +1,0 @@
-focus = {
-    current = FRA_technological_revolution
-}

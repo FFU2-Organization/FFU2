@@ -28,122 +28,42 @@ guiTypes = {
 		
 		buttonType =
 		{
-			position = { x = -230 y = 0 }
+			position = { x = -9999 y = -9999 }
 			name ="dlc_button"
 			spriteType = "GFX_frontend_banner_dlc018"
+			hide = yes
 		}
 		
 		iconType = {
 			name = "glowup"
-			position = { x = -50 y = -21 }
+			position = { x = -9999 y = -9999 }
 			spriteType = "GFX_spirit_glow"
 			scale = 0.8
-			#hide = yes
+			hide = yes
 		}
 		
 		buttonType = {
 			name = "owned_tick"
 			spriteType = "GFX_BPT_area_defense_setting_tick"
-			position = { x = -6 y = 1 }
+			position = { x = -9999 y = -9999 }
 			Orientation = center_left
 			scale = 0.56
 			alwaysTransparent = yes
-			#hide = yes
+			hide = yes
 		}
 		
 		buttonType = {
 			name = "enabled_tick"
 			spriteType = "GFX_general_check"
-			position = { x = 28 y = 24 }
+			position = { x = -9999 y = -9999 }
 			Orientation = center_left
 			alwaysTransparent = yes
+			hide = yes
 		}
 		
 	}
 	
-	containerWindowType = {
-		name = "change_background"
-		size = { width = 100 height = 40 }
-		position = { x = 120 y = -304 }
-		Orientation = center
-		#Origo = center
-
-		buttonType = {
-			name ="change_background_button"
-			position = { x = 0 y = 0 }
-			
-			quadTextureSprite = "GFX_button_238x38"
-			buttonText = "CHANGE_BACKGROUND"
-			buttonFont = "hoi_24header"
-			Orientation = center
-		}
-
-		containerWindowType = {
-			name = "background_selection"
-			size = { width = 238 height = 700 }
-			position = { x = 50 y = 70 }
-			margin = { top = 18 bottom = 13 left = 8}
-
-			
-			# animatin wont work properly with checkbox
-			#show_position = { x = 50 y = 70 }
-			#hide_position = { x = 50 y = 0 }
-			#
-			#show_animation_type = decelerated 
-			#hide_animation_type = decelerated
-			#animation_time = 300
-			#fade_type = linear
-
-			background = {
-				name = "Background"
-				quadTextureSprite ="GFX_tiled_window2_1b_border"
-			}
-			
-			checkboxType = {
-				name = "select_all_checkbox"
-				position = { x = 13 y = 0 }
-				quadTextureSprite ="GFX_generic_checkbox"
-				buttonText = ""
-				buttonFont = "Main_14_black"
-				clicksound = click_checkbox
-			}
-			instantTextBoxType={
-				position = {x = 53 y = 6 }
-				name = "select_all_label"
-				font = "hoi_18mbs"
-				borderSize = {x = 0 y = 0}	
-				maxWidth = 150
-				maxHeight = 18
-				text = "SELECT_ALL"	
-				orientation = "UPPER_LEFT"
-				format = left
-					
-			}
-						
-			containerWindowType = {
-				name = "background_selection_list"
-				size = { width = 230 height = 631 }
-				position = { x = 0 y = 35 }
-				verticalScrollbar = "right_vertical_slider"
-				scroll_wheel_factor = 63
-				smooth_scrolling = yes
-				background = {
-					name = "Background"
-					quadTextureSprite ="GFX_tiled_window_transparent"
-				}
-			
-				gridBoxType = {
-					position = { x = 9 y = 0 }
-					name = "available_backgrounds"
-					size = { width = 200 height = 0 }
-					slotsize = { width = 200 height = 150 }
-					max_slots_horizontal = 1		
-				}
-			}
-
-		}
-
-	}
+	### NOTE: change_background moved to the end of guiTypes so its popup renders on top of all main menu buttons
 
 	containerWindowType = {
 		name = "available_background"
@@ -173,97 +93,83 @@ guiTypes = {
 		
 		buttonType =
 		{
-			position = { x = -230 y = 0 }
+			position = { x = -9999 y = -9999 }
 			name ="dlc_button"
 			spriteType = "GFX_frontend_banner_dlc018"
+			hide = yes
 		}
 		
 		buttonType = {
 			name = "owned_tick"
 			spriteType = "GFX_BPT_area_defense_setting_tick"
-			position = { x = -6 y = 1 }
+			position = { x = -9999 y = -9999 }
 			Orientation = center_left
 			scale = 0.56
 			alwaysTransparent = yes
-			#enabled = no
+			hide = yes
 		}
 		
 		buttonType = {
 			name = "enabled_tick"
 			spriteType = "GFX_general_check"
-			position = { x = 28 y = 24 }
+			position = { x = -9999 y = -9999 }
 			Orientation = center_left
 			alwaysTransparent = yes
+			hide = yes
 		}
 		
 	}
 	
-	### MAIN MENU PANEL (DLC Ownership) 
+	### MAIN MENU PANEL (DLC Ownership) - hidden to keep loading screen clear
 	containerWindowType = {
 		name = "mainmenu_dlc_ownership"
-		position = { x=5 y =0 }
-		size = { width = 370 height = 634}
+		position = { x = -9999 y = -9999 }
+		size = { width = 1 height = 1 }
 		Orientation = lower_left
 		origo = lower_left
 		
 		gridBoxType = {
 			name = "potential_dlc_list"
 			position = { x = 0 y = 0}
-			size = { width = 50 height = 300 }
-			#Orientation = upper_left
-			slotsize = {width=50 height=51 }
+			size = { width = 1 height = 1 }
+			slotsize = { width = 50 height = 51 }
 			max_slots_vertical = 1
 			format = "RIGHT"
 		}
 	}
 	
-	### MAIN MENU PANEL (upperleft)
+	### MAIN MENU PANEL (upperleft) - frontend_game_logo hidden
 	containerWindowType = {
 		name  ="mainmenu_panel_upperleft"
-		position = { x=0 y =-200 }
-		show_position = { x=0 y =-1 }
+		position = { x = -9999 y = -9999 }
+		show_position = { x = -9999 y = -9999 }
 		animation_type = decelerated
 		animation_time = 1000
-		size = { width = 256 height = 768}
+		size = { width = 1 height = 1 }
 		
 		iconType =
 		{
 			name ="frontend_game_logo"
 			spriteType = "GFX_frontend_game_logo"
-			position = { x= 20 y = 20 }
+			position = { x = -9999 y = -9999 }
+			hide = yes
 		}
 		
 	}
 
-	#containerWindowType = {
-	#	name  ="frontend_alpha_stamp"
-	#	position = { x=100 y =-100  }
-	#	size = { width = 131 height = 132}
-	#	orientation = lower_left
-	#	origo = lower_left
-	#	
-	#	iconType =
-	#	{
-	#		name ="frontend_alpha_stamp"
-	#		spriteType = "GFX_alpha_stamp"
-	#		position = { x= 0 y = 20 }
-	#	}		
-	#	
-	#}	
-	
-	### MAIN MENU PANEL (upperright)
+	### MAIN MENU PANEL (upperright) - dev & pdx logos hidden
 	containerWindowType = {
 		name ="mainmenu_panel_upperright"
 		position = { x=0 y =-1 }
 		show_position = { x=-256 y =-1 }
 		animation_type = decelerated
 		animation_time = 1000					
-		size = { width = 256 height = 768}
+		size = { width = 256 height = 100 }
 		Orientation = upper_right
 
 		ButtonType = {
 			name = "achievements_button"
-			position = { x = -50 y = 25 }
+			position = { x = 200 y = 20 }
 			quadTextureSprite ="achievements"
 			pdx_tooltip = "MENU_ACHIEVEMENTS"
 		}
@@ -272,35 +178,45 @@ guiTypes = {
 		{
 			name ="frontend_dev_logo"
 			spriteType = "GFX_frontend_dev_logo"
-			position = { x= 15 y = 15 }
+			position = { x = -9999 y = -9999 }
+			hide = yes
 		}
 		
 		iconType =
 		{
 			name ="pdx_int_logo"
 			spriteType = "GFX_pdx_int_logo"
-			position = { x= 135 y = 15 }
+			position = { x = -9999 y = -9999 }
+			hide = yes
 		}		
 		
 	}		
 
-	### SINGLE PLAYER MENU
+	### SINGLE PLAYER MENU (docked bottom-center with soft shadow backdrop)
 	containerWindowType = {
 		name = "mainmenu_single_player"
-		position = { x=0 y =0}
-		size = { width = 320 height = 395}
-		Orientation = CENTER
-		Origo = center	
+		position = { x = 0 y = -28 }
+		size = { width = 900 height = 180 }
+		Orientation = center_down
+		Origo = center_down
+		clipping = no
 				
 		background = {
 			name = "Background"		
-			quadTextureSprite ="GFX_tiled_window"
+			quadTextureSprite ="GFX_tiled_window_transparent"
+		}
+
+		iconType = {
+			name = "sp_dock_shadow"
+			spriteType = "GFX_ffu2_mainmenu_dock_shadow"
+			position = { x = 0 y = -30 }
+			alwaystransparent = yes
 		}
 		
 		ButtonType = {
 			name = "sp_continue_button"
-			position = { x = 16 y = 18 }
-			quadTextureSprite ="GFX_main_lobby_button"	
+			position = { x = 28 y = 12 }
+			quadTextureSprite ="GFX_ffu2_btn_ww1_sp"	
 			buttonText = "FE_CONTINUE"
 			buttonFont = "hoi_24header"
 			clicksound = click_default
@@ -310,7 +226,7 @@ guiTypes = {
 		iconType = {
 			name = "sp_continue_flag_left"
 			quadTextureSprite ="GFX_flag_small2_not_masked"
-			position = { x= 35 y = 22 }
+			position = { x = 62 y = 40 }
 			Orientation = "UPPER_LEFT"
 			alwaystransparent = yes
 		}
@@ -318,7 +234,7 @@ guiTypes = {
 		iconType = {
 			name = "sp_continue_flag_left_overlay"
 			quadTextureSprite ="GFX_flag_small2_not_masked"
-			position = { x= 35 y = 22 }
+			position = { x = 62 y = 40 }
 			Orientation = "UPPER_LEFT"
 			alwaystransparent = yes
 		}
@@ -326,7 +242,7 @@ guiTypes = {
 		iconType = {
 			name = "sp_continue_flag_right"
 			quadTextureSprite ="GFX_flag_small2_not_masked"
-			position = { x= 245 y = 22 }
+			position = { x = 254 y = 40 }
 			Orientation = "UPPER_LEFT"
 			alwaystransparent = yes
 		}
@@ -334,15 +250,25 @@ guiTypes = {
 		iconType = {
 			name = "sp_continue_flag_right_overlay"
 			quadTextureSprite ="GFX_flag_small2_not_masked"
-			position = { x= 245 y = 22 }
+			position = { x = 254 y = 40 }
 			Orientation = "UPPER_LEFT"
 			alwaystransparent = yes
 		}
 		
 		ButtonType = {
+			name = "sp_load_button"
+			position = { x = 576 y = 12 }
+			quadTextureSprite ="GFX_ffu2_btn_ww1_credits"	
+			buttonText = "MENU_BAR_LOAD"
+			buttonFont = "hoi_24header"
+			clicksound = click_default
+			oversound = ui_menu_over
+		}
+
+		ButtonType = {
 			name = "sp_new_button"
-			position = { x = 16 y = 58 }
-			quadTextureSprite ="GFX_main_lobby_button"	
+			position = { x = 302 y = 12 }
+			quadTextureSprite ="GFX_ffu2_btn_ww1_sp"	
 			buttonText = "FE_NEW"
 			buttonFont = "hoi_24header"
 			clicksound = click_default
@@ -350,19 +276,9 @@ guiTypes = {
 		}
 		
 		ButtonType = {
-			name = "sp_load_button"
-			position = {  x = 16 y = 98 }
-			quadTextureSprite ="GFX_main_lobby_button"	
-			buttonText = "MENU_BAR_LOAD"
-			buttonFont = "hoi_24header"
-			clicksound = click_default
-			oversound = ui_menu_over
-		}
-		
-		ButtonType = {
 			name = "sp_tutorial_button"
-			position = { x = 16 y = 138}
-			quadTextureSprite ="GFX_main_lobby_button"	
+			position = { x = 165 y = 70 }
+			quadTextureSprite ="GFX_ffu2_btn_ww1_friends"	
 			buttonText = "FE_TUTORIAL"
 			buttonFont = "hoi_24header"
 			clicksound = click_default
@@ -371,8 +287,8 @@ guiTypes = {
 		
 		ButtonType = {
 			name = "sp_back_button"
-			position = { x = 16 y = 218 }
-			quadTextureSprite ="GFX_main_lobby_button"	
+			position = { x = 439 y = 70 }
+			quadTextureSprite ="GFX_ffu2_btn_ww1_exit"	
 			buttonText = "BACK"
 			buttonFont = "hoi_24header"
 			clicksound = click_close
@@ -381,28 +297,37 @@ guiTypes = {
 		}
 	}
 
-	### MAIN MENU PANEL (bottom)
+	### MAIN MENU PANEL (bottom-center multi-row dock with soft shadow backdrop)
 	containerWindowType = {
 		name ="mainmenu_panel_bottom"
-		position = { x=0 y =0}
-		size = { width = 320 height = 450 }
-		Orientation = CENTER
-		Origo = center		
+		position = { x = 0 y = -8 }
+		size = { width = 900 height = 280 }
+		Orientation = center_down
+		Origo = center_down
+		clipping = no
 
 		positionType = {
 			name = "subscription_size"
-			position = { x = 320 y = 575 }
+			position = { x = 900 y = 280 }
 		}
 				
 		background = {
 			name = "Background"		
-			quadTextureSprite ="GFX_tiled_window"
+			quadTextureSprite ="GFX_tiled_window_transparent"
+		}
+
+		iconType = {
+			name = "mainmenu_dock_shadow"
+			spriteType = "GFX_ffu2_mainmenu_dock_shadow"
+			position = { x = 0 y = 0 }
+			alwaystransparent = yes
 		}
 			
+		# Row 1: Primary modes (centered)
 		ButtonType = {
 			name = "single_player_button"
-			position = { x = 16 y = 18 }
-			quadTextureSprite ="GFX_main_lobby_button"
+			position = { x = 165 y = 6 }
+			quadTextureSprite ="GFX_ffu2_btn_ww1_sp"
 			font = "hoi_24header"			
 			text = "FE_SINGLE_PLAYER"				
 			clicksound = click_default			
@@ -411,54 +336,46 @@ guiTypes = {
 
 		ButtonType = {
 			name = "multi_player_button"
-			position = { x = 16 y = 58}
-			quadTextureSprite ="GFX_main_lobby_button"
+			position = { x = 439 y = 6 }
+			quadTextureSprite ="GFX_ffu2_btn_ww1_mp"
 			font = "hoi_24header"			
 			text = "FE_MULTI_PLAYER"			
 			clicksound = click_default
 			oversound = ui_menu_over
 		}
 
-		@warn_icon_x = 280
+		@warn_icon_x = 405
 		iconType = {
 			name = "single_player_button_warn"
-			position = { x = @warn_icon_x y = 22 }
+			position = { x = @warn_icon_x y = 28 }
 			spriteType = "GFX_missing_dlc_warning_sign"
 		}
 
-		instantTextBoxType = {
-
-			name ="version_label"
-			position = { x = 35 y = 411 }
-			textureFile = ""
-			font = "hoi_18b"
-			borderSize = {x = 0 y = 0}
-			text = "ALPHA"	
-			format = centre
-			maxWidth = 250
-			maxHeight = 20	
-		}
-
-		positionType = {
-			name = "version_label_subscription_position"
-			position = { x = 35 y = 539 }
-		}
-		
-		
+		# Row 2: Credits, Career Profile, Friends (wider 26px gaps; center declared last so its props aren't clipped by neighbors)
 		ButtonType = {
-			name = "settings_button"
-			position = { x = 16 y = 98 }
-			quadTextureSprite ="GFX_main_lobby_button"	
-			buttonText = "OPTIONS"
+			name = "credits_button"
+			position = { x = 28 y = 60 }
+			quadTextureSprite ="GFX_ffu2_btn_ww1_credits"	
+			buttonText = "FE_CREDITS"
 			buttonFont = "hoi_24header"
 			clicksound = click_default
 			oversound = ui_menu_over
 		}
 		
 		buttonType = {
+			name = "friends_button"
+			position = { x = 576 y = 60 }
+			quadTextureSprite ="GFX_ffu2_btn_ww1_friends"
+			buttonText = "MENU_BAR_FRIENDS"
+			buttonFont = "hoi_24header"
+			clicksound = click_default
+			oversound = ui_menu_over
+		}
+
+		buttonType = {
 			name = "career_profile_button"
-			position = { x = 16 y = 138 }
-			quadTextureSprite ="GFX_main_lobby_button"
+			position = { x = 302 y = 60 }
+			quadTextureSprite ="GFX_ffu2_btn_ww1_career"
 			buttonText = "MENU_BAR_CAREER_PROFILE"
 			buttonFont = "hoi_24header"
 			clicksound = click_default
@@ -467,132 +384,145 @@ guiTypes = {
 		
 		iconType = {
 			name = "career_profile_button_star"
-			position = { x = -37 y = 155 }
+			position = { x = 552 y = 100 }
 			spriteType = "GFX_icon_best_in_career"
 			centerposition = yes
-			orientation = upper_right
+			orientation = upper_left
 			alwaysTransparent = yes
 		}
-		
-		buttonType = {
-			name = "friends_button"
-			position = { x = 16 y = 178 }
-			quadTextureSprite ="GFX_main_lobby_button"
-			buttonText = "MENU_BAR_FRIENDS"
-			buttonFont = "hoi_24header"
-			clicksound = click_default
-			oversound = ui_menu_over
-		}
 
+		# Row 3: Options & Quit centered symmetrically; Nudge appears to the right only in -debug
 		ButtonType = {
-			name = "credits_button"
-			position = {  x = 16 y = 218 }
-			quadTextureSprite ="GFX_main_lobby_button"	
-			buttonText = "FE_CREDITS"
+			name = "settings_button"
+			position = { x = 165 y = 114 }
+			quadTextureSprite ="GFX_ffu2_btn_ww1_options"	
+			buttonText = "OPTIONS"
 			buttonFont = "hoi_24header"
 			clicksound = click_default
 			oversound = ui_menu_over
 		}
 		
-		ButtonType = {
-			name = "nudge_button"
-			position = { x = 16 y = 258 }
-			quadTextureSprite ="GFX_main_lobby_button"	
-			buttonText = "Nudge!"
-			buttonFont = "hoi_24header"
-		}
-
 		ButtonType = {
 			name = "exit_button"
-			position = { x = 16 y = 300 }
-			quadTextureSprite ="GFX_main_lobby_button"
+			position = { x = 439 y = 114 }
+			quadTextureSprite ="GFX_ffu2_btn_ww1_exit"
 			font = "hoi_24header"			
 			text = "FE_EXIT"			
 			clicksound = click_default
 			oversound = ui_menu_over
-			
+		}
+
+		ButtonType = {
+			name = "nudge_button"
+			position = { x = 713 y = 114 }
+			quadTextureSprite ="GFX_ffu2_btn_ww1_credits"
+			buttonText = "Nudge!"
+			buttonFont = "hoi_24header"
+		}
+
+		instantTextBoxType = {
+			name ="version_label"
+			position = { x = 0 y = 250 }
+			textureFile = ""
+			font = "hoi_22tech"
+			borderSize = {x = 0 y = 0}
+			text = "ALPHA"	
+			format = center
+			maxWidth = 900
+			maxHeight = 36	
+		}
+
+		positionType = {
+			name = "version_label_subscription_position"
+			position = { x = 0 y = 244 }
 		}
 
 		iconType = {
 			name = "subscription_divider"
-			position = { x = 4 y = 336 }
+			position = { x = -9999 y = -9999 }
 			spriteType = "GFX_main_lobby_divider"
+			hide = yes
 		}
 
 		containerWindowType = {
 			name = "subscription_widget"
-			position = { x = 16 y = 352 }
-			size = { width = 288 height = 108 }
+			position = { x = -9999 y = -9999 }
+			size = { width = 1 height = 1 }
+			hide = yes
 
 			ButtonType = {
 				name = "show_subscription"
-				position = { x = 0 y = 0 }
+				position = { x = -9999 y = -9999 }
 				quadTextureSprite ="GFX_subscription_widget"
 				buttonText = "SUBSCRIPTION_WIDGET"
 				buttonFont = "hoi_24header"
 				multiline = yes
+				hide = yes
 			}
 		}
 
 		containerWindowType = {
 			name = "subscription_widget_simp_chinese"
-			position = { x = 16 y = 352 }
-			size = { width = 288 height = 108 }
+			position = { x = -9999 y = -9999 }
+			size = { width = 1 height = 1 }
 			hide = yes
 
 			ButtonType = {
 				name = "show_subscription"
-				position = { x = 0 y = 0 }
+				position = { x = -9999 y = -9999 }
 				quadTextureSprite ="GFX_subscription_widget_chinese"
 				buttonText = "SUBSCRIPTION_WIDGET_SIMP_CHINESE"
 				buttonFont = "hoi_24header"
 				multiline = yes
 				web_link = "https://cn.heartsofiron.com/add-ons"
+				hide = yes
 			}
 		}
 
 		containerWindowType = {
 			name = "subscription_widget_subscribed"
-			position = { x = 16 y = 352 }
-			size = { width = 288 height = 108 }
+			position = { x = -9999 y = -9999 }
+			size = { width = 1 height = 1 }
+			hide = yes
 
 			ButtonType = {
 				name = "show_subscription"
-				position = { x = 0 y = 0 }
+				position = { x = -9999 y = -9999 }
 				quadTextureSprite ="GFX_subscription_widget_active"
 				frame = 1
 				buttonText = "SUBSCRIPTION_WIDGET_SUBSCRIBED"
 				buttonFont = "hoi_24header"
 				multiline = yes
+				hide = yes
 			}
 		}
 	}
 	
 	containerWindowType = {
 		name = "mainmenu_social_buttons"
-		position = { x=-50 y=25 }	
-		size = { width = 240 height = 90 }
-		Orientation = center	
-		origo = center
+		position = { x = 128 y = -52 }
+		size = { width = 260 height = 44 }
+		Orientation = center_down
+		origo = center_down
 		
 		positionType = {
 			name = "position_without_social_gui"
-			position = { x = 0 y = 175 }
+			position = { x = 128 y = -52 }
 		}
 
 		positionType = {
 			name = "subscription_position"
-			position = { x = -50 y = 109 }
+			position = { x = 128 y = -52 }
 		}
 
 		positionType = {
 			name = "subscription_position_without_social_gui"
-			position = { x = 0 y = 239 }
+			position = { x = 128 y = -52 }
 		}
 		
 		containerWindowType = {
 			name = "social_view_interface_window"
-			position = { x = 250 y = 0  }
+			position = { x = 270 y = 6 }
 			size = { width = 60 height = 40 }
 			
 			buttonType = {
@@ -634,93 +564,103 @@ guiTypes = {
 				pdx_tooltip = "SOCIAL_NEW_FRIEND"
 			}
 		}
-        containerWindowType = {
-            name = "first_row"
-			position = { x=48 y=-17 }
-            ButtonType = {
-                name = "homepage_button"
-                position = { x=0 y=0 }
-                quadTextureSprite ="homepage"
-                clicksound = click_default
-                pdx_tooltip = "MENU_HOMEPAGE"
-                scale = 0.9
-            }
-            ButtonType = {
-                name = "forum_button"
-                position = { x=36 y=0 }
-                quadTextureSprite ="forum"
-                clicksound = click_default
-                pdx_tooltip = "MENU_FORUM"
-                web_link = "http://forum.paradoxplaza.com/forum/forumdisplay.php?844-Hearts-of-Iron-IV"
-                scale = 0.9
-            }
-            ButtonType = {
-                name = "discord_button"
-                position = { x=72 y=0 }
-                quadTextureSprite ="discord"
-                #clicksound = click_default
-                pdx_tooltip = "MENU_DISCORD"
-                web_link = "https://discord.gg/hoi4"
-                scale = 0.9
-            }
-            ButtonType = {
-                name = "privacy_policy_button"
-                position = { x=108 y=0 }
-                quadTextureSprite ="privacy"
-                #clicksound = click_default
-                pdx_tooltip = "MENU_PRIVACY_POLICY"
-                scale = 0.9
-            }
-        }
-        containerWindowType = {
-            name = "second_row"
-			position = { x=30 y=19 }
-            ButtonType = {
-                name = "bluesky_button"
-                position = { x=0 y=0 }
-                quadTextureSprite ="bluesky"
-                #clicksound = click_default
-                pdx_tooltip = "MENU_BLUESKY"
-                web_link = "https://bsky.app/profile/hoi.paradoxinteractive.com"
-                scale = 0.9
-            }
-            ButtonType = {
-                name = "twitter_button"
-                position = { x=36 y=0 }
-                quadTextureSprite ="x"
-                #clicksound = click_default
-                pdx_tooltip = "MENU_X"
-                web_link = "https://x.com/hoi_game"
-                scale = 0.9
-            }
-            ButtonType = {
-                name = "facebook_button"
-                position = { x=72 y=0 }
-                quadTextureSprite ="facebook"
-                clicksound = click_default
-                pdx_tooltip = "MENU_FACEBOOK"
-                web_link = "https://www.facebook.com/Heartsofiron"
-                scale = 0.9
-            }
-            ButtonType = {
-                name = "instagram_button"
-                position = { x=108 y=0 }
-                quadTextureSprite ="instagram"
-                #clicksound = click_default
-                pdx_tooltip = "MENU_INSTAGRAM"
-                web_link = "https://www.instagram.com/hearts_of_iron_pdx"
-                scale = 0.9
-            }
 
-            ButtonType = {
-                name = "youtube_button"
-                position = { x=144 y=0 }
-                quadTextureSprite ="youtube"
-                #clicksound = click_default
-                pdx_tooltip = "MENU_YOUTUBE"
-                web_link = "https://www.youtube.com/@HeartsOfIronOfficial"
-                scale = 0.9
-            }
+		containerWindowType = {
+			name = "first_row"
+			position = { x = 4 y = 2 }
+
+			ButtonType = {
+				name = "ffu2_discord_button"
+				position = { x = 0 y = 0 }
+				quadTextureSprite = "GFX_ffu2_btn_discord"
+				clicksound = click_default
+				oversound = ui_menu_over
+				pdx_tooltip = "FFU2_MENU_DISCORD"
+				web_link = "https://discord.gg/rsSgdBpXYu"
+			}
+
+			ButtonType = {
+				name = "ffu2_youtube_button"
+				position = { x = 88 y = 0 }
+				quadTextureSprite = "GFX_ffu2_btn_youtube"
+				clicksound = click_default
+				oversound = ui_menu_over
+				pdx_tooltip = "FFU2_MENU_YOUTUBE"
+				web_link = "https://www.youtube.com/@ffu2_hoi"
+			}
+
+			ButtonType = {
+				name = "ffu2_tiktok_button"
+				position = { x = 176 y = 0 }
+				quadTextureSprite = "GFX_ffu2_btn_tiktok"
+				clicksound = click_default
+				oversound = ui_menu_over
+				pdx_tooltip = "FFU2_MENU_TIKTOK"
+				web_link = "https://www.tiktok.com/@ffu2_hoi"
+			}
+
+			# Hidden vanilla buttons (including homepage_button)
+			ButtonType = {
+				name = "homepage_button"
+				position = { x = -9999 y = -9999 }
+				quadTextureSprite = "homepage"
+				hide = yes
+			}
+			ButtonType = {
+				name = "forum_button"
+				position = { x = -9999 y = -9999 }
+				quadTextureSprite = "forum"
+				hide = yes
+			}
+			ButtonType = {
+				name = "discord_button"
+				position = { x = -9999 y = -9999 }
+				quadTextureSprite = "discord"
+				hide = yes
+			}
+			ButtonType = {
+				name = "privacy_policy_button"
+				position = { x = -9999 y = -9999 }
+				quadTextureSprite = "privacy"
+				hide = yes
+			}
+		}
+
+		containerWindowType = {
+			name = "second_row"
+			position = { x = -9999 y = -9999 }
+			hide = yes
+
+			ButtonType = {
+				name = "bluesky_button"
+				position = { x = -9999 y = -9999 }
+				quadTextureSprite = "bluesky"
+				hide = yes
+			}
+			ButtonType = {
+				name = "twitter_button"
+				position = { x = -9999 y = -9999 }
+				quadTextureSprite = "x"
+				hide = yes
+			}
+			ButtonType = {
+				name = "facebook_button"
+				position = { x = -9999 y = -9999 }
+				quadTextureSprite = "facebook"
+				hide = yes
+			}
+			ButtonType = {
+				name = "instagram_button"
+				position = { x = -9999 y = -9999 }
+				quadTextureSprite = "instagram"
+				hide = yes
+			}
+			ButtonType = {
+				name = "youtube_button"
+				position = { x = -9999 y = -9999 }
+				quadTextureSprite = "youtube"
+				hide = yes
+			}
 		}
 	}
 
@@ -738,5 +678,83 @@ guiTypes = {
 			quadTextureSprite ="achievements"
 			pdx_tooltip = "MENU_ACHIEVEMENTS"
 		}		
+	}
+
+	### CHANGE BACKGROUND (docked next to social buttons; horizontal selector covers main menu buttons when open)
+	containerWindowType = {
+		name = "change_background"
+		size = { width = 238 height = 38 }
+		position = { x = -133 y = -56 }
+		Orientation = center_down
+		Origo = center_down
+		clipping = no
+
+		buttonType = {
+			name ="change_background_button"
+			position = { x = 0 y = 0 }
+			quadTextureSprite = "GFX_button_238x38"
+			buttonText = "CHANGE_BACKGROUND"
+			buttonFont = "hoi_20b"
+			Orientation = upper_left
+			clicksound = click_default
+			oversound = ui_menu_over
+		}
+
+		containerWindowType = {
+			name = "background_selection"
+			size = { width = 880 height = 350 }
+			position = { x = -188 y = -356 }
+			margin = { top = 14 bottom = 12 left = 14 right = 14 }
+			click_to_front = yes
+
+			background = {
+				name = "Background"
+				quadTextureSprite ="GFX_tiled_window2_1b_border"
+			}
+			
+			checkboxType = {
+				name = "select_all_checkbox"
+				position = { x = 14 y = 2 }
+				quadTextureSprite ="GFX_generic_checkbox"
+				buttonText = ""
+				buttonFont = "Main_14_black"
+				clicksound = click_checkbox
+			}
+
+			instantTextBoxType = {
+				position = { x = 52 y = 8 }
+				name = "select_all_label"
+				font = "hoi_18mbs"
+				borderSize = { x = 0 y = 0 }	
+				maxWidth = 220
+				maxHeight = 18
+				text = "SELECT_ALL"	
+				orientation = "UPPER_LEFT"
+				format = left
+			}
+						
+			containerWindowType = {
+				name = "background_selection_list"
+				size = { width = 852 height = 285 }
+				position = { x = 0 y = 34 }
+				verticalScrollbar = "right_vertical_slider"
+				scroll_wheel_factor = 75
+				smooth_scrolling = yes
+				background = {
+					name = "Background"
+					quadTextureSprite ="GFX_tiled_window_transparent"
+				}
+			
+				gridBoxType = {
+					position = { x = 10 y = 4 }
+					name = "available_backgrounds"
+					size = { width = 804 height = 0 }
+					slotsize = { width = 200 height = 150 }
+					max_slots_horizontal = 4
+					add_horizontal = yes
+					format = "UPPER_LEFT"
+				}
+			}
+		}
 	}
 }

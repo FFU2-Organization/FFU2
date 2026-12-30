@@ -647,6 +647,7 @@ technologies = {
 		anti_air_brigade = {
 			air_attack = 0.1
 		}
+		tech_air_damage_factor = -0.05
 		
 		path = {
 			leads_to_tech = antiair2
@@ -715,6 +716,7 @@ technologies = {
 		anti_air_brigade = {
 			air_attack = 0.1
 		}
+		tech_air_damage_factor = -0.05
 		
 		path = {
 			leads_to_tech = antiair4

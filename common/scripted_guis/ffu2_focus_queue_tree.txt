@@ -59462,63 +59462,6 @@ scripted_gui = {
                 }
             }
 
-            b691_visible = {
-                NOT = {
-                    AND = {
-                        ffu2_fq_idle = no
-                        has_shine_effect_on_focus = FRA_technological_revolution
-                    }
-                }
-
-                set_temp_variable = {
-                    ffu2_fq_frame_691 = 1
-                }
-
-                OR = {
-                    AND = {
-                        is_in_array = {
-                            ffu2_fq_queue = 691
-                        }
-
-                        set_temp_variable = {
-                            ffu2_fq_frame_691 = 2
-                        }
-                    }
-
-                    NOT = {
-                        is_in_array = {
-                            ffu2_fq_queue = 691
-                        }
-                    }
-                }
-
-                NOT = {
-                    has_completed_focus = FRA_technological_revolution
-                }
-            }
-
-            b691_click_enabled = {
-                OR = {
-                    is_in_array = {
-                        ffu2_fq_queue = 691
-                    }
-
-                    check_variable = {
-                        ffu2_fq_queue^num < 100
-                    }
-                }
-            }
-
-            t691_visible = {
-                NOT = {
-                    has_completed_focus = FRA_technological_revolution
-                }
-
-                is_in_array = {
-                    ffu2_fq_queue = 691
-                }
-            }
-
             b692_visible = {
                 NOT = {
                     AND = {
@@ -62379,6 +62322,36 @@ scripted_gui = {
                 }
             }
 
+            b1303_visible = {
+                NOT = {
+                    AND = {
+                        ffu2_fq_idle = no
+                        has_shine_effect_on_focus = FRA_air_research
+                    }
+                }
+                set_temp_variable = {
+                    ffu2_fq_frame_1303 = 1
+                }
+                OR = {
+                    AND = {
+                        is_in_array = {
+                            ffu2_fq_queue = 1303
+                        }
+                        set_temp_variable = {
+                            ffu2_fq_frame_1303 = 2
+                        }
+                    }
+                    NOT = {
+                        is_in_array = {
+                            ffu2_fq_queue = 1303
+                        }
+                    }
+                }
+                NOT = {
+                    has_completed_focus = FRA_air_research
+                }
+            }
+
             b737_click_enabled = {
                 OR = {
                     is_in_array = {
@@ -62457,6 +62430,17 @@ scripted_gui = {
                 }
             }
 
+            b1303_click_enabled = {
+                OR = {
+                    is_in_array = {
+                        ffu2_fq_queue = 1303
+                    }
+                    check_variable = {
+                        ffu2_fq_queue^num < 100
+                    }
+                }
+            }
+
             t737_visible = {
                 NOT = {
                     has_completed_focus = FRA_renault_ft
@@ -62518,6 +62502,15 @@ scripted_gui = {
                 }
                 is_in_array = {
                     ffu2_fq_queue = 1302
+                }
+            }
+
+            t1303_visible = {
+                NOT = {
+                    has_completed_focus = FRA_air_research
+                }
+                is_in_array = {
+                    ffu2_fq_queue = 1303
                 }
             }
 
@@ -65849,26 +65842,6 @@ scripted_gui = {
                 ffu2_fq_reindex = yes
             }
 
-            b691_click = {
-                if = {
-                    limit = {
-                        is_in_array = {
-                            ffu2_fq_queue = 691
-                        }
-                    }
-
-                    remove_from_array = {
-                        ffu2_fq_queue = 691
-                    }
-                }
-
-                else = {
-                    ffu2_fq_add_691 = yes
-                }
-
-                ffu2_fq_reindex = yes
-            }
-
             b692_click = {
                 if = {
                     limit = {
@@ -66891,6 +66864,23 @@ scripted_gui = {
                 ffu2_fq_reindex = yes
             }
 
+            b1303_click = {
+                if = {
+                    limit = {
+                        is_in_array = {
+                            ffu2_fq_queue = 1303
+                        }
+                    }
+                    remove_from_array = {
+                        ffu2_fq_queue = 1303
+                    }
+                }
+                else = {
+                    ffu2_fq_add_1303 = yes
+                }
+                ffu2_fq_reindex = yes
+            }
+
             b738_click = {
                 if = {
                     limit = {
@@ -67899,10 +67889,6 @@ scripted_gui = {
                 frame = ffu2_fq_frame_690
             }
 
-            b691 = {
-                frame = ffu2_fq_frame_691
-            }
-
             b692 = {
                 frame = ffu2_fq_frame_692
             }
@@ -68109,6 +68095,10 @@ scripted_gui = {
 
             b1302 = {
                 frame = ffu2_fq_frame_1302
+            }
+
+            b1303 = {
+                frame = ffu2_fq_frame_1303
             }
 
             b738 = {

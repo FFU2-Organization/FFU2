@@ -200,4 +200,10 @@ spriteTypes = {
 		legacy_lazy_load = no
 		noOfFrames = 2
 	}
+
+	spriteType = {
+		name = "GFX_ffu2_at_texticon"
+		texturefile = "gfx/texticons/ffu2_at_texticon.dds"
+		legacy_lazy_load = no
+	}
 }
