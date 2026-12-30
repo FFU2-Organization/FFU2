@@ -160,6 +160,12 @@
 
  GER_schlieffen_offensive_modifier:0 "Schlieffen Plan"
 
+ GER_bop_home_front_modifier:0 "Two-Front War Pressure"
+ GER_bop_home_front_modifier_tt:0 "Lost German core states: §R[?GER.GER_lost_cores_total|0]§! (East: §Y[?GER.GER_lost_east_cores_count|0]§! / West: §Y[?GER.GER_lost_west_cores_count|0]§!)\nCurrent Schlieffen Plan strength: §Y+[?GER.GER_schlieffen_attack|0%]§! attack & breakthrough\n§G0 lost cores§!: restores stability (+3.0% weekly)\n§Y1 lost core§!: minor strain (-1.5% weekly)\n§R2+ lost cores§!: escalating home front crisis (-4% / -8% / up to -25% weekly)"
+
+ ENTENTE_german_invasion_momentum_modifier:0 "Invasion of Germany Momentum"
+ ENTENTE_german_invasion_momentum_modifier_tt:0 "Controlled German core states: §G[?ENTENTE_held_ger_cores|0]§! (scales up to 4 states)"
+
  SOV_RUS_bop_lost_cores_modifier:0 "Lost Cores (Balance of Power)"
  SOV_RUS_bop_lost_cores_modifier_tt:0 "Balance of Power: [GetSovBopPositionStatus]\nCaptured German cores: [GetSovBopGerCoresStatus]\nCaptured Austro-Hungarian cores: [GetSovBopAusCoresStatus]\nCaptured Turkish cores: [GetSovBopTurCoresStatus]\nLost cores (western / Russian): §Y[?SOV.SOV_bop_lost_polish_cores_count|0]§! / §Y[?SOV.SOV_bop_lost_russian_cores_count|0]§!"
  SOV_bop_cores_captured_tt:0 "§GCaptured (+0.20% weekly)§!"

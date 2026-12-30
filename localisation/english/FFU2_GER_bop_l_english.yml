@@ -1,0 +1,26 @@
+﻿l_english:
+#######################################################################################################################
+#
+#   ##  ### ###  #   #  ##  #  #    ###   ##  #     ##  #  #  ##  ###      ##  ###     ###   ##  #   # ###  ###
+#  #    #   #  # ## ## #  # ## #    #  # #  # #    #  # ## # #    #       #  # #       #  # #  # #   # #    #  #
+#  # ## ##  ###  # # # #### # ##    ###  #### #    #### # ## #    ##      #  # ##      ###  #  # # # # ##   ###
+#  #  # #   #  # #   # #  # #  #    #  # #  # #    #  # #  # #    #       #  # #       #    #  # ## ## #    #  #
+#   ##  ### #  # #   # #  # #  #    ###  #  # #### #  # #  #  ##  ###      ##  #       #     ##  #   # ###  #  #
+#
+#######################################################################################################################
+
+ GER_home_front_bop:0 "Two-Front Home Front Stability"
+
+ GER_home_front_crisis_side:0 "Home Front Crisis"
+
+ GER_ohl_control_side:0 "OHL Control"
+
+ GER_bop_ohl_control_range:0 "OHL in Control"
+
+ GER_bop_border_strain_range:0 "Border Strain"
+
+ GER_bop_berlin_alarm_range:0 "Alarm in Berlin"
+
+ GER_bop_rear_panic_range:0 "Panic in the Rear"
+
+ GER_bop_strategic_crisis_range:0 "Strategic Home Front Crisis"

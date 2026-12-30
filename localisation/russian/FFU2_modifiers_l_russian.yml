@@ -160,6 +160,12 @@
 
  GER_schlieffen_offensive_modifier:0 "План Шлиффена"
 
+ GER_bop_home_front_modifier:0 "Давление войны на два фронта"
+ GER_bop_home_front_modifier_tt:0 "Потеряно коренных регионов Германии: §R[?GER.GER_lost_cores_total|0]§! (Восток: §Y[?GER.GER_lost_east_cores_count|0]§! / Запад: §Y[?GER.GER_lost_west_cores_count|0]§!)\nТекущая сила Плана Шлиффена: §Y+[?GER.GER_schlieffen_attack|0%]§! к атаке и прорыву\n§G0 потерянных регионов§!: шкала восстанавливается (+3.0% в нед.)\n§Y1 потерянный регион§!: лёгкое напряжение (-1.5% в нед.)\n§R2+ потерянных региона§!: нарастающий кризис тыла (-4% / -8% / до -25% в нед.)"
+
+ ENTENTE_german_invasion_momentum_modifier:0 "Темп вторжения в Германию"
+ ENTENTE_german_invasion_momentum_modifier_tt:0 "Контролируемые коренные регионы Германии: §G[?ENTENTE_held_ger_cores|0]§! (усиливается до 4 регионов)"
+
  SOV_RUS_bop_lost_cores_modifier:0 "Потерянные регионы (Баланс сил)"
  SOV_RUS_bop_lost_cores_modifier_tt:0 "Баланс сил: [GetSovBopPositionStatus]\nЗахваченные корки Германии: [GetSovBopGerCoresStatus]\nЗахваченные корки Австро-Венгрии: [GetSovBopAusCoresStatus]\nЗахваченные корки Турции: [GetSovBopTurCoresStatus]\nПотеряно регионов (западных / русских): §Y[?SOV.SOV_bop_lost_polish_cores_count|0]§! / §Y[?SOV.SOV_bop_lost_russian_cores_count|0]§!"
  SOV_bop_cores_captured_tt:0 "§GЗахвачены (+0.20% в нед.)§!"
