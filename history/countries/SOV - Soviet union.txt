@@ -56,10 +56,13 @@ recruit_character = SOV_roman_malinovsky
 recruit_character = SOV_grigori_rasputin
 recruit_character = SOV_RUS_pyotr_krasnov
 recruit_character = SOV_RUS_pyotr_nesterov
+#recruit_character = SOV_RUS_igor_sikorsky
+recruit_character = SOV_RUS_alexander_kazakov
+#recruit_character = SOV_RUS_vyacheslav_tkachev
+recruit_character = SOV_RUS_evgraf_kruten
 recruit_character = SOV_RUS_grand_duke_nikolai
 recruit_character = SOV_RUS_nikolai_golitsyn
 recruit_character = SOV_RUS_pavel_ryabushinsky	
-#recruit_character = SOV_RUS_igor_sikorksy
 
 recruit_character = SOV_RUS_lavr_kornilov
 recruit_character = SOV_RUS_joseph_gurko

@@ -158,7 +158,7 @@ characters={
 					tag = ENG
 				}
 				traits = {
-					air_close_air_support_1 
+					air_close_air_support_2 
 				}
 				ai_will_do = {
 					factor = 1.000
@@ -274,7 +274,7 @@ characters={
 						tag  = ENG
 					}
 					traits  = {
-						air_air_superiority_1 
+						air_air_superiority_2 
 					}
 					ai_will_do  = {
 						factor  = 1.000
@@ -296,7 +296,7 @@ characters={
 						tag  = ENG
 					}
 					traits  = {
-						air_chief_reform_1 
+						air_naval_strike_2 
 					}
 					ai_will_do  = {
 						factor  = 1.000
@@ -365,7 +365,7 @@ characters={
 						tag  = ENG
 					}
 					traits  = {
-						air_warfare_theorist 
+						air_chief_reform_2 
 					}
 					#research_bonus  = {
 					#	air_doctrine  = 0.100
@@ -434,10 +434,10 @@ characters={
 						tag  = ENG
 					}
 					traits  = {
-						air_chief_ground_support_1 
+						air_chief_all_weather_2 
 					}
-					ai_will_do  = {
-						factor  = 1.000
+					ai_will_do = {
+						factor = 1.000
 					}
 			}
 			name="ENG_david_henderson"

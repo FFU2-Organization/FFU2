@@ -706,6 +706,94 @@ characters={
 			}
 		}
 	}
+	AUS_AUH_godwin_brumowski={
+		advisor={
+			slot = air_chief
+			idea_token = AUH_godwin_brumowski
+			ledger = air
+			allowed = {
+				tag = AUS
+			}
+			traits = {
+				air_air_superiority_2
+			}
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		name="AUH_godwin_brumowski"
+		portraits={
+			army={
+				small="GFX_idea_AUH_godwin_brumowski"
+			}
+		}
+	}
+	AUS_AUH_benno_fiala={
+		advisor={
+			slot = air_chief
+			idea_token = AUH_benno_fiala
+			ledger = air
+			allowed = {
+				tag = AUS
+			}
+			traits = {
+				air_close_air_support_1
+			}
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		name="AUH_benno_fiala"
+		portraits={
+			army={
+				small="GFX_idea_AUH_benno_fiala"
+			}
+		}
+	}
+	AUS_AUH_frank_linke_crawford={
+		advisor={
+			slot = air_chief
+			idea_token = AUH_frank_linke_crawford
+			ledger = air
+			allowed = {
+				tag = AUS
+			}
+			traits = {
+				air_chief_all_weather_2
+			}
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		name="AUH_frank_linke_crawford"
+		portraits={
+			army={
+				small="GFX_idea_AUH_frank_linke_crawford"
+			}
+		}
+	}
+	AUS_AUH_otto_jindra={
+		advisor={
+			slot = air_chief
+			idea_token = AUH_otto_jindra
+			ledger = air
+			allowed = {
+				tag = AUS
+			}
+			traits = {
+				air_chief_reform_2
+			}
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		name="AUH_otto_jindra"
+		portraits={
+			army={
+				small="GFX_idea_AUH_otto_jindra"
+			}
+		}
+	}
 	
 	##Political Advisors
 	

@@ -213,7 +213,7 @@ characters={
 		advisor={
 			slot = air_chief
 			idea_token = TUR_mahmud_shevket_paşa
-			ledger = army
+			ledger = air
 			allowed = {
 				tag = TUR
 			}
@@ -232,6 +232,94 @@ characters={
 			planning_skill=3
 			logistics_skill=1
 			legacy_id=90507
+		}
+	}
+	TUR_erich_serno={
+		name="TUR_erich_serno"
+		portraits={
+			army={
+				small="GFX_idea_TUR_erich_serno"
+			}
+		}
+		advisor={
+			slot = air_chief
+			idea_token = TUR_erich_serno
+			ledger = air
+			allowed = {
+				tag = TUR
+			}
+			traits = {
+				air_chief_ground_support_2
+			}
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+	}
+	TUR_fazil_bey={
+		name="TUR_fazil_bey"
+		portraits={
+			army={
+				small="GFX_idea_TUR_fazil_bey"
+			}
+		}
+		advisor={
+			slot = air_chief
+			idea_token = TUR_fazil_bey
+			ledger = air
+			allowed = {
+				tag = TUR
+			}
+			traits = {
+				air_air_superiority_1
+			}
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+	}
+	TUR_vecihi_hurkus={
+		name="TUR_vecihi_hurkus"
+		portraits={
+			army={
+				small="GFX_idea_TUR_vecihi_hurkus"
+			}
+		}
+		advisor={
+			slot = air_chief
+			idea_token = TUR_vecihi_hurkus
+			ledger = air
+			allowed = {
+				tag = TUR
+			}
+			traits = {
+				air_close_air_support_1
+			}
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+	}
+	TUR_mehmet_fesa_evrensev={
+		name="TUR_mehmet_fesa_evrensev"
+		portraits={
+			army={
+				small="GFX_idea_TUR_mehmet_fesa_evrensev"
+			}
+		}
+		advisor={
+			slot = air_chief
+			idea_token = TUR_mehmet_fesa_evrensev
+			ledger = air
+			allowed = {
+				tag = TUR
+			}
+			traits = {
+				air_chief_all_weather_1
+			}
+			ai_will_do = {
+				factor = 1.000
+			}
 		}
 	}
 	TUR_kölemen_abdullah_paşa={

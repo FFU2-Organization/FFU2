@@ -804,6 +804,94 @@ characters={
 			}
 		}
 	}
+	FRA_charles_de_tricornot_de_rose={
+		advisor={
+			slot = air_chief
+			idea_token = FRA_charles_de_tricornot_de_rose
+			ledger = air
+			allowed = {
+				tag = FRA
+			}
+			traits = {
+				air_air_superiority_2
+			}
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		name="FRA_charles_de_tricornot_de_rose"
+		portraits={
+			army={
+				small="GFX_idea_FRA_charles_de_tricornot_de_rose"
+			}
+		}
+	}
+	FRA_joseph_edouard_bares={
+		advisor={
+			slot = air_chief
+			idea_token = FRA_joseph_edouard_bares
+			ledger = air
+			allowed = {
+				tag = FRA
+			}
+			traits = {
+				air_chief_ground_support_2
+			}
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		name="FRA_joseph_edouard_bares"
+		portraits={
+			army={
+				small="GFX_idea_FRA_joseph_edouard_bares"
+			}
+		}
+	}
+	FRA_maurice_duval={
+		advisor={
+			slot = air_chief
+			idea_token = FRA_maurice_duval
+			ledger = air
+			allowed = {
+				tag = FRA
+			}
+			traits = {
+				air_close_air_support_2
+			}
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		name="FRA_maurice_duval"
+		portraits={
+			army={
+				small="GFX_idea_FRA_maurice_duval"
+			}
+		}
+	}
+	FRA_joseph_vuillemin={
+		advisor={
+			slot = air_chief
+			idea_token = FRA_joseph_vuillemin
+			ledger = air
+			allowed = {
+				tag = FRA
+			}
+			traits = {
+				air_chief_all_weather_2
+			}
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		name="FRA_joseph_vuillemin"
+		portraits={
+			army={
+				small="GFX_idea_FRA_joseph_vuillemin"
+			}
+		}
+	}
 	FRA_louis_pivet={
 		advisor={
 			slot = navy_chief

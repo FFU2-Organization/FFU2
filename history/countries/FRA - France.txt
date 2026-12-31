@@ -56,6 +56,10 @@ recruit_character = FRA_rene_viviani
 recruit_character = FRA_maurice_sarrail
 recruit_character = FRA_jacques_schneider
 recruit_character = FRA_auguste_edouard_hirschauer
+recruit_character = FRA_charles_de_tricornot_de_rose
+#recruit_character = FRA_joseph_edouard_bares
+recruit_character = FRA_maurice_duval
+recruit_character = FRA_joseph_vuillemin
 recruit_character = FRA_louis_pivet
 
 

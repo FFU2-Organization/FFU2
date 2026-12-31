@@ -107,6 +107,8 @@
 
  GER_henning_von_holtzendorff:0 "Хеннинг фон Хольцендорф"
 
+ GER_hermann_von_der_lieth_thomsen:0 "Герман фон дер Лит-Томсен"
+
  GER_hermann_von_stein:0 "Герман фон Штейн"
 
  GER_hugo_von_pohl:0 "Гуго фон Поль"
@@ -122,6 +124,8 @@
  GER_max_von_fischel:0 "Макс фон Фишель"
 
  GER_oskar_von_hutier:0 "Оскар фон Гутьер"
+
+ GER_oswald_boelcke:0 "Освальд Бёльке"
 
  GER_otto_von_lossow:0 "Отто фон Лоссов"
 
@@ -169,11 +173,15 @@
 
  AUH_august_urbanski:0 "Август Урбанский"
 
+ AUH_benno_fiala:0 "Бенно Фиала фон Фернбругг"
+
  AUH_blasius_schemua:0 "Блазиус Шемуа"
 
  AUH_emil_uzelac:0 "Эмиль Узелац"
 
  AUH_eugen_hordliczka:0 "Ойген Хордличка"
+
+ AUH_frank_linke_crawford:0 "Франк Линке-Кроуфорд"
 
  AUH_franz_conrad_von_hotzendorf:0 "Франц Конрад фон Гётцендорф"
 
@@ -182,6 +190,8 @@
  AUH_friedrich_von_beck_rzikowsky:0 "Фридрих фон Бек-Ржиковский"
 
  AUH_gabor_ugron:0 "Габор Угрон"
+
+ AUH_godwin_brumowski:0 "Годвин Брумовский"
 
  AUH_gyula_andrassy:0 "Дьюла Андраши"
 
@@ -196,6 +206,8 @@
  AUH_maximilian_njegovan:0 "Максимилиан Негован"
 
  AUH_oskar_von_hranilovic_czvetassin:0 "Оскар фон Хранилович-Цветассин"
+
+ AUH_otto_jindra:0 "Отто Йиндра"
 
  AUH_ottokar_czernin:0 "Оттокар Чернин"
 
@@ -221,6 +233,8 @@
 
  RUS_aleksandr_rusin:0 "Александр Русин"
 
+ RUS_alexander_kazakov:0 "Александр Казаков"
+
  RUS_alexander_kolchak:0 "Александр Колчак"
 
  RUS_alexei_brusilov:0 "Алексей Брусилов"
@@ -230,6 +244,8 @@
  RUS_andrei_shkuro:0 "Андрей Шкуро"
 
  RUS_boris_sturmer:0 "Борис Штюрмер"
+
+ RUS_evgraf_kruten:0 "Евграф Крутень"
 
  RUS_grand_duke_nikolai:0 "Великий князь Николай Николаевич"
 
@@ -259,6 +275,8 @@
 
  RUS_vladimir_sukhomlinov:0 "Владимир Сухомлинов"
 
+ RUS_vyacheslav_tkachev:0 "Вячеслав Ткачёв"
+
 ####################################################################################
 #
 #   ##   ##  #  # ### ###  ###     ##  #  #  ##  ###   ##   ##  ### ###  ###   ##
@@ -270,6 +288,8 @@
 ####################################################################################
 
  SOV_grigori_rasputin:0 "Григорий Распутин"
+
+ SOV_RUS_igor_sikorsky:0 "Игорь Сикорский"
 
 ######################################################################################
 #
@@ -285,6 +305,8 @@
 
  FRA_auguste_edouard_hirschauer:0 "Огюст Эдуар Иршауэр"
 
+ FRA_charles_de_tricornot_de_rose:0 "Шарль де Трикорно де Роз"
+
  FRA_charles_dumont:0 "Шарль Дюмон"
 
  FRA_ferdinand_foch:0 "Фердинанд Фош"
@@ -295,13 +317,19 @@
 
  FRA_jean_jaures:0 "Жан Жорес"
 
+ FRA_joseph_edouard_bares:0 "Жозеф-Эдуар Барес"
+
  FRA_joseph_gallieni:0 "Жозеф Галлиени"
 
  FRA_joseph_joffre:0 "Жозеф Жоффр"
 
+ FRA_joseph_vuillemin:0 "Жозеф Вюйемен"
+
  FRA_louis_franchet_d_esperey:0 "Луи Франше д'Эспере"
 
  FRA_louis_pivet:0 "Луи Пиве"
+
+ FRA_maurice_duval:0 "Морис Дюваль"
 
  FRA_maurice_sarrail:0 "Морис Саррай"
 
@@ -475,15 +503,21 @@
 
  TUR_djemal_pasha:0 "Джемаль-паша"
 
+ TUR_erich_serno:0 "Эрих Серно"
+
  TUR_erich_von_falkenhayn:0 "Эрих фон Фалькенхайн"
 
  TUR_ethem_nejat:0 "Этхем Неджат"
+
+ TUR_fazil_bey:0 "Фазыл-бей"
 
  TUR_huseyin_hilmi:0 "Хюсейн Хильми"
 
  TUR_huseyin_rauf:0 "Хюсейн Рауф"
 
  TUR_mehemmed_naby:0 "Мехмед Наби"
+
+ TUR_mehmet_fesa_evrensev:0 "Мехмет Феса Эвренсев"
 
  TUR_mehmet_nazim:0 "Мехмет Назым"
 
@@ -494,6 +528,8 @@
  TUR_otto_liman_von_sanders:0 "Отто Лиман фон Сандерс"
 
  TUR_talaat_pasha:0 "Талаат-паша"
+
+ TUR_vecihi_hurkus:0 "Веджихи Хюркуш"
 
 ##########################################################################################
 #

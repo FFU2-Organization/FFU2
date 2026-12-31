@@ -107,6 +107,8 @@
 
  GER_henning_von_holtzendorff:0 "Henning von Holtzendorff"
 
+ GER_hermann_von_der_lieth_thomsen:0 "Hermann von der Lieth-Thomsen"
+
  GER_hermann_von_stein:0 "Hermann von Stein"
 
  GER_hugo_von_pohl:0 "Hugo von Pohl"
@@ -122,6 +124,8 @@
  GER_max_von_fischel:0 "Max von Fischel"
 
  GER_oskar_von_hutier:0 "Oskar von Hutier"
+
+ GER_oswald_boelcke:0 "Oswald Boelcke"
 
  GER_otto_von_lossow:0 "Otto von Lossow"
 
@@ -169,11 +173,15 @@
 
  AUH_august_urbanski:0 "August Urbánski"
 
+ AUH_benno_fiala:0 "Benno Fiala von Fernbrugg"
+
  AUH_blasius_schemua:0 "Blasius Schemua"
 
  AUH_emil_uzelac:0 "Emil Uzelac"
 
  AUH_eugen_hordliczka:0 "Eugen Hordliczka"
+
+ AUH_frank_linke_crawford:0 "Frank Linke-Crawford"
 
  AUH_franz_conrad_von_hotzendorf:0 "Franz Conrad von Hötzendorf"
 
@@ -182,6 +190,8 @@
  AUH_friedrich_von_beck_rzikowsky:0 "Friedrich von Beck-Rzikowsky"
 
  AUH_gabor_ugron:0 "Gábor Ugron"
+
+ AUH_godwin_brumowski:0 "Godwin Brumowski"
 
  AUH_gyula_andrassy:0 "Gyula Andrássy"
 
@@ -196,6 +206,8 @@
  AUH_maximilian_njegovan:0 "Maximilian Njegovan"
 
  AUH_oskar_von_hranilovic_czvetassin:0 "Oskar von Hranilovic-Czvetassin"
+
+ AUH_otto_jindra:0 "Otto Jindra"
 
  AUH_ottokar_czernin:0 "Ottokar Czernin"
 
@@ -221,6 +233,8 @@
 
  RUS_aleksandr_rusin:0 "Aleksandr Rusin"
 
+ RUS_alexander_kazakov:0 "Alexander Kazakov"
+
  RUS_alexander_kolchak:0 "Alexander Kolchak"
 
  RUS_alexei_brusilov:0 "Alexei Brusilov"
@@ -230,6 +244,8 @@
  RUS_andrei_shkuro:0 "Andrei Shkuro"
 
  RUS_boris_sturmer:0 "Boris Stürmer"
+
+ RUS_evgraf_kruten:0 "Evgraf Kruten"
 
  RUS_grand_duke_nikolai:0 "Grand Duke Nikolai"
 
@@ -259,6 +275,8 @@
 
  RUS_vladimir_sukhomlinov:0 "Vladimir Sukhomlinov"
 
+ RUS_vyacheslav_tkachev:0 "Vyacheslav Tkachev"
+
 ####################################################################################
 #
 #   ##   ##  #  # ### ###  ###     ##  #  #  ##  ###   ##   ##  ### ###  ###   ##
@@ -270,6 +288,8 @@
 ####################################################################################
 
  SOV_grigori_rasputin:0 "Grigori Rasputin"
+
+ SOV_RUS_igor_sikorsky:0 "Igor Sikorsky"
 
 ######################################################################################
 #
@@ -285,6 +305,8 @@
 
  FRA_auguste_edouard_hirschauer:0 "Auguste Edouard Hirschauer"
 
+ FRA_charles_de_tricornot_de_rose:0 "Charles de Tricornot de Rose"
+
  FRA_charles_dumont:0 "Charles Dumont"
 
  FRA_ferdinand_foch:0 "Ferdinand Foch"
@@ -295,13 +317,19 @@
 
  FRA_jean_jaures:0 "Jean Jaurès"
 
+ FRA_joseph_edouard_bares:0 "Joseph-Édouard Barès"
+
  FRA_joseph_gallieni:0 "Joseph Gallieni"
 
  FRA_joseph_joffre:0 "Joseph Joffre"
 
+ FRA_joseph_vuillemin:0 "Joseph Vuillemin"
+
  FRA_louis_franchet_d_esperey:0 "Louis Franchet d'Esperey"
 
  FRA_louis_pivet:0 "Louis Pivet"
+
+ FRA_maurice_duval:0 "Maurice Duval"
 
  FRA_maurice_sarrail:0 "Maurice Sarrail"
 
@@ -475,15 +503,21 @@
 
  TUR_djemal_pasha:0 "Djemal Pasha"
 
+ TUR_erich_serno:0 "Erich Serno"
+
  TUR_erich_von_falkenhayn:0 "Erich von Falkenhayn"
 
  TUR_ethem_nejat:0 "Ethem Nejat"
+
+ TUR_fazil_bey:0 "Fazıl Bey"
 
  TUR_huseyin_hilmi:0 "Hüseyin Hilmi"
 
  TUR_huseyin_rauf:0 "Huseyin Rauf"
 
  TUR_mehemmed_naby:0 "Mehemmed Naby"
+
+ TUR_mehmet_fesa_evrensev:0 "Mehmet Fesa Evrensev"
 
  TUR_mehmet_nazim:0 "Mehmet Nazim"
 
@@ -494,6 +528,8 @@
  TUR_otto_liman_von_sanders:0 "Otto Liman von Sanders"
 
  TUR_talaat_pasha:0 "Talaat Pasha"
+
+ TUR_vecihi_hurkus:0 "Vecihi Hürkuş"
 
 ##########################################################################################
 #

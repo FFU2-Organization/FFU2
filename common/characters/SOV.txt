@@ -980,7 +980,7 @@ characters={
 				tag = SOV
 			}
 			traits = {
-				air_chief_safety_2
+				air_air_combat_training_2
 			}
 			ai_will_do = {
 				factor = 1.000
@@ -1002,16 +1002,82 @@ characters={
 				tag = SOV
 			}
 			traits = {
-				air_chief_ground_support_1
+				air_tactical_bombing_2
 			}
 			ai_will_do = {
 				factor = 1.000
 			}
 		}
-		name="Igor Sikorksy"
+		name="SOV_RUS_igor_sikorsky"
 		portraits={
 			army={
 				small="gfx/interface/ideas/RUS/advisors/idea_RUS_igor_sikorsky.dds"
+			}
+		}
+	}
+	SOV_RUS_alexander_kazakov={
+		advisor={
+			slot = air_chief
+			idea_token = RUS_alexander_kazakov
+			ledger = air
+			allowed = {
+				tag = SOV
+			}
+			traits = {
+				air_air_superiority_2
+			}
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		name="RUS_alexander_kazakov"
+		portraits={
+			army={
+				small="GFX_idea_RUS_alexander_kazakov"
+			}
+		}
+	}
+	SOV_RUS_vyacheslav_tkachev={
+		advisor={
+			slot = air_chief
+			idea_token = RUS_vyacheslav_tkachev
+			ledger = air
+			allowed = {
+				tag = SOV
+			}
+			traits = {
+				air_chief_ground_support_2
+			}
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		name="RUS_vyacheslav_tkachev"
+		portraits={
+			army={
+				small="GFX_idea_RUS_vyacheslav_tkachev"
+			}
+		}
+	}
+	SOV_RUS_evgraf_kruten={
+		advisor={
+			slot = air_chief
+			idea_token = RUS_evgraf_kruten
+			ledger = air
+			allowed = {
+				tag = SOV
+			}
+			traits = {
+				air_chief_reform_2
+			}
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		name="RUS_evgraf_kruten"
+		portraits={
+			army={
+				small="GFX_idea_RUS_evgraf_kruten"
 			}
 		}
 	}
