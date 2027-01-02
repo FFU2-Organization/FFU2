@@ -3,6 +3,30 @@
 ffu2_ww1_chronicle_small = {
 	gfx = "GFX_ffu2_ww1_chronicle"
 }
+ffu2_ww1_dogfight_small = {
+	gfx = "GFX_ffu2_ww1_dogfight"
+}
+ffu2_ww1_fleet_small = {
+	gfx = "GFX_ffu2_ww1_fleet"
+}
+ffu2_ww1_charge_small = {
+	gfx = "GFX_ffu2_ww1_charge"
+}
+ffu2_ww1_renault_ft_small = {
+	gfx = "GFX_ffu2_ww1_renault_ft"
+}
+ffu2_ww1_bayonet_small = {
+	gfx = "GFX_ffu2_ww1_bayonet"
+}
+ffu2_ww1_gun_line_small = {
+	gfx = "GFX_ffu2_ww1_gun_line"
+}
+ffu2_ww1_drumfire_small = {
+	gfx = "GFX_ffu2_ww1_drumfire"
+}
+ffu2_ww1_cossacks_small = {
+	gfx = "GFX_ffu2_ww1_cossacks"
+}
 ffu2_ww1_map_night_small = {
 	gfx = "GFX_ffu2_ww1_map_night"
 }

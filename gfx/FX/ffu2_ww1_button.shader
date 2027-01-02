@@ -56,7 +56,39 @@ PixelShader =
 		float4 main(VS_OUTPUT v) : PDX_COLOR
 		{
 			float2 uv = GetLocalFrameUV(v.vTexCoord);
-			float4 OutColor = tex2D(MapTexture, float2(uv.x * 0.5, uv.y));
+			float4 idleCol = tex2D(MapTexture, float2(uv.x * 0.5, uv.y));
+
+			// Smooth retract when leaving hover (if engine resets AnimationTime on Over -> Up)
+			float hasAnim = step(0.001, AnimationTime);
+			float t = saturate((Time - AnimationTime) * 4.8);
+			float invT = 1.0 - t;
+			float ease = invT * invT * invT * hasAnim;
+
+			if (ease <= 0.001)
+			{
+				idleCol *= Color;
+				return idleCol;
+			}
+
+			float4 hoverCol = tex2D(MapTexture, float2(0.5 + uv.x * 0.5, uv.y));
+
+			float2 fromCenter = uv - float2(0.5, 0.5);
+			float2 popUV = uv + fromCenter * (1.0 - ease) * 0.38;
+			float inBounds = step(0.0, popUV.x) * step(popUV.x, 1.0) * step(0.0, popUV.y) * step(popUV.y, 1.0);
+			float2 popSampleUV = float2(0.5 + clamp(popUV.x, 0.002, 0.998) * 0.5, saturate(popUV.y));
+			float4 popCol = tex2D(MapTexture, popSampleUV);
+			popCol.a *= inBounds * ease;
+
+			float plaqueA = idleCol.a;
+			float3 plaqueRgb = lerp(idleCol.rgb, hoverCol.rgb, ease);
+
+			float3 premulRgb = plaqueRgb * plaqueA + popCol.rgb * popCol.a * (1.0 - plaqueA);
+			float premulA = plaqueA + popCol.a * (1.0 - plaqueA);
+
+			float4 OutColor;
+			OutColor.rgb = (premulA > 0.0001) ? (premulRgb / max(premulA, 0.0001)) : float3(0.0, 0.0, 0.0);
+			OutColor.a = max(plaqueA, popCol.a);
+
 			OutColor *= Color;
 			return OutColor;
 		}

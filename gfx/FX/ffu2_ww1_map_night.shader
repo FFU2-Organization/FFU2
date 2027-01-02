@@ -169,9 +169,9 @@ PixelShader =
 			AddDivisionSkirmish(MapTexture, uv, float2(0.614, 0.714), float2(0.648, 0.766), 4.0, 7.0, 0.35, 0.13, t, 1.0, col); // Serbia: AUS vs SER
 			AddDivisionSkirmish(MapTexture, uv, float2(0.708, 0.848), float2(0.752, 0.822), 2.0, 6.0, 0.84, 0.14, t, 1.0, col); // Gallipoli: ENG vs TUR
 
-			// 5. Dynamic Ink-Drop Portals (EXCLUSIVELY on Night Map, Lossless 204x168 WW1 Video + Shadows)
-			CompositeDynamicInkDrop(MapTexture, rawUV, 0.0, 0.0, t, 1.0, col);
-			CompositeDynamicInkDrop(MapTexture, rawUV, 1.0, 4.5, t, 1.0, col);
+			// 5. Dynamic Ink-Drop Portals (Anchored to Map UV, Slow-Mo 340x200 2-Channel DXT5 Video + Soft Watercolor & Shadows)
+			CompositeDynamicInkDrop(MapTexture, uv, 0.0, 0.0, t, 1.0, col);
+			CompositeDynamicInkDrop(MapTexture, uv, 1.0, 6.5, t, 1.0, col);
 
 			return float4(saturate(col), 1.0) * Color;
 		}

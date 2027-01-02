@@ -8,6 +8,12 @@ spriteTypes = {
 		effectFile = "gfx/FX/ffu2_ww1_map_night.shader"
 	}
 
+	spriteType = {
+		name = "GFX_ffu2_ww1_map_night_small_small"
+		texturefile = "gfx/interface/mainmenu/ffu2_ww1_map_night_thumb.dds"
+	}
+
+	# --- 9 Individual Animated WW1 Chronicle Backgrounds (512x288 @ 48 FPS + lerp) ---
 	corneredTileSpriteType = {
 		name = "GFX_ffu2_ww1_chronicle"
 		texturefile = "gfx/loadingscreens/ffu2_ww1_chronicle_small.dds"
@@ -16,14 +22,148 @@ spriteTypes = {
 		tilingCenter = no
 		effectFile = "gfx/FX/ffu2_ww1_chronicle.shader"
 	}
-
-	spriteType = {
-		name = "GFX_ffu2_ww1_map_night_small_small"
-		texturefile = "gfx/interface/mainmenu/ffu2_ww1_map_night_thumb.dds"
-	}
-
-	spriteType = {
+	corneredTileSpriteType = {
 		name = "GFX_ffu2_ww1_chronicle_small_small"
 		texturefile = "gfx/interface/mainmenu/ffu2_ww1_chronicle_thumb.dds"
+		borderSize = { x=0 y=0 }
+		size = { x=192 y=144 }
+		tilingCenter = no
+		effectFile = "gfx/FX/ffu2_ww1_chronicle_thumb.shader"
+	}
+
+	corneredTileSpriteType = {
+		name = "GFX_ffu2_ww1_dogfight"
+		texturefile = "gfx/loadingscreens/ffu2_ww1_dogfight_small.dds"
+		borderSize = { x=0 y=0 }
+		size = { x=1920 y=1440 }
+		tilingCenter = no
+		effectFile = "gfx/FX/ffu2_ww1_chronicle.shader"
+	}
+	corneredTileSpriteType = {
+		name = "GFX_ffu2_ww1_dogfight_small_small"
+		texturefile = "gfx/interface/mainmenu/ffu2_ww1_dogfight_thumb.dds"
+		borderSize = { x=0 y=0 }
+		size = { x=192 y=144 }
+		tilingCenter = no
+		effectFile = "gfx/FX/ffu2_ww1_chronicle_thumb.shader"
+	}
+
+	corneredTileSpriteType = {
+		name = "GFX_ffu2_ww1_fleet"
+		texturefile = "gfx/loadingscreens/ffu2_ww1_fleet_small.dds"
+		borderSize = { x=0 y=0 }
+		size = { x=1920 y=1440 }
+		tilingCenter = no
+		effectFile = "gfx/FX/ffu2_ww1_chronicle.shader"
+	}
+	corneredTileSpriteType = {
+		name = "GFX_ffu2_ww1_fleet_small_small"
+		texturefile = "gfx/interface/mainmenu/ffu2_ww1_fleet_thumb.dds"
+		borderSize = { x=0 y=0 }
+		size = { x=192 y=144 }
+		tilingCenter = no
+		effectFile = "gfx/FX/ffu2_ww1_chronicle_thumb.shader"
+	}
+
+	corneredTileSpriteType = {
+		name = "GFX_ffu2_ww1_charge"
+		texturefile = "gfx/loadingscreens/ffu2_ww1_charge_small.dds"
+		borderSize = { x=0 y=0 }
+		size = { x=1920 y=1440 }
+		tilingCenter = no
+		effectFile = "gfx/FX/ffu2_ww1_chronicle.shader"
+	}
+	corneredTileSpriteType = {
+		name = "GFX_ffu2_ww1_charge_small_small"
+		texturefile = "gfx/interface/mainmenu/ffu2_ww1_charge_thumb.dds"
+		borderSize = { x=0 y=0 }
+		size = { x=192 y=144 }
+		tilingCenter = no
+		effectFile = "gfx/FX/ffu2_ww1_chronicle_thumb.shader"
+	}
+
+	corneredTileSpriteType = {
+		name = "GFX_ffu2_ww1_renault_ft"
+		texturefile = "gfx/loadingscreens/ffu2_ww1_renault_ft_small.dds"
+		borderSize = { x=0 y=0 }
+		size = { x=1920 y=1440 }
+		tilingCenter = no
+		effectFile = "gfx/FX/ffu2_ww1_chronicle.shader"
+	}
+	corneredTileSpriteType = {
+		name = "GFX_ffu2_ww1_renault_ft_small_small"
+		texturefile = "gfx/interface/mainmenu/ffu2_ww1_renault_ft_thumb.dds"
+		borderSize = { x=0 y=0 }
+		size = { x=192 y=144 }
+		tilingCenter = no
+		effectFile = "gfx/FX/ffu2_ww1_chronicle_thumb.shader"
+	}
+
+	corneredTileSpriteType = {
+		name = "GFX_ffu2_ww1_bayonet"
+		texturefile = "gfx/loadingscreens/ffu2_ww1_bayonet_small.dds"
+		borderSize = { x=0 y=0 }
+		size = { x=1920 y=1440 }
+		tilingCenter = no
+		effectFile = "gfx/FX/ffu2_ww1_chronicle.shader"
+	}
+	corneredTileSpriteType = {
+		name = "GFX_ffu2_ww1_bayonet_small_small"
+		texturefile = "gfx/interface/mainmenu/ffu2_ww1_bayonet_thumb.dds"
+		borderSize = { x=0 y=0 }
+		size = { x=192 y=144 }
+		tilingCenter = no
+		effectFile = "gfx/FX/ffu2_ww1_chronicle_thumb.shader"
+	}
+
+	corneredTileSpriteType = {
+		name = "GFX_ffu2_ww1_gun_line"
+		texturefile = "gfx/loadingscreens/ffu2_ww1_gun_line_small.dds"
+		borderSize = { x=0 y=0 }
+		size = { x=1920 y=1440 }
+		tilingCenter = no
+		effectFile = "gfx/FX/ffu2_ww1_chronicle.shader"
+	}
+	corneredTileSpriteType = {
+		name = "GFX_ffu2_ww1_gun_line_small_small"
+		texturefile = "gfx/interface/mainmenu/ffu2_ww1_gun_line_thumb.dds"
+		borderSize = { x=0 y=0 }
+		size = { x=192 y=144 }
+		tilingCenter = no
+		effectFile = "gfx/FX/ffu2_ww1_chronicle_thumb.shader"
+	}
+
+	corneredTileSpriteType = {
+		name = "GFX_ffu2_ww1_drumfire"
+		texturefile = "gfx/loadingscreens/ffu2_ww1_drumfire_small.dds"
+		borderSize = { x=0 y=0 }
+		size = { x=1920 y=1440 }
+		tilingCenter = no
+		effectFile = "gfx/FX/ffu2_ww1_chronicle.shader"
+	}
+	corneredTileSpriteType = {
+		name = "GFX_ffu2_ww1_drumfire_small_small"
+		texturefile = "gfx/interface/mainmenu/ffu2_ww1_drumfire_thumb.dds"
+		borderSize = { x=0 y=0 }
+		size = { x=192 y=144 }
+		tilingCenter = no
+		effectFile = "gfx/FX/ffu2_ww1_chronicle_thumb.shader"
+	}
+
+	corneredTileSpriteType = {
+		name = "GFX_ffu2_ww1_cossacks"
+		texturefile = "gfx/loadingscreens/ffu2_ww1_cossacks_small.dds"
+		borderSize = { x=0 y=0 }
+		size = { x=1920 y=1440 }
+		tilingCenter = no
+		effectFile = "gfx/FX/ffu2_ww1_chronicle.shader"
+	}
+	corneredTileSpriteType = {
+		name = "GFX_ffu2_ww1_cossacks_small_small"
+		texturefile = "gfx/interface/mainmenu/ffu2_ww1_cossacks_thumb.dds"
+		borderSize = { x=0 y=0 }
+		size = { x=192 y=144 }
+		tilingCenter = no
+		effectFile = "gfx/FX/ffu2_ww1_chronicle_thumb.shader"
 	}
 }

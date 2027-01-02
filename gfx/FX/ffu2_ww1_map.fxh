@@ -24,10 +24,15 @@ Code
 [[
 	#define ASPECT_XY 1.3333333
 	#define PI 3.14159265
-	#define ATLAS_W 2048.0
-	#define ATLAS_H 1984.0
+	#define ATLAS_W 4096.0
+	#define ATLAS_H 3824.0
 	#define MAP_U_SCALE (1920.0 / ATLAS_W)
 	#define MAP_V_SCALE (1440.0 / ATLAS_H)
+
+	float safe_mod(float x, float y)
+	{
+		return x - y * floor(x / y);
+	}
 
 	float2 ComputeMapUV(float2 uv, float t, float elev)
 	{
@@ -66,12 +71,13 @@ Code
 		return float2((768.0 + (quadIdx.x + c.x) * 128.0) / ATLAS_W, (1440.0 + (quadIdx.y + c.y) * 128.0) / ATLAS_H);
 	}
 
+	// 256x256 Ink Diffusion Fields: RGB (.g) = sharp ink field, A (.a) = wide soft gaussian shadow field
 	float2 InkFieldToAtlasUV(float2 localUV, float useB)
 	{
-		float baseX = (useB > 0.5) ? 704.0 : 512.0;
+		float baseX = (useB > 0.5) ? 2304.0 : 2048.0;
 		return float2(
-			(baseX + 1.0 + clamp(localUV.x, 0.0, 1.0) * 190.0) / ATLAS_W,
-			(1697.0 + clamp(localUV.y, 0.0, 1.0) * 190.0) / ATLAS_H
+			(baseX + 0.5 + clamp(localUV.x, 0.0, 1.0) * 255.0) / ATLAS_W,
+			(0.5 + clamp(localUV.y, 0.0, 1.0) * 255.0) / ATLAS_H
 		);
 	}
 
@@ -85,15 +91,15 @@ Code
 		);
 	}
 
-	// 60 lossless 204x148 WW1 video frames (3 clips x 20 frames) packed across 5 cols x 3 rows x 4 channels (R,G,B,A)
+	// 406 clean 240x148 WW1 video frames (7 clips x 58 frames) packed across 17 cols x 12 rows x 2 independent DXT5 channels (G, A)
 	float2 NightInkVideoTileUV(float2 uv, float tileIdx)
 	{
-		float colIdx = fmod(tileIdx, 5.0);
-		float rowIdx = floor(tileIdx / 5.0);
-		float2 c = clamp(uv, 0.015, 0.985);
+		float colIdx = safe_mod(tileIdx, 17.0);
+		float rowIdx = floor(tileIdx / 17.0);
+		float2 c = clamp(uv, 0.0, 1.0);
 		return float2(
-			(1024.0 + colIdx * 204.0 + c.x * 204.0) / ATLAS_W,
-			(1440.0 + rowIdx * 148.0 + c.y * 148.0) / ATLAS_H
+			(colIdx * 240.0 + 0.5 + c.x * 239.0) / ATLAS_W,
+			(2048.0 + rowIdx * 148.0 + 0.5 + c.y * 147.0) / ATLAS_H
 		);
 	}
 ]]
@@ -361,97 +367,120 @@ PixelShader =
 
 		float SampleNightInkLuma(in sampler2D atlas, float2 uv, float frameIdx)
 		{
-			float tileIdx = floor(frameIdx * 0.25);
-			float chIdx   = fmod(frameIdx, 4.0);
+			float tileIdx = floor(frameIdx * 0.5);
+			float chIdx   = safe_mod(frameIdx, 2.0);
 			float4 s = tex2D(atlas, NightInkVideoTileUV(uv, tileIdx));
-			if (chIdx < 0.5) return s.r;
-			if (chIdx < 1.5) return s.g;
-			if (chIdx < 2.5) return s.b;
-			return s.a;
+			return (chIdx < 0.5) ? s.g : s.a;
+		}
+
+		float HashInkGrain(float2 p, float tStep)
+		{
+			float h = dot(p, float2(127.1, 311.7)) + tStep * 74.7;
+			return frac(sin(h) * 43758.5453);
 		}
 
 		void CompositeDynamicInkDrop(
-			in sampler2D atlas, float2 rawUV, float channelId, float timeOffset,
+			in sampler2D atlas, float2 mapUV, float channelId, float timeOffset,
 			float t, float isNight, inout float3 col)
 		{
 			float safeT = max(t, 0.0) + timeOffset;
-			float cycleDur = 9.0;
+			float cycleDur = 13.0;
 			float cycleIdx = floor(safeT / cycleDur);
 			float phase = frac(safeT / cycleDur);
 			if (phase > 0.96) return;
 
-			float locIdx = fmod(cycleIdx, 4.0);
+			float locIdx = safe_mod(cycleIdx, 4.0);
 			float2 centerUV = GetInkDropCenter(channelId, locIdx);
-			float radius = 0.34;
+			float radius = 0.25;
 
-			float2 d = float2((rawUV.x - centerUV.x) * ASPECT_XY, rawUV.y - centerUV.y) / radius;
-			if (abs(d.x) < 0.56 && abs(d.y) < 0.56)
+			float2 d = float2((mapUV.x - centerUV.x) * ASPECT_XY, mapUV.y - centerUV.y) / radius;
+			if (abs(d.x) < 0.62 && abs(d.y) < 0.62)
 			{
-				float spreadIn = smoothstep(0.0, 0.30, phase);
+				float spreadIn = smoothstep(0.0, 0.28, phase);
 				spreadIn = 1.0 - (1.0 - spreadIn) * (1.0 - spreadIn);
-				float seep = spreadIn * (0.93 + 0.07 * smoothstep(0.30, 0.72, phase));
-				float fadeOut = 1.0 - smoothstep(0.72, 0.96, phase);
+				float seep = spreadIn * (0.93 + 0.07 * smoothstep(0.28, 0.72, phase));
+				float fadeOut = 1.0 - smoothstep(0.74, 0.96, phase);
 				float thr = 1.0 - seep * 0.80;
 
-				float ang = cycleIdx * 1.18 + channelId * 2.15;
+				float ang = cycleIdx * 0.55 + channelId * 1.10;
 				float ca = cos(ang);
 				float sa = sin(ang);
-				float useB = fmod(cycleIdx + channelId, 2.0);
+				float useB = safe_mod(cycleIdx + channelId, 2.0);
 
-				// 1. Directional Cast Drop Shadow (top-left light -> down-right soft shadow)
-				float2 dSh = d - float2(0.042, 0.048);
-				if (abs(dSh.x) < 0.49 && abs(dSh.y) < 0.49)
+				// 1. Wide Soft Directional Cast Drop Shadow (top-left lamp -> soft penumbra down-right via .a channel)
+				float2 dSh = d - float2(0.052, 0.064);
+				if (abs(dSh.x) < 0.50 && abs(dSh.y) < 0.50)
 				{
 					float2 rotSh = float2(dSh.x * ca - dSh.y * sa, dSh.x * sa + dSh.y * ca);
 					float2 shUV = rotSh + 0.5;
 					if (shUV.x > 0.0 && shUV.x < 1.0 && shUV.y > 0.0 && shUV.y < 1.0)
 					{
-						float shPres = tex2D(atlas, InkFieldToAtlasUV(shUV, useB)).r;
-						float shMask = smoothstep(thr - 0.22, thr + 0.10, shPres) * smoothstep(0.008, 0.14, shPres);
-						float shDiss = smoothstep(0.0, 0.48, shPres - (1.0 - fadeOut) * 0.45);
-						float shAlpha = shMask * fadeOut * lerp(0.50, 1.0, shDiss);
-						col *= (1.0 - shAlpha * 0.62);
+						float shSoft = tex2D(atlas, InkFieldToAtlasUV(shUV, useB)).a;
+						float shThr = thr * 0.50;
+						float shMask = smoothstep(shThr - 0.16, shThr + 0.36, shSoft) * smoothstep(0.015, 0.24, shSoft);
+						float shDiss = smoothstep(0.0, 0.50, shSoft - (1.0 - fadeOut) * 0.40);
+						float shAlpha = saturate(shMask * fadeOut * lerp(0.55, 1.0, shDiss));
+						col *= (1.0 - shAlpha * 0.80);
 					}
 				}
 
-				// 2. Main Ink Drop + Ambient Contact Shadow + Lossless 204x168 WW1 Video (3 clips x 20 frames)
-				if (abs(d.x) < 0.49 && abs(d.y) < 0.49)
+				// 2. Soft Ambient Contact Shadow + Velvety Watercolor Edge + Crisp 340x200 2-Channel DXT5 WW1 Video
+				if (abs(d.x) < 0.50 && abs(d.y) < 0.50)
 				{
 					float2 rotD = float2(d.x * ca - d.y * sa, d.x * sa + d.y * ca);
 					float2 inkUV = rotD + 0.5;
 					if (inkUV.x <= 0.0 || inkUV.x >= 1.0 || inkUV.y <= 0.0 || inkUV.y >= 1.0) return;
 
-					float presence = tex2D(atlas, InkFieldToAtlasUV(inkUV, useB)).r;
-					float inkMask = smoothstep(thr - 0.14, thr + 0.13, presence);
-					inkMask *= smoothstep(0.015, 0.11, presence);
-					float dissolveEdge = smoothstep(0.0, 0.45, presence - (1.0 - fadeOut) * 0.45);
-					float alpha = inkMask * fadeOut * lerp(0.55, 1.0, dissolveEdge);
+					float4 inkSample = tex2D(atlas, InkFieldToAtlasUV(inkUV, useB));
+					float presence = inkSample.g;
+					float softHalo = inkSample.a;
 
-					float ambMask = smoothstep(thr - 0.24, thr + 0.02, presence) * smoothstep(0.008, 0.11, presence);
-					float ambAlpha = ambMask * fadeOut * lerp(0.50, 1.0, dissolveEdge) * (1.0 - alpha);
-					col *= (1.0 - ambAlpha * 0.42);
+					float inkMask = smoothstep(thr - 0.15, thr + 0.15, presence);
+					inkMask *= smoothstep(0.02, 0.14, presence);
+					float dissolveEdge = smoothstep(0.0, 0.48, presence - (1.0 - fadeOut) * 0.45);
+					float alpha = saturate(inkMask * fadeOut * lerp(0.55, 1.0, dissolveEdge));
 
-					if (alpha > 0.005)
+					// Lush ambient contact occlusion halo around the whole watercolor splash
+					float aoThr = thr * 0.48;
+					float aoMask = smoothstep(aoThr - 0.18, aoThr + 0.32, softHalo) * smoothstep(0.02, 0.24, softHalo);
+					float aoAlpha = saturate(aoMask * fadeOut * lerp(0.55, 1.0, dissolveEdge));
+					col *= (1.0 - aoAlpha * 0.68);
+
+					if (alpha > 0.004)
 					{
-						float clipIdx = fmod(cycleIdx + channelId, 3.0);
-						float clipBase = clipIdx * 20.0;
-						float fFloat = saturate(phase / 0.96) * 19.0;
+						float clipIdx = safe_mod(cycleIdx * 2.0 + channelId, 7.0);
+						float clipBase = clipIdx * 58.0;
+						float fFloat = saturate(phase / 0.96) * 57.0;
 						float f0 = floor(fFloat);
-						float f1 = min(f0 + 1.0, 19.0);
+						float f1 = min(f0 + 1.0, 57.0);
 						float fFrac = frac(fFloat);
 						float fSmooth = fFrac * fFrac * (3.0 - 2.0 * fFrac);
 
-						float2 filmUV = float2(d.x / 1.3784, d.y) * 0.88 + 0.5;
+						// 240x148 (1.62:1) clean framing inside soft watercolor stain
+						float2 filmUV = float2(d.x / 1.44, d.y / 0.89) * 0.96 + 0.5;
 						float lumaA = SampleNightInkLuma(atlas, filmUV, clipBase + f0);
 						float lumaB = SampleNightInkLuma(atlas, filmUV, clipBase + f1);
 						float luma = lerp(lumaA, lumaB, fSmooth);
-						float3 film = saturate(float3(luma * 1.04, luma * 0.99, luma * 0.90));
 
-						float wetHalo = saturate(alpha * (1.0 - alpha) * 2.4);
-						float3 inkTint = float3(0.16, 0.03, 0.03);
-						col = lerp(col, inkTint, wetHalo * 0.48);
+						// Subtle 35mm archival film grain (16Hz matching vintage silent film)
+						float tStep = floor(safeT * 16.0);
+						float grain = (HashInkGrain(floor(mapUV * float2(960.0, 720.0)), tStep) - 0.5) * 0.036;
+						float lumaG = saturate(luma + grain);
 
-						col = lerp(col, film, alpha * 0.88);
+						// Warm desk-lamp archival sepia matching the night map palette
+						float3 film = float3(lumaG * 0.96, lumaG * 0.88, lumaG * 0.74);
+
+						// Soft inner ink vignette & edge darkening so the film melts organically into the shadow
+						float innerRim = smoothstep(0.10, 0.82, alpha);
+						float radialVig = saturate(1.0 - dot(d, d) * 1.15);
+						film *= lerp(0.32, 1.0, innerRim) * lerp(0.68, 1.04, radialVig);
+
+						// Soft soaked-ink rim border between map shadow and film interior
+						float wetHalo = saturate(alpha * (1.0 - alpha) * 2.8);
+						float3 inkRimCol = float3(0.05, 0.03, 0.025);
+						col = lerp(col, inkRimCol, wetHalo * 0.65);
+
+						col = lerp(col, film, alpha * 0.90);
 					}
 				}
 			}

@@ -22,53 +22,60 @@ spriteTypes = {
 		effectFile = "gfx/FX/buttonstate.lua"
 	}
 
-	### WW1 Animated Main Menu Buttons (2 frames: idle + hover pop-out)
-	textSpriteType = {
+	### WW1 Animated Main Menu Buttons (2 frames: idle + hover pop-out; transparencecheck limits hitbox to plaque)
+	spriteType = {
 		name = "GFX_ffu2_btn_ww1_sp"
 		textureFile = "gfx/interface/mainmenu/ffu2_btn_ww1_sp.dds"
 		noOfFrames = 2
+		transparencecheck = yes
 		effectFile = "gfx/FX/ffu2_ww1_button.shader"
 	}
 
-	textSpriteType = {
+	spriteType = {
 		name = "GFX_ffu2_btn_ww1_mp"
 		textureFile = "gfx/interface/mainmenu/ffu2_btn_ww1_mp.dds"
 		noOfFrames = 2
+		transparencecheck = yes
 		effectFile = "gfx/FX/ffu2_ww1_button.shader"
 	}
 
-	textSpriteType = {
+	spriteType = {
 		name = "GFX_ffu2_btn_ww1_options"
 		textureFile = "gfx/interface/mainmenu/ffu2_btn_ww1_options.dds"
 		noOfFrames = 2
+		transparencecheck = yes
 		effectFile = "gfx/FX/ffu2_ww1_button.shader"
 	}
 
-	textSpriteType = {
+	spriteType = {
 		name = "GFX_ffu2_btn_ww1_career"
 		textureFile = "gfx/interface/mainmenu/ffu2_btn_ww1_career.dds"
 		noOfFrames = 2
+		transparencecheck = yes
 		effectFile = "gfx/FX/ffu2_ww1_button.shader"
 	}
 
-	textSpriteType = {
+	spriteType = {
 		name = "GFX_ffu2_btn_ww1_friends"
 		textureFile = "gfx/interface/mainmenu/ffu2_btn_ww1_friends.dds"
 		noOfFrames = 2
+		transparencecheck = yes
 		effectFile = "gfx/FX/ffu2_ww1_button.shader"
 	}
 
-	textSpriteType = {
+	spriteType = {
 		name = "GFX_ffu2_btn_ww1_credits"
 		textureFile = "gfx/interface/mainmenu/ffu2_btn_ww1_credits.dds"
 		noOfFrames = 2
+		transparencecheck = yes
 		effectFile = "gfx/FX/ffu2_ww1_button.shader"
 	}
 
-	textSpriteType = {
+	spriteType = {
 		name = "GFX_ffu2_btn_ww1_exit"
 		textureFile = "gfx/interface/mainmenu/ffu2_btn_ww1_exit.dds"
 		noOfFrames = 2
+		transparencecheck = yes
 		effectFile = "gfx/FX/ffu2_ww1_button.shader"
 	}
 }
